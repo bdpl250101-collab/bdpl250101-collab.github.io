@@ -219,7 +219,7 @@
     <div class="kpi">
       <div class="accent"></div>
       <div class="label" id="k2l"></div>
-      <div class="val">604<small> Wh/kg</small></div>
+      <div class="val">432<small> Wh/kg</small></div>
       <div class="note" id="k2n"></div>
     </div>
     <div class="kpi">
@@ -342,10 +342,10 @@ const I18N = {
     mhRole:"이차전지 데일리 리서치 대시보드",
     eyebrow:"Daily Battery Intelligence · 이차전지 데일리 리포트 (매일 06:00 KST 갱신)",
     h1:"리튬이온·전고체 전지 데일리 인사이트",
-    sub:"기준일 2026-11-28 (최근 7일: 11/22~11/28) ·매일 06:00 KST 갱신 · 연구 동향 & 업계 동향",
+    sub:"기준일 2026-11-29 (최근 7일: 11/23~11/29) · 매일 06:00 KST 갱신 · 연구 동향 & 업계 동향",
     toDark:"◐ 다크 모드", toLight:"◐ 라이트 모드",
     k1l:"삼성SDI의 3차 ESS 중앙계약시장 확보 물량", k1v:'751 MW <small>전체 1194 MW의 62.9%</small>', k1n:"▲ 2조원대 · LG에너지솔루션 불참, SK온 443 MW(37.1%) · 육지 12곳·제주 2곳 총 14개 사업지 · 2차 입찰에서 내줬던 최대 공급사 자리 회복 (디일렉, 11/27)",
-    k2l:"비극성 미세환경 전해질 리튬금속 파우치셀 에너지밀도", k2n:"23.5 Ah Li||NCM95 셀 · 프로필 프로피오네이트가 접촉 이온쌍 용매화와 LiF/LiPO2F2 계면 유도, 4.2 Ah 셀은 200사이클 후 87.7% (Adv. Mater., 11/20)",
+    k2l:"폐 LFP를 업사이클링한 LMFP 양극 에너지밀도", k2n:"폐 LFP 대비 36%↑ · MnO₂ 산화제로 Mn–Fe 산화환원 결합 침출·공침, 1 C 1,000사이클 후 95.06%, 습식제련 대비 수익 330% 추산 (ACS Nano, 충칭대, 11/28)",
     k3l:"불소화 아미노-에스터 전해질 4.5 V 리튬금속 파우치셀 초기 에너지밀도", k3n:"22.4 Ah Li||NCM811 셀 · 호스트–게스트 용매화로 LiF/Li₂O SEI, 못 관통 통과 · 10 Ah 셀은 260사이클 후 95.2% (Adv. Mater., 상하이교통대, 11/25)",
     k4l:"최근 7일 수집 항목", k4n:(r,i,n)=>`연구 ${r}건 · 업계 ${i}건 · 오늘 신규 ${n}건`, newTag:"오늘 신규",
     tabR:"연구 동향 (Research)", tabI:"업계 동향 (Industry)", tabC:"차트 (Overview)", tabA:"연간 아카이브", tabS:"과학 (Science)", tabB:"주간 브리핑",
@@ -366,14 +366,14 @@ const I18N = {
     cc3t:"업계 뉴스 유형 분포", cc3c:"최근 7일 업계 뉴스를 유형별로 분류 (국내+해외)",
     cc4t:"최근 7일 핵심 테마", cc4c:"연구·산업 양쪽을 관통한 키워드",
     unitCount:"건", unitEok:"억",
-    calloutR:"<b>수집 방법:</b> 연구 항목은 최근 7일 창 안의 Crossref <b>등록일(created) 기준</b>으로 찾고, 카드에는 게재일(호 배정일)을 표시합니다 — 등록일과 다르고 월 단위이거나 2027-02처럼 앞설 수 있습니다. 오늘(11/27~11/28 등록분)은 27개 저널 키워드 후보 62건 중 12건을 더했습니다(저널당 최대 2건; 비전지·아연/흐름전지·촉매 항목 제외). ChemRxiv 57건 중 전지 논문은 없었고 arXiv 창 안 제출분도 없었습니다. ISSN 27개 모두 일치, 절단 없음. Elsevier 항목(J. Power Sources·ESM·Electrochim. Acta)과 초록 없는 Nature Nanotechnology 논문은 제목 기반 설명이며, OpenAlex에 아직 없는 오늘 논문은 Crossref 기재 소속만 적었습니다.",
-    calloutI:"<b>검증 유의:</b> 오늘 4건 — 삼성SDI 3차 ESS 중앙계약시장 751 MW 확보, 세방리튬배터리 오하이오 ESS 모듈 라인 가동(디일렉 원문 확인), CATL 100 kWh 교환형 팩(electrive), Narada Power 영업손실·최하위 등급(Energy-Storage.news). 뒤의 두 건은 기사 페이지가 차단(403)돼 RSS 요약만으로 작성했습니다. BASF–CATL 협력 확대, Fortum 재활용 샘플, 장비사 실적 회복 기사는 이미 실린 사건이라 넣지 않았습니다.",
-    calloutA:"<b>연간 아카이브:</b> 최상위 11개 저널의 이차전지 논문만 누적합니다. 11/27~11/28 등록분에서 Nature Nanotechnology의 저온 48 V 모듈 전해액 논문 1건을 더해 253건입니다(Joule은 월 단위 날짜). 초록이 없는 항목은 제목 기반 설명입니다. nature.com Featured 수집은 주간(월요일)에만 시도하며 11/23에도 실패했습니다 — <b>★는 Crossref 신호만으로 추정했으며 과소 표시일 수 있습니다</b>.",
-    calloutS:"<b>일반 과학 뉴스:</b> 오늘 2건 — 생명: 일각고래 엄니 속 반대 방향 이중 나선 구조(PSI, ScienceDaily 11/27), 우주: JWST가 본 카시오페이아 A 먼지 ‘지문’(Sci.News 11/27). 날짜는 원문에서 확인했습니다. 창 안에는 모두 13건입니다.",
+    calloutR:"<b>수집 방법:</b> 연구 항목은 최근 7일 창 안의 Crossref <b>등록일(created) 기준</b>으로 찾고, 카드에는 게재일(호 배정일)을 표시합니다 — 등록일과 다르고 월 단위이거나 2027-02처럼 앞설 수 있습니다. 오늘(11/28~11/29 등록분, 주말이라 적음)은 27개 저널 키워드 후보 13건 중 5건을 더했습니다(저널당 최대 2건; 슈퍼커패시터·아연-공기·비전지 항목 제외). ChemRxiv 등록분 0건, arXiv 창 안 제출분 없음. ISSN 27개 모두 일치, 절단 없음. Elsevier 항목(J. Power Sources·ESM·Nano Energy 등)은 제목 기반 설명이며, OpenAlex에 아직 없는 최신 논문은 Crossref 기재 소속만 적었습니다.",
+    calloutI:"<b>검증 유의:</b> 오늘(11/28~11/29, 주말)은 신규 업계 항목이 없습니다. 디일렉·electrive·battery-news.de·Energy-Storage.news RSS와 웹 검색을 확인했지만 창 안의 배터리 기사는 전기 트럭·건설기계 등 범위 밖 소식뿐이었습니다. 창 안 19건은 지난 6일간 추가된 항목이며, 일부(electrive·Energy-Storage.news)는 기사 페이지 차단으로 RSS 요약 기반입니다.",
+    calloutA:"<b>연간 아카이브:</b> 최상위 11개 저널의 이차전지 논문만 누적합니다. 11/28~11/29 등록분에서는 11개 저널 모두 신규 등록이 없어 253건 그대로입니다(Joule은 월 단위 날짜). 초록이 없는 항목은 제목 기반 설명입니다. nature.com Featured 수집은 주간(월요일)에만 시도하며 11/23에도 실패했습니다 — <b>★는 Crossref 신호만으로 추정했으며 과소 표시일 수 있습니다</b>.",
+    calloutS:"<b>일반 과학 뉴스:</b> 오늘 2건 — 기술: 실리콘 구체로 색을 내는 무안료·무퇴색 코팅(고베대, ScienceDaily 11/28), 우주: JWST가 찾은 가장 원시적인 은하 LAP1-B(가나자와대, ScienceDaily 11/27, 지난 갱신 이후 게시). 날짜는 원문에서 확인했습니다. 창 안에는 모두 14건입니다.",
     footSrc:"<b>출처(Sources):</b> 각 카드의 링크를 참조하세요. 연구 항목은 Crossref API(연구 22종·아카이브 11종, 등록일 기준), arXiv API, ChemRxiv(Crossref 프리픽스 10.26434)로 확인했고 소속은 OpenAlex로 보완했습니다. 업계 항목은 1차 출처, 국내 보도, 업계 전문지(DIGITIMES·CnEVPost 등), 과학 항목은 ScienceDaily·NASA 등입니다.",
-    footNote:"2026-11-28 갱신. 최근 7일 창에 연구 71건·업계 19건·과학 13건이 있고 그중 오늘 신규는 12·4·2건입니다. 연간 아카이브는 오늘 1건 늘어 253건입니다.",
+    footNote:"2026-11-29 갱신. 최근 7일 창에 연구 68건·업계 19건·과학 14건이 있고 그중 오늘 신규는 5·0·2건입니다. 연간 아카이브는 오늘 변동 없이 253건입니다.",
     themes:[
-      ["전해질 설계, 고전압·저온·안전을 겨냥하다","비극성 미세환경 용매화로 23.5 Ah 파우치 604 Wh/kg(Adv. Mater.) · 용매화 엔트로피 보상으로 Si 음극 셀 −20°C 구동·400 Wh/kg(Angew., 시안교통대) · 난연 셀룰로오스 고체전해질 Li금속 셀(ACS EL) · 염 농도–용매화–안정창의 정량 연결(Chem. Mater., 옥스퍼드대) · 불소화 아미노-에스터 전해질로 22.4 Ah 셀 550 Wh/kg·못 관통 통과(Adv. Mater., 상하이교통대)"],
+      ["전해질 설계, 고전압·저온·안전을 겨냥하다","첨가제를 셀 안에서 활성화해 고온 NCM811||Li 셀 안정화(ACS Nano, 중남대) · 용매화 엔트로피 보상으로 Si 음극 셀 −20°C 구동·400 Wh/kg(Angew., 시안교통대) · 난연 셀룰로오스 고체전해질 Li금속 셀(ACS EL) · 전자공여도 기반 공용매로 수계 칼륨이온 셀 6만5천 사이클(Adv. Mater., 칭화대) ·불소화 아미노-에스터 전해질로 22.4 Ah 셀 550 Wh/kg·못 관통 통과(Adv. Mater., 상하이교통대)"],
       ["전고체, 압력·공극·실리콘을 다루다","두꺼운 복합양극에서 고체전해질 응력장이 이온 전도를 억제(Angew., NTNU) · PO₄³⁻ 가교 할라이드 고체전해질 2.8 mS/cm(JACS) · 할라이드 혼합전도 첨가제로 복합양극 6 C·2만 사이클(Adv. Mater., 닝보 동방이공대) ·closo-하이드리도보레이트 중간층으로 Na 전고체 30초 만에 50% 충전(ACS EL) · O/Se 자리선택 이중 도핑 아지로다이트(Adv. Energy Mater.) ·고체전해질 셀 속 하이니켈 H2–H3 상전이(ESM)"],
       ["나트륨 층상 양극과 무음극 셀, 그리고 진단","Mg·Ti·F로 O3 양극 상전이·산소 방출 억제, 풀셀 330 Wh/kg(Adv. Mater.) · O3-NFM 복합양극의 비대칭 기계적 변형 실시간 측정(ChemRxiv, UMBC) · O3 Na-Ni-Fe-Mn-O 계면·표면하 안정화(Adv. Energy Mater.) · 입체 비대칭 초공액으로 무음극 Na 파우치셀(Angew.) · 셀 내 광섬유 센싱·열변색 코팅 조기경보 등 진단 기술(ESM·J. Power Sources)"],
       ["재활용과 전극 제조, 공정을 다시 짜다","미량 Co·Cu 오염이 고출력 셀에 미치는 영향(Electrochim. Acta) · 열화 상태와 무관한 폐 NCM523 직접 재생(Adv. Mater.) · 잔탄검 바인더 구조–성능 상관(Adv. Energy Mater.) · 광중합 계면으로 보강한 건식 코팅 NCM811 전극(Adv. Energy Mater.) · Fortum 배터리급 재활용 소재 샘플 · BASF 재활용 사업 Cylib에 매각 · TiO₂ 광촉매로 PVDF 분해와 리튬 보충을 함께 하는 폐 LFP 저에너지 재생(Angew., 중남대)"],
@@ -384,10 +384,10 @@ const I18N = {
     mhRole:"Daily Battery Research Dashboard",
     eyebrow:"Daily Battery Intelligence · BDPL Daily Report (updated 06:00 KST)",
     h1:"Li-ion & Solid-State Battery Daily Insights",
-    sub:"As of 28 Nov 2026 (last 7 days: 22 Nov–28 Nov) ·updated daily 06:00 KST · Research & industry trends",
+    sub:"As of 29 Nov 2026 (last 7 days: 23 Nov–29 Nov) · updated daily 06:00 KST · Research & industry trends",
     toDark:"◐ Dark mode", toLight:"◐ Light mode",
     k1l:"Samsung SDI’s share of Korea’s third ESS central-contract auction", k1v:'751 MW <small>62.9% of 1,194 MW</small>', k1n:"▲ Worth over ₩2 trillion · LG Energy Solution sat out; SK On took 443 MW (37.1%) · 14 sites, 12 on the mainland and 2 on Jeju · Samsung SDI regains the top spot it lost in round two (TheElec, 27 Nov)",
-    k2l:"Li-metal pouch-cell energy density with a nonpolar micro-environment electrolyte", k2n:"23.5 Ah Li||NCM95 cell · propyl propionate drives contact-ion-pair solvation and a LiF/LiPO2F2 interphase; a 4.2 Ah cell keeps 87.7% after 200 cycles (Adv. Mater., 20 Nov)",
+    k2l:"Energy density of LMFP cathode upcycled from spent LFP", k2n:"36% above the spent LFP · MnO₂-driven Mn–Fe redox-coupled leaching and co-precipitation; 95.06% after 1,000 cycles at 1C, revenue estimated at 330% of hydrometallurgy (ACS Nano, Chongqing Univ., 28 Nov)",
     k3l:"Initial energy density of a 4.5 V Li-metal pouch cell with a fluorinated amino-ester electrolyte", k3n:"22.4 Ah Li||NCM811 cell · host–guest solvation gives a LiF/Li₂O SEI and the cell survives nail penetration · a 10 Ah cell keeps 95.2% after 260 cycles (Adv. Mater., SJTU, 25 Nov)",
     k4l:"Items from the last 7 days", k4n:(r,i,n)=>`${r} research · ${i} industry · ${n} new today`, newTag:"New today",
     tabR:"Research", tabI:"Industry", tabC:"Charts", tabA:"Archive", tabS:"Science", tabB:"Weekly Briefing",
@@ -408,14 +408,14 @@ const I18N = {
     cc3t:"Industry news by type", cc3c:"News from the last 7 days by type (Korea + global)",
     cc4t:"Key themes, last 7 days", cc4c:"Keywords spanning research and industry",
     unitCount:"", unitEok:"",
-    calloutR:"<b>How these were collected:</b> research items are found by <b>Crossref registration date (created)</b> within the 7-day window, while each card shows the publication (issue) date — which differs from registration and can be month-only or even ahead, such as 2027-02. Today (27–28 Nov registrations) 12 papers were added from 62 keyword candidates across 27 journals (2 per journal at most; non-battery, zinc/flow-battery and catalysis hits dropped). None of 57 ChemRxiv records was battery work, and arXiv had no submissions in the window. All 27 ISSNs matched; nothing was truncated. Elsevier items (J. Power Sources, ESM, Electrochim. Acta) and the abstract-less Nature Nanotechnology paper are described from the title; OpenAlex has not indexed today’s papers, so affiliations appear only where Crossref lists them.",
-    calloutI:"<b>Caveats:</b> four items today — Samsung SDI’s 751 MW in the third ESS central-contract auction and Sebang Lithium Battery’s Ohio ESS module lines (both read in full at TheElec), CATL’s 100 kWh swappable pack (electrive) and Narada Power’s losses and bottom bankability rating (Energy-Storage.news). The last two article pages were blocked (403), so they are written from the RSS summaries. BASF–CATL, Fortum’s recycled samples and the equipment-maker recovery story were already on the page and were not re-added.",
-    calloutA:"<b>Annual archive:</b> battery papers from 11 top-tier journals only. The 27–28 Nov registrations added one — a Nature Nanotechnology electrolyte for low-temperature 48 V modules — bringing it to 253 (Joule dates are month-only). Entries without a Crossref abstract are described from the title. The nature.com Featured fetch is tried on Mondays only and failed again on 23 Nov — <b>the ★ marks were inferred from Crossref signals alone and may be under-inclusive</b>.",
-    calloutS:"<b>General science news:</b> two items today — life: two counter-twisting microscopic spirals inside the narwhal’s tusk (PSI, ScienceDaily 27 Nov); space: JWST’s dust ‘fingerprints’ in Cassiopeia A (Sci.News 27 Nov). Dates confirmed at the source. The window holds 13.",
+    calloutR:"<b>How these were collected:</b> research items are found by <b>Crossref registration date (created)</b> within the 7-day window, while each card shows the publication (issue) date — which differs from registration and can be month-only or even ahead, such as 2027-02. Today (28–29 Nov registrations, a light weekend) 5 papers were added from 13 keyword candidates across 27 journals (2 per journal at most; supercapacitor, zinc–air and non-battery hits dropped). ChemRxiv registered nothing and arXiv had no submissions in the window. All 27 ISSNs matched; nothing was truncated. Elsevier items (J. Power Sources, ESM, Nano Energy and others) are described from the title; OpenAlex has not indexed the newest papers, so affiliations appear only where Crossref lists them.",
+    calloutI:"<b>Caveats:</b> no new industry items today (28–29 Nov, a weekend). TheElec, electrive, battery-news.de and Energy-Storage.news feeds plus a web search were checked; the only in-window stories were out-of-scope e-truck and construction-machinery news. The 19 items in the window were added over the previous six days; some (electrive, Energy-Storage.news) are written from RSS summaries because the article pages were blocked.",
+    calloutA:"<b>Annual archive:</b> battery papers from 11 top-tier journals only. None of the 11 journals registered new works on 28–29 Nov, so it stays at 253 (Joule dates are month-only). Entries without a Crossref abstract are described from the title. The nature.com Featured fetch is tried on Mondays only and failed again on 23 Nov — <b>the ★ marks were inferred from Crossref signals alone and may be under-inclusive</b>.",
+    calloutS:"<b>General science news:</b> two items today — technology: a pigment-free, non-fading coating coloured by silicon spheres (Kobe Univ., ScienceDaily 28 Nov); space: LAP1-B, the most chemically primitive galaxy yet found by JWST (Kanazawa Univ., ScienceDaily 27 Nov, posted after the last update). Dates confirmed at the source. The window holds 14.",
     footSrc:"<b>Sources:</b> see the link on each card. Research items were confirmed through the Crossref API (22 research journals and 11 archive journals, by registration date), the arXiv API and ChemRxiv via the Crossref prefix 10.26434, with affiliations from OpenAlex. Industry items come from primary sources, Korean reports and trade press (DIGITIMES, CnEVPost and others), science items from ScienceDaily, NASA and others.",
-    footNote:"Updated 28 November 2026. The 7-day window carries 71 research, 19 industry and 13 science items, of which 12, 4 and 2 are new today. The annual archive gained one entry today and stands at 253.",
+    footNote:"Updated 29 November 2026. The 7-day window carries 68 research, 19 industry and 14 science items, of which 5, 0 and 2 are new today. The annual archive gained no entries today and stands at 253.",
     themes:[
-      ["Electrolytes aimed at high voltage, cold and safety","Nonpolar micro-environment solvation for a 604 Wh/kg 23.5 Ah pouch cell (Adv. Mater.) · entropy-compensated electrolyte runs Si-anode cells at −20°C and 400 Wh/kg (Angew., Xi’an Jiaotong) · a flame-retardant cellulose solid electrolyte for Li metal (ACS EL) · salt concentration, solvation and stability window linked quantitatively (Chem. Mater., Oxford) · a fluorinated amino-ester electrolyte takes a 22.4 Ah cell to 550 Wh/kg and through nail penetration (Adv. Mater., SJTU)"],
+      ["Electrolytes aimed at high voltage, cold and safety","In-cell activation of electrolyte additives stabilises NCM811||Li cells at high temperature (ACS Nano, Central South Univ.) · entropy-compensated electrolyte runs Si-anode cells at −20°C and 400 Wh/kg (Angew., Xi’an Jiaotong) · a flame-retardant cellulose solid electrolyte for Li metal (ACS EL) · electron-donating cosolvents take aqueous K-ion cells to 65,000 cycles (Adv. Mater., Tsinghua) ·a fluorinated amino-ester electrolyte takes a 22.4 Ah cell to 550 Wh/kg and through nail penetration (Adv. Mater., SJTU)"],
       ["Solid state: pressure, voids and silicon","Stress fields in the solid electrolyte throttle ion transport in thick composite cathodes (Angew., NTNU) · PO₄³⁻ cross-linked halide electrolyte at 2.8 mS/cm (JACS) · a halide mixed-conductor additive gives composite cathodes 6 C and 20,000 cycles (Adv. Mater., EIT Ningbo) ·a closo-hydridoborate interlayer charges Na solid-state cells to 50% in 30 s (ACS EL) · site-selective O/Se dual-doped argyrodite (Adv. Energy Mater.) ·Ni-rich H2–H3 phase evolution in solid-electrolyte cells (ESM)"],
       ["Sodium layered cathodes, anode-free cells and diagnostics","Mg/Ti/F curbs phase transitions and oxygen loss in an O3 cathode, 330 Wh/kg full cells (Adv. Mater.) · operando measurement of asymmetric mechanical deformation in O3-NFM composite cathodes (ChemRxiv, UMBC) · interfacial and subsurface stabilisation of O3 Na-Ni-Fe-Mn-O (Adv. Energy Mater.) · steric-asymmetry hyperconjugation for anode-free Na pouch cells (Angew.) · diagnostics too: in-cell fibre-optic sensing and a thermochromic early-warning coating (ESM, J. Power Sources)"],
       ["Recycling and electrode making, re-engineered","How trace Co and Cu contamination affects high-power cells (Electrochim. Acta) · degradation-insensitive direct regeneration of spent NCM523 (Adv. Mater.) · xanthan binder structure–performance links (Adv. Energy Mater.) · dry-coated NCM811 electrodes reinforced by in-situ polymerised interfaces (Adv. Energy Mater.) · Fortum’s battery-grade recycled-material samples · BASF sells its recycling business to Cylib · TiO₂ photocatalysis degrades PVDF and replenishes Li for low-energy repair of spent LFP (Angew., Central South Univ.)"],
@@ -433,8 +433,28 @@ const COMPANY_EN={"세방리튬배터리":"Sebang Lithium Battery","동화일렉
 /* ================= DATA ================= */
 /* RUN_DATE is written by scripts/daily-roll.js at the start of every run (KST date).
    Items whose `added` equals it get the "오늘 신규 / New today" badge. Never hand-edit. */
-const RUN_DATE = "2026-11-28";
+const RUN_DATE = "2026-11-29";
 const research = [
+  {cat:"셀",sub:"Li금속 셀",title:"Unlocking the Potential of Electrolyte Additives via In Situ Chemical Activation for Stable High-Temperature Lithium Metal Batteries",org:"Xu 외 (중남대)",org_en:"Xu et al. (Central South Univ.)",
+   journal:"ACS Nano",date:"2026-11-28",ver:true,added:"2026-11-29",link:"https://doi.org/10.1021/acsnano.6c18053",
+   desc:"2-클로로페닐 디클로로포스페이트와 LiNO₃를 반응시켜 잘 녹지 않는 LiNO₃를 반응성 높은 질산염 종과 LiPO₂Cl₂로 바꾸는 ‘첨가제 활성화’ 전략입니다. Li₃N/LiCl/Li₃PO₄ 중심의 SEI와 얇은 CEI를 형성하고 HF 생성을 억제해, 고온·확장 전압 조건에서 NCM811||Li 셀을 안정적으로 구동했습니다.",
+   desc_en:"An ‘additive activation’ strategy: reacting 2-chlorophenyl dichlorophosphate with LiNO₃ turns the poorly soluble nitrate into a reactive nitrate species plus LiPO₂Cl₂. The result is a Li₃N/LiCl/Li₃PO₄-rich SEI, a thin CEI on NCM811 and suppressed HF formation, giving stable NCM811||Li cycling at elevated temperature and extended voltage."},
+  {cat:"공정",sub:"업사이클링",title:"In Situ Mn–Fe Redox Coupling Enables Nanoscale Elemental Homogeneity and Crystal Reconstruction of Spent LiFePO4 into High-Performance LiMnxFe1–xPO4",org:"He 외 (충칭대)",org_en:"He et al. (Chongqing Univ.)",
+   journal:"ACS Nano",date:"2026-11-28",ver:true,added:"2026-11-29",link:"https://doi.org/10.1021/acsnano.6c19436",
+   desc:"MnO₂를 산화제이자 Mn 공급원으로 써서 폐 LFP를 침출·공침·소성해 고전압 LMFP 양극으로 업사이클링했습니다. 재생 LMFP는 432 Wh/kg(폐 LFP 대비 36%↑), 1 C 1,000사이클 후 95.06% 유지를 보였고, 기존 습식제련 대비 수익이 330%로 추산됐습니다.",
+   desc_en:"Uses MnO₂ as both oxidant and Mn source to leach, co-precipitate and calcine spent LFP into high-voltage LMFP. The regenerated cathode reaches 432 Wh/kg (36% above the spent LFP) with 95.06% retention after 1,000 cycles at 1C; a techno-economic estimate puts revenue at 330% of conventional hydrometallurgy."},
+  {cat:"소재",sub:"수계 전지",title:"Deciphering the Electron‐Donating Effect in Cosolvent Chemistry to Engineer Weak Interactions for High‐Performance Aqueous Potassium‐Ion Batteries",org:"Zhang 외 (칭화대 선전국제대학원)",org_en:"Zhang et al. (Tsinghua Shenzhen Int’l Graduate School)",
+   journal:"Advanced Materials",date:"2026-11-27",ver:true,added:"2026-11-29",link:"https://doi.org/10.1002/adma.75850",
+   desc:"공용매의 전자공여 능력을 기준으로 수계 칼륨이온전지 전해액을 설계해, 3.9 mol/kg 저농도·불연성 전해액에서 3.9 V 전위창을 얻었습니다. Mn-rich 프러시안 블루 양극/KTi₂(PO₄)₃ 음극 전셀이 124 Wh/kg, 6만5천 사이클, −40~60 °C 작동을 보였습니다.",
+   desc_en:"An electron-donating-ability rule for choosing cosolvents in aqueous K-ion electrolytes yields a non-flammable 3.9 mol/kg electrolyte with a 3.9 V window. A Mn-rich Prussian blue / KTi₂(PO₄)₃ full cell delivers 124 Wh/kg, 65,000 cycles and −40 to +60 °C operation; a 2.3 mAh/cm² pouch keeps 81.5% after 5,000 cycles at 3C."},
+  {cat:"소재",sub:"프러시안 블루 양극",title:"AI-Driven Development of Near-Surface-Reconstructed M–O(H)/High-Entropy Prussian Blue Analogue Composite Cathodes",org:"Guo 외 (중국과기대)",org_en:"Guo et al. (USTC)",
+   journal:"JACS",date:"2026-11-28",ver:true,added:"2026-11-29",link:"https://doi.org/10.1021/jacs.6c16261",
+   desc:"로봇 실험(AI-Chemist)과 머신러닝 폐루프 최적화로 수계 칼륨이온전지용 고엔트로피 PBA 조성을 찾고, 고전압 활성화로 표면을 M–O(H)/PBA 복합체로 재구성했습니다. 1.5 A/g에서 340 mAh/g, 30 A/g에서 141 mAh/g을 내고 2만2천 사이클 후 101 mAh/g을 유지했습니다(3전극).",
+   desc_en:"Robotic AI-Chemist experiments and ML-guided closed-loop optimisation pick a high-entropy PBA for aqueous K-ion cells; high-voltage activation then reconstructs its surface into an M–O(H)/PBA composite. It gives 340 mAh/g at 1.5 A/g, 141 mAh/g at 30 A/g, and 101 mAh/g after 22,000 cycles (three-electrode)."},
+  {cat:"소재",sub:"나트륨",title:"Nonplanar Electron-Deficient Intermediate-Driven Controllable Growth of Carbon Nanosheets toward Enhanced Sodium-Ion Transport Kinetics",org:"Chai 외",org_en:"Chai et al.",
+   journal:"Nano Energy",date:"2026-11",ver:true,added:"2026-11-29",link:"https://doi.org/10.1016/j.nanoen.2026.112668",
+   desc:"비평면 전자결핍 중간체를 이용해 탄소 나노시트의 성장을 제어하고, 이를 통해 나트륨이온 수송 속도를 높인 탄소 음극 소재 연구입니다.",
+   desc_en:"Uses a nonplanar, electron-deficient intermediate to control the growth of carbon nanosheets, aimed at faster sodium-ion transport kinetics in carbon anodes."},
   {cat:"셀",sub:"저온 전해질",title:"Dual-cation solvation-tailored electrolyte solutions for low-temperature 48-V/30-Ah lithium-ion battery modules",org:"Liang 외",org_en:"Liang et al.",
    journal:"Nature Nanotechnology",date:"2026-11-27",ver:true,added:"2026-11-28",link:"https://doi.org/10.1038/s41565-026-02339-2",
    desc:"두 종류의 양이온으로 용매화 구조를 조절한 전해액을 설계해, 저온에서 동작하는 48 V/30 Ah급 리튬이온 배터리 모듈까지 실증한 연구입니다. 소재 수준을 넘어 모듈 규모에서 저온 성능을 보인 점이 특징입니다.",
@@ -687,38 +707,6 @@ const research = [
    journal:"Journal of Power Sources",date:"2027-02",ver:true,added:"2026-11-23",link:"https://doi.org/10.1016/j.jpowsour.2026.242006",
    desc:"온도에 따라 색이 바뀌는 난연 코팅과 엣지 비전(카메라) 인식을 결합해 리튬이온 전지의 열 이상을 조기에 경고하는 방법입니다.",
    desc_en:"Combines a flame-retardant thermochromic coating with edge-vision camera detection to give early warning of thermal abnormalities in Li-ion batteries."},
-  {cat:"소재",sub:"Li금속 전해질 용매화",title:"Nonpolar Micro‐Environment‐Induced Solvation Field Engineering Enables 600 Wh Kg−1 High‐Voltage Lithium Metal Pouch Cells",org:"Ding 외",org_en:"Ding et al.",
-   journal:"Advanced Materials",date:"2026-11-20",ver:true,added:"2026-11-22",link:"https://doi.org/10.1002/adma.75821",
-   desc:"프로필 프로피오네이트가 Li⁺에 배위하면서 프로필 사슬로 Li⁺ 주변에 비극성 미세환경을 만들어, 일반 염 농도에서도 접촉 이온쌍 위주 용매화와 LiF/LiPO2F2 계면을 유도하는 전해질입니다. 4.2 Ah Li||NCM88 파우치셀(약 425 Wh/kg)이 200사이클 후 87.7%를 유지했고, 23.5 Ah Li||NCM95 파우치셀은 604 Wh/kg를 달성했습니다.",
-   desc_en:"Propyl propionate coordinates Li⁺ while its propyl chain builds a nonpolar micro-environment around it, driving a contact-ion-pair-dominated solvation structure and a LiF/LiPO2F2 interphase at conventional salt concentration. A 4.2 Ah Li||NCM88 pouch cell (~425 Wh/kg) kept 87.7% after 200 cycles, and a 23.5 Ah Li||NCM95 pouch cell reached 604 Wh/kg."},
-  {cat:"소재",sub:"고체전해질",title:"Al/F Co‐Doped Sulfide Electrolyte for Durable All‐Solid‐State Lithium‐Organic Batteries",org:"Li 외 (선전대)",org_en:"Li et al. (Shenzhen Univ.)",
-   journal:"Advanced Energy Materials",date:"2026-11-21",ver:true,added:"2026-11-22",link:"https://doi.org/10.1002/aenm.71853",
-   desc:"카르보닐계 유기 양극이 황화물 전해질과 반응하는 문제를 막기 위해, HSAB 이론에 따라 아지로다이트에 Al/F를 이중 치환한 Li5.7Al0.1P0.9S4.5Cl1.2F0.3를 설계했습니다. 이온전도도 3.8 mS/cm를 유지하며, ATO 양극 전고체 리튬금속전지가 5 C·60 °C에서 2000사이클 후 81%를 유지했습니다.",
-   desc_en:"To stop carbonyl organic cathodes reacting with sulfide electrolytes, the authors use hard–soft acid–base theory to design an Al/F dual-substituted argyrodite, Li5.7Al0.1P0.9S4.5Cl1.2F0.3. It keeps 3.8 mS/cm ionic conductivity, and an all-solid-state Li-metal cell with an ATO cathode retained 81% after 2000 cycles at 5 C and 60 °C."},
-  {cat:"소재",sub:"음이온 산화환원",title:"Stabilizing High‐Voltage Oxygen Holes via π‐Bonding Mediated Frontier‐Orbital Character Inversion in Intermediate‐Regime Oxide Cathodes",org:"Li 외 (중국과학기술대)",org_en:"Li et al. (USTC)",
-   journal:"Angewandte Chemie Int. Ed.",date:"2026-11-20",ver:true,added:"2026-11-22",link:"https://doi.org/10.1002/anie.4101340",
-   desc:"Li2RuO3에서 Ru–O π 결합을 조절해, 탈리튬화 중 ‘프런티어 오비탈 특성 반전’이 일어나며 O–O 이량화 없이 고전압 산소 정공 상태가 안정화됨을 방사광 분석으로 밝혔습니다. 모트–허바드와 전하이동 절연체의 중간 영역에 있는 산화물의 오비탈 설계 원리를 제시합니다.",
-   desc_en:"Tuning Ru–O π-bonding in Li2RuO3 triggers a frontier-orbital character inversion during delithiation that stabilises high-voltage oxygen-hole states without O–O dimerisation, as shown by synchrotron analysis. It offers an orbital-design rule for oxides sitting between the Mott–Hubbard and charge-transfer regimes."},
-  {cat:"셀",sub:"Li-S 전지",title:"Bidirectional Sulfur Redox Regulation Enabling Ultra‐Stable High‐Sulfur‐Loading All‐Solid‐State Lithium‐Sulfur Batteries",org:"Liu 외 (커틴대)",org_en:"Liu et al. (Curtin Univ.)",
-   journal:"Angewandte Chemie Int. Ed.",date:"2026-11-20",ver:true,added:"2026-11-22",link:"https://doi.org/10.1002/anie.6742507",
-   desc:"비정질–결정 복합 Li6.05P0.95Nb0.05S5Cl0.8I0.2 전해질에서 방전 시 Nb⁴⁺→Nb³⁺ 환원이 Li2S 생성을, 충전 시 I⁻/I2 산화환원 매개가 Li2S 산화를 돕는 ‘양방향’ 황 반응 조절을 구현했습니다. 황 로딩 6 mg/cm²에서 이용률 84.2%, 0.5 C 1500사이클 후 93.1%를 유지했습니다.",
-   desc_en:"An amorphous–crystalline Li6.05P0.95Nb0.05S5Cl0.8I0.2 electrolyte regulates sulfur redox in both directions: Nb⁴⁺→Nb³⁺ reduction promotes Li2S formation on discharge, and I⁻/I2 mediates Li2S oxidation on charge. At 6 mg/cm² sulfur it reached 84.2% utilisation and kept 93.1% after 1500 cycles at 0.5 C."},
-  {cat:"공정",sub:"전극 건조",title:"Migration behavior of binder and dispersant during drying of lithium-ion battery anodes",org:"Kumano 외",org_en:"Kumano et al.",
-   journal:"Journal of Power Sources",date:"2027-02",ver:true,added:"2026-11-22",link:"https://doi.org/10.1016/j.jpowsour.2026.242003",
-   desc:"리튬이온전지 음극 건조 과정에서 바인더와 분산제가 두께 방향으로 이동하는 거동을 분석한 연구입니다.",
-   desc_en:"Examines how binder and dispersant migrate through the coating during the drying of lithium-ion battery anodes."},
-  {cat:"셀",sub:"진단",title:"State-of-charge-dependent intercalation kinetics in NMC622 revealed by nonlinear frequency response analysis",org:"Ulrich 외",org_en:"Ulrich et al.",
-   journal:"Energy Storage Materials",date:"2026-11",ver:true,added:"2026-11-22",link:"https://doi.org/10.1016/j.ensm.2026.105654",
-   desc:"비선형 주파수 응답 분석(NFRA)으로 NMC622 양극의 충전 상태(SOC)에 따른 삽입 반응 속도 변화를 밝힌 연구입니다.",
-   desc_en:"Uses nonlinear frequency response analysis (NFRA) to resolve how intercalation kinetics in NMC622 cathodes change with state of charge."},
-  {cat:"소재",sub:"전해질",title:"Linking Solvation Structure, Activity, and Electronic Structure to Electrochemical Stability in Lithium-ion Battery Electrolytes",org:"Phelan 외 (옥스퍼드대)",org_en:"Phelan et al. (Univ. of Oxford)",
-   journal:"Chemistry of Materials",date:"2026-11-21",ver:true,added:"2026-11-22",link:"https://doi.org/10.1021/acs.chemmater.6c00938",
-   desc:"MD, 격자 유체 이론, XAS, DFT와 전기화학 측정을 결합해 EC/EMC 내 LiPF6 농도에 따라 용매화 구조·화학적 활동도·전자 구조가 바뀌며 전기화학 안정창이 넓어지는 과정을 정량적으로 연결했습니다. 활동도 변화가 네른스트 식을 통해 산화환원 전위 이동으로 이어짐을 보였습니다.",
-   desc_en:"Combines MD, lattice-fluid theory, XAS, DFT and electrochemistry to quantitatively link how LiPF6 concentration in EC/EMC reshapes solvation, species activity and electronic structure, widening the stability window. Activity changes translate into redox-potential shifts via the Nernst equation."},
-  {cat:"소재",sub:"Li-S 전지",title:"Interacting Cosolvents-Regulated Solvation for Rapid Quasi-Solid–State Sulfur Reactions in Li–S Batteries",org:"Shen 외 (베이징대)",org_en:"Shen et al. (Peking Univ.)",
-   journal:"ACS Nano",date:"2026-11-21",ver:true,added:"2026-11-22",link:"https://doi.org/10.1021/acsnano.6c12314",
-   desc:"약용매화 CPME와 중간 용매화 THF를 섞은 이중 용매 전해질로, 벌크에서는 폴리설파이드 용해를 억제하면서 전극 표면에서는 용액 매개 반응을 촉진해 준고체 황 반응을 빠르게 했습니다. 전해질/황 비 3 μL/mg에서 5.2 mAh/cm²를 냈고 2.44 Ah 파우치셀의 안정 구동도 시연했습니다.",
-   desc_en:"A binary electrolyte of weakly solvating CPME and moderately solvating THF keeps polysulfide dissolution low in the bulk but promotes a solution-mediated reaction at the electrode surface, speeding up quasi-solid-state sulfur conversion. Cells delivered 5.2 mAh/cm² at an E/S ratio of 3 μL/mg, and a 2.44 Ah pouch cell cycled stably."},
 ];
 
 const industry = [
@@ -801,6 +789,14 @@ const industry = [
 ];
 
 const science = [
+  {field:"기술",title:"Scientists create stunning, non-fading paint without a single pigment",source:"ScienceDaily / Kobe Univ.",
+   desc:"고베대 연구팀이 미세한 실리콘 구체로 구조색을 내는 무안료 코팅을 개발했습니다. 자동차 도료 같은 광택을 내면서도 바래지 않고 보는 각도에 따라 색이 크게 변하지 않으며, 여객기 전체의 색 층 무게가 우유 한 팩보다 가벼울 수 있다고 합니다.",
+   desc_en:"Kobe University researchers made a pigment-free coating whose structural colour comes from microscopic silicon spheres — glossy like car paint, fade-resistant and stable across viewing angles, and light enough that an airliner’s colour layer could weigh less than a carton of milk.",
+   date:"2026-11-28",ver:true,added:"2026-11-29",link:"https://www.sciencedaily.com/releases/2026/11/261127203630.htm"},
+  {field:"우주",title:"James Webb discovers a nearly pristine galaxy from 13 billion years ago",source:"ScienceDaily / Kanazawa Univ.",
+   desc:"웹 망원경과 중력렌즈로 빅뱅 8억 년 뒤의 초저광도 은하 LAP1-B를 분석한 결과, 산소 함량이 태양의 약 1/240로 지금까지 발견된 별 형성 은하 중 가장 원시적인 것으로 나타났습니다. 우리은하 근처 고대 왜소은하들의 ‘조상’일 가능성이 제기됩니다.",
+   desc_en:"Using JWST and gravitational lensing, a Kanazawa-led team found the ultra-faint galaxy LAP1-B, seen 800 million years after the Big Bang, has about 1/240 of the Sun’s oxygen — the most chemically primitive star-forming galaxy yet, and a candidate ancestor of ancient dwarf galaxies near the Milky Way.",
+   date:"2026-11-27",ver:true,added:"2026-11-29",link:"https://www.sciencedaily.com/releases/2026/11/261126063322.htm"},
   {field:"생명",title:"The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",source:"ScienceDaily / Paul Scherrer Institute",
    desc:"국제 연구팀이 고급 X선 영상으로 일각고래 엄니를 분석해, 서로 반대 방향으로 꼬인 두 개의 미세 나선 구조가 얽혀 있음을 발견했습니다. 밧줄처럼 꼬인 이 구조가 최대 2 m에 이르는 엄니에 강도·유연성·응력 저항성을 줍니다.",
    desc_en:"Advanced X-ray imaging shows the narwhal’s spiral tusk contains two intertwined microscopic spirals twisting in opposite directions — a rope-like architecture that gives the up-to-2-metre tooth its strength, flexibility and resistance to mechanical stress.",
@@ -849,10 +845,6 @@ const science = [
    desc:"요크대 연구팀이 AI 모델로 뇌 활동을 예측하는 기존 방식과 반대로, 기록된 뇌 활동으로 AI 내부를 예측하는 ‘역예측성’ 시험을 개발했습니다. 시각 인식 연구에 널리 쓰이는 인공신경망이 생각만큼 뇌와 같은 방식으로 정보를 처리하지 않을 수 있음을 보여 줍니다.",
    desc_en:"York University researchers developed a ‘reverse predictivity’ test that asks whether recorded brain activity can predict what happens inside AI models, rather than the usual reverse. It suggests the neural networks widely used to model visual recognition may not process information the way the brain does.",
    date:"2026-11-21",ver:true,added:"2026-11-23",link:"https://www.sciencedaily.com/releases/2026/11/261120075701.htm"},
-  {field:"물리",title:"A decades-old mystery about light could hold the key to faster internet",source:"ScienceDaily / KAIST",
-   desc:"KAIST 장민석 교수팀이 Caltech·표준과학연구원 등과 함께 뮐러 행렬 타원편광법으로 티탄산바륨(BTO)의 굴절률과 소광계수를 자외선부터 원적외선까지 정밀 측정했습니다. 복잡한 결정 구조 탓에 수십 년간 어려웠던 측정으로, 포켈스 효과를 쓰는 차세대 광변조기 설계의 기준값이 됩니다.",
-   desc_en:"A KAIST team led by Min Seok Jang, with Caltech and KRISS, used Mueller-matrix ellipsometry to measure barium titanate’s refractive index and extinction coefficient from the ultraviolet to the far-infrared — long elusive because of its complex crystal structure — giving a reliable baseline for Pockels-effect optical modulators.",
-   date:"2026-11-21",ver:true,added:"2026-11-22",link:"https://www.sciencedaily.com/releases/2026/11/261119194544.htm"},
 ];
 
 /* The weekly briefing. A narrative round-up, not a swept feed: it is written once a week
