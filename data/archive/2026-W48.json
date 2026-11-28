@@ -2,20 +2,70 @@
   "week": "2026-W48",
   "iso_year": 2026,
   "iso_week": 48,
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "note": {
     "ko": "주차별 스냅샷입니다. 페이지는 최근 7일 롤링 창이라, 이 파일은 그 주의 마지막 실행 시점 상태를 담습니다. 일별 기록은 data/archive/daily/ 에 있습니다.",
     "en": "A per-week snapshot. The page is a rolling 7-day window, so this file holds the state at the week's last run. Per-day records live in data/archive/daily/."
   },
   "counts": {
-    "research": 71,
+    "research": 68,
     "industry": 19,
-    "science": 13,
+    "science": 14,
     "jobs": 4,
     "postdoc": 13,
     "grants": 1
   },
   "research": [
+    {
+      "cat": "셀",
+      "sub": "Li금속 셀",
+      "title": "Unlocking the Potential of Electrolyte Additives via In Situ Chemical Activation for Stable High-Temperature Lithium Metal Batteries",
+      "org": "Xu et al. (Central South Univ.)",
+      "journal": "ACS Nano",
+      "date": "2026-11-28",
+      "added": "2026-11-29",
+      "link": "https://doi.org/10.1021/acsnano.6c18053"
+    },
+    {
+      "cat": "공정",
+      "sub": "업사이클링",
+      "title": "In Situ Mn–Fe Redox Coupling Enables Nanoscale Elemental Homogeneity and Crystal Reconstruction of Spent LiFePO4 into High-Performance LiMnxFe1–xPO4",
+      "org": "He et al. (Chongqing Univ.)",
+      "journal": "ACS Nano",
+      "date": "2026-11-28",
+      "added": "2026-11-29",
+      "link": "https://doi.org/10.1021/acsnano.6c19436"
+    },
+    {
+      "cat": "소재",
+      "sub": "수계 전지",
+      "title": "Deciphering the Electron‐Donating Effect in Cosolvent Chemistry to Engineer Weak Interactions for High‐Performance Aqueous Potassium‐Ion Batteries",
+      "org": "Zhang et al. (Tsinghua Shenzhen Int’l Graduate School)",
+      "journal": "Advanced Materials",
+      "date": "2026-11-27",
+      "added": "2026-11-29",
+      "link": "https://doi.org/10.1002/adma.75850"
+    },
+    {
+      "cat": "소재",
+      "sub": "프러시안 블루 양극",
+      "title": "AI-Driven Development of Near-Surface-Reconstructed M–O(H)/High-Entropy Prussian Blue Analogue Composite Cathodes",
+      "org": "Guo et al. (USTC)",
+      "journal": "JACS",
+      "date": "2026-11-28",
+      "added": "2026-11-29",
+      "link": "https://doi.org/10.1021/jacs.6c16261"
+    },
+    {
+      "cat": "소재",
+      "sub": "나트륨",
+      "title": "Nonplanar Electron-Deficient Intermediate-Driven Controllable Growth of Carbon Nanosheets toward Enhanced Sodium-Ion Transport Kinetics",
+      "org": "Chai et al.",
+      "journal": "Nano Energy",
+      "date": "2026-11",
+      "added": "2026-11-29",
+      "link": "https://doi.org/10.1016/j.nanoen.2026.112668"
+    },
     {
       "cat": "셀",
       "sub": "저온 전해질",
@@ -645,86 +695,6 @@
       "date": "2027-02",
       "added": "2026-11-23",
       "link": "https://doi.org/10.1016/j.jpowsour.2026.242006"
-    },
-    {
-      "cat": "소재",
-      "sub": "Li금속 전해질 용매화",
-      "title": "Nonpolar Micro‐Environment‐Induced Solvation Field Engineering Enables 600 Wh Kg−1 High‐Voltage Lithium Metal Pouch Cells",
-      "org": "Ding et al.",
-      "journal": "Advanced Materials",
-      "date": "2026-11-20",
-      "added": "2026-11-22",
-      "link": "https://doi.org/10.1002/adma.75821"
-    },
-    {
-      "cat": "소재",
-      "sub": "고체전해질",
-      "title": "Al/F Co‐Doped Sulfide Electrolyte for Durable All‐Solid‐State Lithium‐Organic Batteries",
-      "org": "Li et al. (Shenzhen Univ.)",
-      "journal": "Advanced Energy Materials",
-      "date": "2026-11-21",
-      "added": "2026-11-22",
-      "link": "https://doi.org/10.1002/aenm.71853"
-    },
-    {
-      "cat": "소재",
-      "sub": "음이온 산화환원",
-      "title": "Stabilizing High‐Voltage Oxygen Holes via π‐Bonding Mediated Frontier‐Orbital Character Inversion in Intermediate‐Regime Oxide Cathodes",
-      "org": "Li et al. (USTC)",
-      "journal": "Angewandte Chemie Int. Ed.",
-      "date": "2026-11-20",
-      "added": "2026-11-22",
-      "link": "https://doi.org/10.1002/anie.4101340"
-    },
-    {
-      "cat": "셀",
-      "sub": "Li-S 전지",
-      "title": "Bidirectional Sulfur Redox Regulation Enabling Ultra‐Stable High‐Sulfur‐Loading All‐Solid‐State Lithium‐Sulfur Batteries",
-      "org": "Liu et al. (Curtin Univ.)",
-      "journal": "Angewandte Chemie Int. Ed.",
-      "date": "2026-11-20",
-      "added": "2026-11-22",
-      "link": "https://doi.org/10.1002/anie.6742507"
-    },
-    {
-      "cat": "공정",
-      "sub": "전극 건조",
-      "title": "Migration behavior of binder and dispersant during drying of lithium-ion battery anodes",
-      "org": "Kumano et al.",
-      "journal": "Journal of Power Sources",
-      "date": "2027-02",
-      "added": "2026-11-22",
-      "link": "https://doi.org/10.1016/j.jpowsour.2026.242003"
-    },
-    {
-      "cat": "셀",
-      "sub": "진단",
-      "title": "State-of-charge-dependent intercalation kinetics in NMC622 revealed by nonlinear frequency response analysis",
-      "org": "Ulrich et al.",
-      "journal": "Energy Storage Materials",
-      "date": "2026-11",
-      "added": "2026-11-22",
-      "link": "https://doi.org/10.1016/j.ensm.2026.105654"
-    },
-    {
-      "cat": "소재",
-      "sub": "전해질",
-      "title": "Linking Solvation Structure, Activity, and Electronic Structure to Electrochemical Stability in Lithium-ion Battery Electrolytes",
-      "org": "Phelan et al. (Univ. of Oxford)",
-      "journal": "Chemistry of Materials",
-      "date": "2026-11-21",
-      "added": "2026-11-22",
-      "link": "https://doi.org/10.1021/acs.chemmater.6c00938"
-    },
-    {
-      "cat": "소재",
-      "sub": "Li-S 전지",
-      "title": "Interacting Cosolvents-Regulated Solvation for Rapid Quasi-Solid–State Sulfur Reactions in Li–S Batteries",
-      "org": "Shen et al. (Peking Univ.)",
-      "journal": "ACS Nano",
-      "date": "2026-11-21",
-      "added": "2026-11-22",
-      "link": "https://doi.org/10.1021/acsnano.6c12314"
     }
   ],
   "industry": [
@@ -883,6 +853,22 @@
   ],
   "science": [
     {
+      "field": "기술",
+      "title": "Scientists create stunning, non-fading paint without a single pigment",
+      "source": "ScienceDaily / Kobe Univ.",
+      "date": "2026-11-28",
+      "added": "2026-11-29",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm"
+    },
+    {
+      "field": "우주",
+      "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
+      "source": "ScienceDaily / Kanazawa Univ.",
+      "date": "2026-11-27",
+      "added": "2026-11-29",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm"
+    },
+    {
       "field": "생명",
       "title": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
       "source": "ScienceDaily / Paul Scherrer Institute",
@@ -977,14 +963,6 @@
       "date": "2026-11-21",
       "added": "2026-11-23",
       "link": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm"
-    },
-    {
-      "field": "물리",
-      "title": "A decades-old mystery about light could hold the key to faster internet",
-      "source": "ScienceDaily / KAIST",
-      "date": "2026-11-21",
-      "added": "2026-11-22",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261119194544.htm"
     }
   ],
   "student": {

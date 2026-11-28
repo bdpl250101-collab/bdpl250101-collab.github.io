@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -1111,6 +1111,42 @@
       "flag": false
     },
     {
+      "key": "daobin-liu|university-of-science-and-technology-of-china",
+      "pi": "Daobin Liu",
+      "org": "University of Science and Technology of China , , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/jacs.6c16261",
+          "date": "2026-11-28",
+          "journal": "JACS",
+          "title": "AI-Driven Development of Near-Surface-Reconstructed M–O(H)/High-Entropy Prussian Blue Analogue Composite Cathodes",
+          "link": "https://doi.org/10.1021/jacs.6c16261"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "dengyun-zhai|institute-of-materials-research-tsinghua-shenzhen-international-graduate-school-tsinghua-university-shenzhen-china",
+      "pi": "Dengyun Zhai",
+      "org": "Institute of Materials Research Tsinghua Shenzhen International Graduate School Tsinghua University  Shenzhen China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.75850",
+          "date": "2026-11-27",
+          "journal": "Advanced Materials",
+          "title": "Deciphering the Electron‐Donating Effect in Cosolvent Chemistry to Engineer Weak Interactions for High‐Performance Aqueous Potassium‐Ion Batteries",
+          "link": "https://doi.org/10.1002/adma.75850"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "deping-li|state-key-laboratory-of-precision-welding-amp-joining-of-materials-and-structures-school-of-materials-science-and-engineering-harbin-institute-of-technology-shenzhen-shenzhen-china",
       "pi": "Deping Li",
       "org": "State Key Laboratory of Precision Welding &amp; Joining of Materials and Structures, School of Materials Science and Engineering Harbin Institute of Technology (Shenzhen)  Shenzhen China",
@@ -1412,6 +1448,24 @@
           "journal": "J. Electrochemical Society",
           "title": "Linking Calendar and Cycle Ageing in Lithium-Ion Batteries through Consistent Parameterisation of an Electrochemical–Thermal Model",
           "link": "https://doi.org/10.1149/1945-7111/aeab0f"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "gen-chen|central-south-university",
+      "pi": "Gen Chen",
+      "org": "Central South University , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsnano.6c18053",
+          "date": "2026-11-28",
+          "journal": "ACS Nano",
+          "title": "Unlocking the Potential of Electrolyte Additives via In Situ Chemical Activation for Stable High-Temperature Lithium Metal Batteries",
+          "link": "https://doi.org/10.1021/acsnano.6c18053"
         }
       ],
       "flag": false
@@ -5611,6 +5665,24 @@
       "flag": false
     },
     {
+      "key": "xuewei-lv|chongqing-university",
+      "pi": "Xuewei Lv",
+      "org": "Chongqing University , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsnano.6c19436",
+          "date": "2026-11-28",
+          "journal": "ACS Nano",
+          "title": "In Situ Mn–Fe Redox Coupling Enables Nanoscale Elemental Homogeneity and Crystal Reconstruction of Spent LiFePO4 into High-Performance LiMnxFe1–xPO4",
+          "link": "https://doi.org/10.1021/acsnano.6c19436"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "ya-you|wuhan-university-of-technology",
       "pi": "Ya You",
       "org": "Wuhan University of Technology , ,",
@@ -8629,6 +8701,16 @@
       "link": "https://doi.org/10.1016/j.ensm.2026.105693",
       "orgs": [],
       "pi_guess": "Xianyou Wang",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.nanoen.2026.112668",
+      "date": "2026-11",
+      "journal": "Nano Energy",
+      "title": "Nonplanar Electron-Deficient Intermediate-Driven Controllable Growth of Carbon Nanosheets toward Enhanced Sodium-Ion Transport Kinetics",
+      "link": "https://doi.org/10.1016/j.nanoen.2026.112668",
+      "orgs": [],
+      "pi_guess": "Fangyuan Su",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
