@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -5534,6 +5534,24 @@
           "journal": "ACS Energy Letters",
           "title": "Pressure-Driven Topological Reconfiguration toward Fast-Charging Hard Carbon with Plateau-Capacity Retention",
           "link": "https://doi.org/10.1021/acsenergylett.6c02684"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "xing-long-wu|state-key-laboratory-of-integrated-optoelectronics-school-of-physics-key-laboratory-for-uv-emitting-materials-and-technology-of-ministry-of-education-northeast-normal-university-changchun-people-s-republic-of-china",
+      "pi": "Xing‐Long Wu",
+      "org": "State Key Laboratory of Integrated Optoelectronics School of Physics Key Laboratory for UV‐Emitting Materials and Technology of Ministry of Education Northeast Normal University  Changchun People's Republic of China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/anie.3570821",
+          "date": "2026-11-28",
+          "journal": "Angewandte Chemie Int. Ed.",
+          "title": "Molecular Solvation Programming Enables Adaptive Interphases for Scalable Cellulose‐Paper Solid‐State Lithium Batteries",
+          "link": "https://doi.org/10.1002/anie.3570821"
         }
       ],
       "flag": false
