@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -65,6 +65,32 @@
       ],
       "flag": true,
       "flagged_since": "2026-10-24"
+    },
+    {
+      "key": "guanglei-cui|qingdao-industrial-energy-storage-research-institute-qingdao-institute-of-bioenergy-and-bioprocess-technology-chinese-academy-of-sciences-qingdao-china",
+      "pi": "Guanglei Cui",
+      "org": "Qingdao Industrial Energy Storage Research Institute Qingdao Institute of Bioenergy and Bioprocess Technology Chinese Academy of Sciences Qingdao China",
+      "count": 2,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.75766",
+          "date": "2026-11-17",
+          "journal": "Advanced Materials",
+          "title": "Reconceptualizing Thermal Runaway Mechanisms in Sulfide Solid‐State Batteries via Dynamic Interfacial Reconstruction",
+          "link": "https://doi.org/10.1002/adma.75766"
+        },
+        {
+          "doi": "10.1002/adma.75961",
+          "date": "2026-12-02",
+          "journal": "Advanced Materials",
+          "title": "Engineering Flexible Manufacturing for Scaling Sulfide All‐Solid‐State Batteries",
+          "link": "https://doi.org/10.1002/adma.75961"
+        }
+      ],
+      "flag": true,
+      "flagged_since": "2026-12-03"
     },
     {
       "key": "hongge-pan|institute-of-science-and-technology-for-new-energy-xi-an-technological-university-xi-an-china",
@@ -476,6 +502,24 @@
           "journal": "Batteries & Supercaps",
           "title": "Operando Visualization of Dynamic Lithium and Electrolyte Transport in 18650-Type Lithium-Ion Cells",
           "link": "https://doi.org/10.1002/batt.70452"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "anatoliy-senyshyn|forschungsneutronenquelle-heinz-maier-leibnitz-zwe-frm-ii",
+      "pi": "Anatoliy Senyshyn",
+      "org": "Forschungsneutronenquelle Heinz Maier-Leibnitz ZWE-FRM-II",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1149/1945-7111/aec995",
+          "date": "2026-12-02",
+          "journal": "J. Electrochemical Society",
+          "title": "Multiscale Mapping of Lithium Distribution in Cylindrical Li Ion Cells Using Operando X Ray Diffraction and XRD CT",
+          "link": "https://doi.org/10.1149/1945-7111/aec995"
         }
       ],
       "flag": false
@@ -1597,24 +1641,6 @@
       "flag": false
     },
     {
-      "key": "guanglei-cui|qingdao-industrial-energy-storage-research-institute-qingdao-institute-of-bioenergy-and-bioprocess-technology-chinese-academy-of-sciences-qingdao-china",
-      "pi": "Guanglei Cui",
-      "org": "Qingdao Industrial Energy Storage Research Institute Qingdao Institute of Bioenergy and Bioprocess Technology Chinese Academy of Sciences Qingdao China",
-      "count": 1,
-      "corresponding_confirmed": false,
-      "resolved_by": "crossref-last-author",
-      "papers": [
-        {
-          "doi": "10.1002/adma.75766",
-          "date": "2026-11-17",
-          "journal": "Advanced Materials",
-          "title": "Reconceptualizing Thermal Runaway Mechanisms in Sulfide Solid‐State Batteries via Dynamic Interfacial Reconstruction",
-          "link": "https://doi.org/10.1002/adma.75766"
-        }
-      ],
-      "flag": false
-    },
-    {
       "key": "guanglei-cui|qingdao-new-energy-shandong-laboratory-qingdao-industrial-energy-storage-research-institute-qingdao-institute-of-bioenergy-and-bioprocess-technology-chinese-academy-of-sciences-qingdao-china",
       "pi": "Guanglei Cui",
       "org": "Qingdao New Energy Shandong Laboratory, Qingdao Industrial Energy Storage Research Institute, Qingdao Institute of Bioenergy and Bioprocess Technology Chinese Academy of Sciences  Qingdao China",
@@ -2155,6 +2181,24 @@
       "flag": false
     },
     {
+      "key": "huilin-pan|department-of-chemistry-zhejiang-university-hangzhou-china",
+      "pi": "Huilin Pan",
+      "org": "Department of Chemistry Zhejiang University  Hangzhou China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/anie.4334519",
+          "date": "2026-12-03",
+          "journal": "Angewandte Chemie Int. Ed.",
+          "title": "Structural Origin and Elimination of First‐Cycle Sodium Irreversibility in Na4Fe3(PO4)2P2O7",
+          "link": "https://doi.org/10.1002/anie.4334519"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "huiqiao-li|state-key-laboratory-of-materials-processing-and-die-and-mould-technology-school-of-materials-science-and-engineering-huazhong-university-of-science-and-technology-wuhan-hubei-people-s-republic-of-china",
       "pi": "Huiqiao Li",
       "org": "State Key Laboratory of Materials Processing and Die and Mould Technology School of Materials Science and Engineering Huazhong University of Science and Technology  Wuhan Hubei People's Republic of China",
@@ -2677,6 +2721,24 @@
       "flag": false
     },
     {
+      "key": "jiaqiang-huang|sustainable-energy-and-environment-thrust-and-guangzhou-municipal-key-laboratory-of-materials-informatics-the-hong-kong-university-of-science-and-technology-guangzhou-guangzhou-guangdong-china",
+      "pi": "Jiaqiang Huang",
+      "org": "Sustainable Energy and Environment Thrust and Guangzhou Municipal Key Laboratory of Materials Informatics The Hong Kong University of Science and Technology (Guangzhou)  Guangzhou Guangdong China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/aenm.71920",
+          "date": "2026-12-01",
+          "journal": "Advanced Energy Materials",
+          "title": "Thermodynamic and Microstructural Signatures of Battery Degradation Under Electric Flight Missions",
+          "link": "https://doi.org/10.1002/aenm.71920"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "jiarui-he|confucius-energy-storage-lab-school-of-energy-and-environment-southeast-university-nanjing-china",
       "pi": "Jiarui He",
       "org": "Confucius Energy Storage Lab School of Energy and Environment Southeast University  Nanjing China",
@@ -2852,6 +2914,24 @@
           "journal": "Small",
           "title": "Grain-Boundary Electronic Insulation and Interfacial Self-Passivation Synergistic Strategy for High-Performance All-Solid-State Lithium Batteries",
           "link": "https://doi.org/10.1002/smll.75699"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "jinyong-kim|hanyang-university-ansan-campus",
+      "pi": "Jinyong Kim",
+      "org": "Hanyang University - Ansan Campus",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1149/1945-7111/aec8b5",
+          "date": "2026-12-01",
+          "journal": "J. Electrochemical Society",
+          "title": "Electrochemical and Thermal Design of Large-Format Prismatic Lithium-Ion Cells",
+          "link": "https://doi.org/10.1149/1945-7111/aec8b5"
         }
       ],
       "flag": false
@@ -3163,6 +3243,24 @@
       "flag": false
     },
     {
+      "key": "klaus-lips|helmholtz-zentrum-berlin-fu-r-materialien-und-energie-gmbh",
+      "pi": "Klaus Lips",
+      "org": "Helmholtz-Zentrum Berlin für Materialien und Energie GmbH , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsnano.6c14773",
+          "date": "2026-12-02",
+          "journal": "ACS Nano",
+          "title": "Operando Monitoring of the Growth of Lithium Metal Dendrites Using EPR-on-a-Chip",
+          "link": "https://doi.org/10.1021/acsnano.6c14773"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "kyu-tae-lee|school-of-chemical-and-biological-engineering-institute-of-chemical-processes-institute-of-engineering-research-seoul-national-university-gwanak-gu-seoul-republic-of-korea",
       "pi": "Kyu Tae Lee",
       "org": "School of Chemical and Biological Engineering Institute of Chemical Processes Institute of Engineering Research Seoul National University  Gwanak‐gu Seoul Republic of Korea",
@@ -3428,6 +3526,24 @@
           "journal": "Advanced Energy Materials",
           "title": "Electrochemical and Mechanical Understanding of Extruded and Solvent-Cast Solid Polymer Electrolytes",
           "link": "https://doi.org/10.1002/aenm.71697"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "maria-r-lukatskaya|electrochemical-energy-systems-laboratory-department-of-mechanical-and-process-engineering",
+      "pi": "Maria R. Lukatskaya",
+      "org": "Electrochemical Energy Systems Laboratory, Department of Mechanical and Process Engineering",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.26434/chemrxiv.15013110/v1",
+          "date": "2026-12-01",
+          "journal": "ChemRxiv",
+          "title": "X-ray Photoelectron Spectroscopy Overestimates LiF in FSI-Derived Solid Electrolyte Interphases in Batteries",
+          "link": "https://doi.org/10.26434/chemrxiv.15013110/v1"
         }
       ],
       "flag": false
@@ -4531,6 +4647,24 @@
       "flag": false
     },
     {
+      "key": "shaohua-guo|nanjing-university",
+      "pi": "Shaohua Guo",
+      "org": "Nanjing University , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/jacs.6c18210",
+          "date": "2026-12-02",
+          "journal": "JACS",
+          "title": "Reversible Lattice Oxygen Redox below 4.0 V in Earth-Abundant Sodium Cathodes",
+          "link": "https://doi.org/10.1021/jacs.6c18210"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "shaohua-shen|international-research-center-for-renewable-energy-state-key-laboratory-of-multiphase-flow-in-power-engineering-xi-an-jiaotong-university-xi-an-china",
       "pi": "Shaohua Shen",
       "org": "International Research Center For Renewable Energy State Key Laboratory of Multiphase Flow in Power Engineering Xi'an Jiaotong University  Xi'an China",
@@ -4729,6 +4863,24 @@
       "flag": false
     },
     {
+      "key": "silke-christiansen|correlative-microscopy-and-materials-data-fraunhofer-institute-for-ceramic-technologies-and-systems-ikts-forchheim-germany",
+      "pi": "Silke Christiansen",
+      "org": "Correlative Microscopy and Materials Data Fraunhofer Institute for Ceramic Technologies and Systems (IKTS)  Forchheim Germany",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/batt.70557",
+          "date": "2026-11-30",
+          "journal": "Batteries & Supercaps",
+          "title": "Revisiting Accelerated Degradation Mechanisms in Na–NiCl2 Cells",
+          "link": "https://doi.org/10.1002/batt.70557"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "simon-lux|university-of-m-nster",
       "pi": "Simon Lux",
       "org": "University of Münster",
@@ -4760,6 +4912,24 @@
           "journal": "ACS Nano",
           "title": "Interplay of Adsorbed and Free Polymer Governs Microstructure and Processability of Battery Slurries",
           "link": "https://doi.org/10.1021/acsnano.6c10201"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "songyan-bai|fujian-key-laboratory-of-electrochemical-energy-storage-materials-college-of-chemistry-fuzhou-university-fuzhou-china",
+      "pi": "Songyan Bai",
+      "org": "Fujian Key Laboratory of Electrochemical Energy Storage Materials, College of Chemistry, Fuzhou University, Fuzhou, China.",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1126/science.aei8355",
+          "date": "2026-12-03",
+          "journal": "Science",
+          "title": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries",
+          "link": "https://doi.org/10.1126/science.aei8355"
         }
       ],
       "flag": false
@@ -4904,6 +5074,24 @@
           "journal": "Chemistry of Materials",
           "title": "A Stable and Highly Selective Sodium Solid-State Electrolyte — High-Energy Mechanochemical Treatment of Disodium Dodecahydridododecaborate",
           "link": "https://doi.org/10.1021/acs.chemmater.6c02020"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "ulrike-krewer|institut-f-r-angewandte-materialien-elektrochemische-technologien-iam-et-karlsruhe-institute-f-r-technologie-karlsruhe-germany",
+      "pi": "Ulrike Krewer",
+      "org": "Institut für Angewandte Materialien ‐ Elektrochemische Technologien (IAM‐ET) Karlsruhe Institute für Technologie Karlsruhe Germany",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/anie.4112374",
+          "date": "2026-11-30",
+          "journal": "Angewandte Chemie Int. Ed.",
+          "title": "Thermal Degradation Kinetics of Li‐Ion Battery Electrolytes",
+          "link": "https://doi.org/10.1002/anie.4112374"
         }
       ],
       "flag": false
@@ -5935,6 +6123,24 @@
       "flag": false
     },
     {
+      "key": "yi-cui|department-of-materials-science-and-engineering-stanford-university-stanford-california-usa",
+      "pi": "Yi Cui",
+      "org": "Department of Materials Science and Engineering Stanford University  Stanford California USA",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/aenm.71580",
+          "date": "2026-11-30",
+          "journal": "Advanced Energy Materials",
+          "title": "Sintered Copper Particles as a Porous Current Collector to Achieve Extreme Fast‐Charging in Lithium‐Ion Batteries",
+          "link": "https://doi.org/10.1002/aenm.71580"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "yidan-cao|tsinghua-university",
       "pi": "Yidan Cao",
       "org": "Tsinghua University , , ,",
@@ -6002,6 +6208,24 @@
           "journal": "Chemistry of Materials",
           "title": "Toward Dynamic Solvation Networks for Practical Lithium Metal Battery Electrolytes",
           "link": "https://doi.org/10.1021/acs.chemmater.6c02093"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "ying-wang|department-of-macromolecular-science-state-key-laboratory-of-molecular-engineering-of-polymers-fudan-university-shanghai-china",
+      "pi": "Ying Wang",
+      "org": "Department of Macromolecular Science, State Key Laboratory of Molecular Engineering of Polymers Fudan University  Shanghai China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/smll.76979",
+          "date": "2026-12-02",
+          "journal": "Small",
+          "title": "Feather‐Light and Silk‐Strong Nanofiber Separator by Extreme Alignment of Liquid‐Crystalline Polyelectrolyte",
+          "link": "https://doi.org/10.1002/smll.76979"
         }
       ],
       "flag": false
@@ -6601,6 +6825,24 @@
       "flag": false
     },
     {
+      "key": "yuping-wu|confucius-energy-storage-lab-key-laboratory-of-energy-thermal-conversion-and-control-of-ministry-of-education-school-of-energy-and-environment-amp-z-energy-storage-center-southeast-university-nanjing-china",
+      "pi": "Yuping Wu",
+      "org": "Confucius Energy Storage Lab Key Laboratory of Energy Thermal Conversion and Control of Ministry of Education School of Energy and Environment &amp; Z Energy Storage Center Southeast University  Nanjing China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.75930",
+          "date": "2026-12-02",
+          "journal": "Advanced Materials",
+          "title": "Electronic Spatial Confinement Stabilizing Lithium Metal Interfaces in Low‐Pressure Sulfide‐Based Solid‐State Batteries",
+          "link": "https://doi.org/10.1002/adma.75930"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "yushan-yan|university-of-delaware",
       "pi": "Yushan Yan",
       "org": "University of Delaware , , , ,",
@@ -6902,6 +7144,24 @@
           "journal": "Angewandte Chemie Int. Ed.",
           "title": "Carbonyl-Rich Polyimide Covalent Organic Frameworks as Anode Coating for Uniform Sodium Deposition",
           "link": "https://doi.org/10.1002/anie.3787629"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "zhongtao-li|china-university-of-petroleum-east-china",
+      "pi": "Zhongtao Li",
+      "org": "China University of Petroleum (East China) , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/jacs.6c19766",
+          "date": "2026-12-01",
+          "journal": "JACS",
+          "title": "Dual-Anchoring Solvation Programming in Polymer Electrolytes for Stable Lithium–Metal Batteries",
+          "link": "https://doi.org/10.1021/jacs.6c19766"
         }
       ],
       "flag": false
@@ -8729,6 +8989,86 @@
       "link": "https://doi.org/10.1016/j.nanoen.2026.112668",
       "orgs": [],
       "pi_guess": "Fangyuan Su",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1038/s41560-026-02168-6",
+      "date": "2026-12-03",
+      "journal": "Nature Energy",
+      "title": "Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory",
+      "link": "https://doi.org/10.1038/s41560-026-02168-6",
+      "orgs": [],
+      "pi_guess": "Dong-Joo Yoo",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242140",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Solvent-induced binder crystal reconstruction enables green and efficient separation of electrode sheets from spent lithium-ion batteries",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242140",
+      "orgs": [],
+      "pi_guess": "Kai Zhu",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242141",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Electrochemical–thermal–mechanical interplay in the calendar aging of lithium-ion batteries with SiOx/Graphite composite anodes",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242141",
+      "orgs": [],
+      "pi_guess": "Xiao-Guang Yang",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.electacta.2026.150581",
+      "date": "2026-12",
+      "journal": "Electrochimica Acta",
+      "title": "Balancing Electrochemical Stability and Defluorination in Fluorinated Electrolytes for Li-ion Battery: A Combined Density Functional Theory and Machine-learning Study",
+      "link": "https://doi.org/10.1016/j.electacta.2026.150581",
+      "orgs": [],
+      "pi_guess": "Jun Fan",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jechem.2026.11.037",
+      "date": "2026-12",
+      "journal": "Journal of Energy Chemistry",
+      "title": "Construction of an inorganic-rich cathode-electrolyte interphase for high-voltage lithium-ion batteries",
+      "link": "https://doi.org/10.1016/j.jechem.2026.11.037",
+      "orgs": [],
+      "pi_guess": "Wenping Sun",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105698",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "Silicon anodes in sulfide all-solid-state batteries: from half-cell validation to low-stack-pressure full cells",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105698",
+      "orgs": [],
+      "pi_guess": "Zhe Hu",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105694",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "Alkyl carbonate solvents reactivity with lattice oxygen released from Ni-rich layered cathodes: unraveling gassing mechanisms thanks to gas quantification",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105694",
+      "orgs": [],
+      "pi_guess": "Stephane Laruelle",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.nanoen.2026.112671",
+      "date": "2026-12",
+      "journal": "Nano Energy",
+      "title": "Beyond Relithiation: Coupled Restoration Pathways Govern Stage-Dependent Regeneration of Spent NMC Cathodes",
+      "link": "https://doi.org/10.1016/j.nanoen.2026.112671",
+      "orgs": [],
+      "pi_guess": "Madhavi Srinivasan",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
