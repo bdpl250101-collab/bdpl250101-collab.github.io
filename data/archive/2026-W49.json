@@ -2,20 +2,140 @@
   "week": "2026-W49",
   "iso_year": 2026,
   "iso_week": 49,
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "note": {
     "ko": "주차별 스냅샷입니다. 페이지는 최근 7일 롤링 창이라, 이 파일은 그 주의 마지막 실행 시점 상태를 담습니다. 일별 기록은 data/archive/daily/ 에 있습니다.",
     "en": "A per-week snapshot. The page is a rolling 7-day window, so this file holds the state at the week's last run. Per-day records live in data/archive/daily/."
   },
   "counts": {
     "research": 41,
-    "industry": 14,
+    "industry": 12,
     "science": 9,
     "jobs": 4,
     "postdoc": 12,
     "grants": 1
   },
   "research": [
+    {
+      "cat": "공정",
+      "sub": "전고체 제조",
+      "title": "Pressing Mode Determines Densification Uniformity and Dimensional Stability in Sulfide Solid‐State Batteries",
+      "org": "Agrawal et al. (NTNU)",
+      "journal": "Advanced Materials",
+      "date": "2026-12-04",
+      "added": "2026-12-05",
+      "link": "https://doi.org/10.1002/adma.75998"
+    },
+    {
+      "cat": "저널",
+      "sub": "무음극 전고체",
+      "title": "Anode‐Free Solid‐State Lithium Battery: Interfacial Failure and Countermeasures",
+      "org": "Wang et al. (Beihang Univ.)",
+      "journal": "Advanced Energy Materials",
+      "date": "2026-12-04",
+      "added": "2026-12-05",
+      "link": "https://doi.org/10.1002/aenm.71919"
+    },
+    {
+      "cat": "셀",
+      "sub": "드론용 전지",
+      "title": "Unraveling the Performance Boundaries of TiNb2O7 in Lithium Batteries for Drone Applications",
+      "org": "Wang et al. (Jilin Normal Univ.)",
+      "journal": "Advanced Energy Materials",
+      "date": "2026-12-04",
+      "added": "2026-12-05",
+      "link": "https://doi.org/10.1002/aenm.71900"
+    },
+    {
+      "cat": "소재",
+      "sub": "나트륨 층상 양극",
+      "title": "Crystal and Electronic Structure Regulation of High-Voltage O3-Type Na Layered Oxide Cathodes by Trivalent-Cation Cooperative Substitution",
+      "org": "Lu et al. (Inst. of Process Engineering, CAS)",
+      "journal": "JACS",
+      "date": "2026-12-04",
+      "added": "2026-12-05",
+      "link": "https://doi.org/10.1021/jacs.6c19245"
+    },
+    {
+      "cat": "소재",
+      "sub": "저온 전해질",
+      "title": "Dual Disruption of Cation Coordination Enables Ultralow‐Temperature Batteries",
+      "org": "Hu et al. (Huazhong Univ. of Sci. & Tech.)",
+      "journal": "Angewandte Chemie Int. Ed.",
+      "date": "2026-12-03",
+      "added": "2026-12-05",
+      "link": "https://doi.org/10.1002/anie.7002335"
+    },
+    {
+      "cat": "전극",
+      "sub": "바인더",
+      "title": "Phosphate–quaternary ammonium zwitterionic binder enabling dual-site polysulfide anchoring and fast Li+ transport for durable lithium–sulfur batteries",
+      "org": "Duan et al.",
+      "journal": "Journal of Power Sources",
+      "date": "2027-02",
+      "added": "2026-12-05",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242173"
+    },
+    {
+      "cat": "소재",
+      "sub": "하드카본",
+      "title": "From Collapse to Refinement: Pre‑carbonation Temperature Dictates the Rate Performance of Hard Carbon Anodes",
+      "org": "Pan et al.",
+      "journal": "Electrochimica Acta",
+      "date": "2026-12",
+      "added": "2026-12-05",
+      "link": "https://doi.org/10.1016/j.electacta.2026.150580"
+    },
+    {
+      "cat": "공정",
+      "sub": "재활용",
+      "title": "Defect-regulated surface engineering enables high-value direct regeneration of spent Ni-rich NCM cathodes",
+      "org": "Li et al.",
+      "journal": "Journal of Energy Chemistry",
+      "date": "2026-12",
+      "added": "2026-12-05",
+      "link": "https://doi.org/10.1016/j.jechem.2026.11.043"
+    },
+    {
+      "cat": "소재",
+      "sub": "나트륨 층상 양극",
+      "title": "High-Entropy Doping Regulates Stacking Chemistry and Suppresses Slab Gliding in O3-Dominated P2/O3 Sodium Layered Oxide Cathodes",
+      "org": "Tan et al.",
+      "journal": "Energy Storage Materials",
+      "date": "2026-12",
+      "added": "2026-12-05",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105710"
+    },
+    {
+      "cat": "소재",
+      "sub": "황화물 전고체 Li금속",
+      "title": "Synergistic Dual‐Phase Li‐Ga/LiI Interphase Decouples Ionic and Electronic Transport in Sulfide‐Based All‐Solid‐State Lithium Batteries",
+      "org": "Pang et al. (Huzhou Vocational & Technical College)",
+      "journal": "Small",
+      "date": "2026-12-03",
+      "added": "2026-12-05",
+      "link": "https://doi.org/10.1002/smll.76829"
+    },
+    {
+      "cat": "소재",
+      "sub": "LMFP 양극",
+      "title": "Dual-precursor engineering enables ultrastable high-loading LiFe0.4Mn0.6PO4 cathodes through chemo-mechanical regulation",
+      "org": "Niu et al.",
+      "journal": "Joule",
+      "date": "2026-12",
+      "added": "2026-12-05",
+      "link": "https://doi.org/10.1016/j.joule.2026.102754"
+    },
+    {
+      "cat": "저널",
+      "sub": "무음극 나트륨전지",
+      "title": "Benchmarking anode-free sodium metal batteries: sodium-inventory accounting and minimum reporting standards",
+      "org": "Aboubakr et al. (ICSI, Romania)",
+      "journal": "Energy & Environmental Science",
+      "date": "2026",
+      "added": "2026-12-05",
+      "link": "https://doi.org/10.1039/d6ee05975a"
+    },
     {
       "cat": "소재",
       "sub": "고체전해질",
@@ -305,129 +425,25 @@
       "date": "2026-11",
       "added": "2026-11-29",
       "link": "https://doi.org/10.1016/j.nanoen.2026.112668"
-    },
-    {
-      "cat": "셀",
-      "sub": "저온 전해질",
-      "title": "Dual-cation solvation-tailored electrolyte solutions for low-temperature 48-V/30-Ah lithium-ion battery modules",
-      "org": "Liang et al.",
-      "journal": "Nature Nanotechnology",
-      "date": "2026-11-27",
-      "added": "2026-11-28",
-      "link": "https://doi.org/10.1038/s41565-026-02339-2"
-    },
-    {
-      "cat": "전극",
-      "sub": "전고체 복합양극",
-      "title": "Halide‐Based Mixed Ionic‐Electronic Conductors Deliver High‐Rate and Long‐Life All‐Solid‐State Lithium Batteries",
-      "org": "Zhang et al. (Eastern Institute of Technology, Ningbo)",
-      "journal": "Advanced Materials",
-      "date": "2026-11-26",
-      "added": "2026-11-28",
-      "link": "https://doi.org/10.1002/adma.75832"
-    },
-    {
-      "cat": "전극",
-      "sub": "전고체 Li-S",
-      "title": "Tackling Lithium Transport Barriers for High‐Performance All‐Solid‐State Li2S Batteries With a Dual‐Functional Cathode Additive",
-      "org": "Yu et al. (Univ. of Waterloo)",
-      "journal": "Advanced Materials",
-      "date": "2026-11-27",
-      "added": "2026-11-28",
-      "link": "https://doi.org/10.1002/adma.75448"
-    },
-    {
-      "cat": "소재",
-      "sub": "겔 고분자 전해질",
-      "title": "Dissociation‐Migration Trade‐Off in Gel Polymer Electrolytes Enables Extreme‐Condition Lithium Metal Batteries",
-      "org": "Chen et al. (UESTC)",
-      "journal": "Advanced Energy Materials",
-      "date": "2026-11-26",
-      "added": "2026-11-28",
-      "link": "https://doi.org/10.1002/aenm.71897"
-    },
-    {
-      "cat": "소재",
-      "sub": "Na 층상 Mn 양극",
-      "title": "From Localized Mn Defect to Oxygen Loss: The Interplay of Jahn–Teller and Pseudo–Jahn–Teller Distortions",
-      "org": "Wang et al. (Nanjing Univ. of Sci. & Tech.)",
-      "journal": "JACS",
-      "date": "2026-11-27",
-      "added": "2026-11-28",
-      "link": "https://doi.org/10.1021/jacs.6c18977"
-    },
-    {
-      "cat": "소재",
-      "sub": "전해질 첨가제",
-      "title": "Stabilizing dual interfaces in high-voltage lithium metal batteries with a multifunctional additive",
-      "org": "Lv et al.",
-      "journal": "Journal of Power Sources",
-      "date": "2027-02",
-      "added": "2026-11-28",
-      "link": "https://doi.org/10.1016/j.jpowsour.2026.242071"
-    },
-    {
-      "cat": "공정",
-      "sub": "불순물 오염",
-      "title": "Comparative Analysis of Trace Cobalt and Copper Contamination Effects in Lithium-Ion Batteries for High-Power Applications",
-      "org": "Jabri et al.",
-      "journal": "Electrochimica Acta",
-      "date": "2026-11",
-      "added": "2026-11-28",
-      "link": "https://doi.org/10.1016/j.electacta.2026.150520"
-    },
-    {
-      "cat": "소재",
-      "sub": "하이니켈 양극",
-      "title": "Dual‑site Mg/Ta substitution coupled with in situ surface electronic modulation boosts cycling stability of ultrahigh‑Ni cathodes",
-      "org": "Wang et al.",
-      "journal": "Energy Storage Materials",
-      "date": "2026-11",
-      "added": "2026-11-28",
-      "link": "https://doi.org/10.1016/j.ensm.2026.105693"
-    },
-    {
-      "cat": "저널",
-      "sub": "재현성",
-      "title": "Cathode Provenance and Reproducibility in Coating Studies of Layered Oxide Materials",
-      "org": "Mereacre (KIT)",
-      "journal": "Batteries & Supercaps",
-      "date": "2026-11-27",
-      "added": "2026-11-28",
-      "link": "https://doi.org/10.1002/batt.70554"
-    },
-    {
-      "cat": "소재",
-      "sub": "Li금속 SEI",
-      "title": "From Halide Formation to Incorporation: The Role of Halogen Identity in the Solid−Electrolyte Interphase Formation",
-      "org": "Reiter et al. (ETH Zurich)",
-      "journal": "Chemistry of Materials",
-      "date": "2026-11-27",
-      "added": "2026-11-28",
-      "link": "https://doi.org/10.1021/acs.chemmater.6c01777"
-    },
-    {
-      "cat": "셀",
-      "sub": "Operando 응력",
-      "title": "Stress–Stoichiometry Mapping Enables Operando Tracking of Lithiation Dynamics in LiFePO4 Electrodes",
-      "org": "He et al. (USTC)",
-      "journal": "Small",
-      "date": "2026-11-27",
-      "added": "2026-11-28",
-      "link": "https://doi.org/10.1002/smll.76937"
-    },
-    {
-      "cat": "소재",
-      "sub": "준단결정 양극",
-      "title": "A Semi-single-crystal Architecture Bridging Polycrystalline and Single-Crystal NCM Cathodes",
-      "org": "Lee et al. (Inha Univ.)",
-      "journal": "ACS Energy Letters",
-      "date": "2026-11-27",
-      "added": "2026-11-28",
-      "link": "https://doi.org/10.1021/acsenergylett.6c02419"
     }
   ],
   "industry": [
+    {
+      "region": "해외",
+      "type": "정책",
+      "company": "Germany",
+      "date": "2026-12-04",
+      "added": "2026-12-05",
+      "link": "https://battery-news.de/en/2026/12/04/574-gigawatts-requested-54-gigawatts-committed-how-germanys-grid-connection-package-could-reshape-battery-storage/"
+    },
+    {
+      "region": "국내",
+      "type": "전망",
+      "company": "SK온",
+      "date": "2026-12-04",
+      "added": "2026-12-05",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16164"
+    },
     {
       "region": "국내",
       "type": "판매",
@@ -507,41 +523,25 @@
       "date": "2026-11-30",
       "added": "2026-12-04",
       "link": "https://battery-news.de/en/2026/11/30/amg-lithium-opens-solid-electrolyte-testing-lab-in-frankfurt-2/"
-    },
-    {
-      "region": "국내",
-      "type": "판매",
-      "company": "삼성SDI",
-      "date": "2026-11-27",
-      "added": "2026-11-28",
-      "link": "https://www.thelec.kr/news/articleView.html?idxno=66003"
-    },
-    {
-      "region": "국내",
-      "type": "공장/공정",
-      "company": "세방리튬배터리",
-      "date": "2026-11-27",
-      "added": "2026-11-28",
-      "link": "https://www.thelec.kr/news/articleView.html?idxno=66018"
-    },
-    {
-      "region": "해외",
-      "type": "신기술",
-      "company": "CATL",
-      "date": "2026-11-27",
-      "added": "2026-11-28",
-      "link": "https://www.electrive.com/2026/11/27/catl-introduces-100kwh-30-swappable-battery-for-passenger-cars/"
-    },
-    {
-      "region": "해외",
-      "type": "실적",
-      "company": "Narada Power",
-      "date": "2026-11-27",
-      "added": "2026-11-28",
-      "link": "https://www.energy-storage.news/continued-operating-losses-for-narada-power-as-battery-oem-falls-to-lowest-bankability-rating/"
     }
   ],
   "science": [
+    {
+      "field": "우주",
+      "title": "Tardigrades Can Survive Mars-Like Conditions, New Experiments Show",
+      "source": "Sci.News / Penn State",
+      "date": "2026-12-03",
+      "added": "2026-12-05",
+      "link": "https://www.sci.news/biology/mars-tardigrades-15238.html"
+    },
+    {
+      "field": "생명",
+      "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+      "source": "ScienceDaily / Leipzig Univ.",
+      "date": "2026-12-04",
+      "added": "2026-12-05",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
+    },
     {
       "field": "우주",
       "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
@@ -597,22 +597,6 @@
       "date": "2026-11-27",
       "added": "2026-11-29",
       "link": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm"
-    },
-    {
-      "field": "생명",
-      "title": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
-      "source": "ScienceDaily / Paul Scherrer Institute",
-      "date": "2026-11-27",
-      "added": "2026-11-28",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm"
-    },
-    {
-      "field": "우주",
-      "title": "Dust ‘Fingerprints’ in Cassiopeia A Hint at Original Star’s Pre-Explosion Shake-Up",
-      "source": "Sci.News / JWST",
-      "date": "2026-11-27",
-      "added": "2026-11-28",
-      "link": "https://www.sci.news/astronomy/cassiopeia-a-dust-fingerprints-15221.html"
     }
   ],
   "student": {
