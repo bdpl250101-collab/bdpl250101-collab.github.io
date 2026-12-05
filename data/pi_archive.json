@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -9235,6 +9235,66 @@
       "link": "https://doi.org/10.1016/j.joule.2026.102754",
       "orgs": [],
       "pi_guess": "Xin Su",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105715",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "Mismatch between cycling abnormalities and thermal runaway responses in lithium-ion batteries with manufacturing defects",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105715",
+      "orgs": [],
+      "pi_guess": "Yuejiu Zheng",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105714",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "High-Index-Facet-Textured Copper Current Collector for Anode-Free Lithium Metal Batteries",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105714",
+      "orgs": [],
+      "pi_guess": "Naiqing Zhang",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jechem.2026.11.045",
+      "date": "2026-12",
+      "journal": "Journal of Energy Chemistry",
+      "title": "Constructing long-lifespan PEO-based all-solid-state lithium-sulfurized poly(acrylonitrile) batteries through molecular coordination regulation",
+      "link": "https://doi.org/10.1016/j.jechem.2026.11.045",
+      "orgs": [],
+      "pi_guess": "Ting-Feng Yi",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242159",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Mitigating moisture-induced degradation of nickel-rich cobalt-free LiNi0.9Mn0.05Al0.05O2 (NMA) cathodes via poly(acrylic acid) surface coating",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242159",
+      "orgs": [],
+      "pi_guess": "Ferry Iskandar",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.electacta.2026.150593",
+      "date": "2026-12",
+      "journal": "Electrochimica Acta",
+      "title": "Lithium-ion Battery Model Parameterization: A fast characterization methodology combining impedance spectroscopy and thermodynamic considerations",
+      "link": "https://doi.org/10.1016/j.electacta.2026.150593",
+      "orgs": [],
+      "pi_guess": "Lise Daniel",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.electacta.2026.150589",
+      "date": "2026-12",
+      "journal": "Electrochimica Acta",
+      "title": "Poly(ether–ester)-based solid polymer electrolytes from radical ring-opening polymerisation of cyclic ketene acetals",
+      "link": "https://doi.org/10.1016/j.electacta.2026.150589",
+      "orgs": [],
+      "pi_guess": "Jonas Mindemark",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]

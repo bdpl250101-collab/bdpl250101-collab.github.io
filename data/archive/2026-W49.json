@@ -2,20 +2,80 @@
   "week": "2026-W49",
   "iso_year": 2026,
   "iso_week": 49,
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "note": {
     "ko": "주차별 스냅샷입니다. 페이지는 최근 7일 롤링 창이라, 이 파일은 그 주의 마지막 실행 시점 상태를 담습니다. 일별 기록은 data/archive/daily/ 에 있습니다.",
     "en": "A per-week snapshot. The page is a rolling 7-day window, so this file holds the state at the week's last run. Per-day records live in data/archive/daily/."
   },
   "counts": {
-    "research": 41,
-    "industry": 12,
+    "research": 42,
+    "industry": 13,
     "science": 9,
     "jobs": 4,
     "postdoc": 12,
     "grants": 1
   },
   "research": [
+    {
+      "cat": "셀",
+      "sub": "안전성",
+      "title": "Mismatch between cycling abnormalities and thermal runaway responses in lithium-ion batteries with manufacturing defects",
+      "org": "Yang et al.",
+      "journal": "Energy Storage Materials",
+      "date": "2026-12",
+      "added": "2026-12-06",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105715"
+    },
+    {
+      "cat": "전극",
+      "sub": "집전체",
+      "title": "High-Index-Facet-Textured Copper Current Collector for Anode-Free Lithium Metal Batteries",
+      "org": "Zhao et al.",
+      "journal": "Energy Storage Materials",
+      "date": "2026-12",
+      "added": "2026-12-06",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105714"
+    },
+    {
+      "cat": "셀",
+      "sub": "전고체 Li-S",
+      "title": "Constructing long-lifespan PEO-based all-solid-state lithium-sulfurized poly(acrylonitrile) batteries through molecular coordination regulation",
+      "org": "Liu et al.",
+      "journal": "Journal of Energy Chemistry",
+      "date": "2026-12",
+      "added": "2026-12-06",
+      "link": "https://doi.org/10.1016/j.jechem.2026.11.045"
+    },
+    {
+      "cat": "소재",
+      "sub": "하이니켈 양극",
+      "title": "Mitigating moisture-induced degradation of nickel-rich cobalt-free LiNi0.9Mn0.05Al0.05O2 (NMA) cathodes via poly(acrylic acid) surface coating",
+      "org": "Indriani et al.",
+      "journal": "Journal of Power Sources",
+      "date": "2027-02",
+      "added": "2026-12-06",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242159"
+    },
+    {
+      "cat": "셀",
+      "sub": "전기화학 모델",
+      "title": "Lithium-ion Battery Model Parameterization: A fast characterization methodology combining impedance spectroscopy and thermodynamic considerations",
+      "org": "Chandesris et al.",
+      "journal": "Electrochimica Acta",
+      "date": "2026-12",
+      "added": "2026-12-06",
+      "link": "https://doi.org/10.1016/j.electacta.2026.150593"
+    },
+    {
+      "cat": "소재",
+      "sub": "고분자 전해질",
+      "title": "Poly(ether–ester)-based solid polymer electrolytes from radical ring-opening polymerisation of cyclic ketene acetals",
+      "org": "Kumar et al.",
+      "journal": "Electrochimica Acta",
+      "date": "2026-12",
+      "added": "2026-12-06",
+      "link": "https://doi.org/10.1016/j.electacta.2026.150589"
+    },
     {
       "cat": "공정",
       "sub": "전고체 제조",
@@ -375,59 +435,17 @@
       "date": "2026-11-28",
       "added": "2026-11-30",
       "link": "https://doi.org/10.1002/anie.3570821"
-    },
-    {
-      "cat": "셀",
-      "sub": "Li금속 셀",
-      "title": "Unlocking the Potential of Electrolyte Additives via In Situ Chemical Activation for Stable High-Temperature Lithium Metal Batteries",
-      "org": "Xu et al. (Central South Univ.)",
-      "journal": "ACS Nano",
-      "date": "2026-11-28",
-      "added": "2026-11-29",
-      "link": "https://doi.org/10.1021/acsnano.6c18053"
-    },
-    {
-      "cat": "공정",
-      "sub": "업사이클링",
-      "title": "In Situ Mn–Fe Redox Coupling Enables Nanoscale Elemental Homogeneity and Crystal Reconstruction of Spent LiFePO4 into High-Performance LiMnxFe1–xPO4",
-      "org": "He et al. (Chongqing Univ.)",
-      "journal": "ACS Nano",
-      "date": "2026-11-28",
-      "added": "2026-11-29",
-      "link": "https://doi.org/10.1021/acsnano.6c19436"
-    },
-    {
-      "cat": "소재",
-      "sub": "수계 전지",
-      "title": "Deciphering the Electron‐Donating Effect in Cosolvent Chemistry to Engineer Weak Interactions for High‐Performance Aqueous Potassium‐Ion Batteries",
-      "org": "Zhang et al. (Tsinghua Shenzhen Int’l Graduate School)",
-      "journal": "Advanced Materials",
-      "date": "2026-11-27",
-      "added": "2026-11-29",
-      "link": "https://doi.org/10.1002/adma.75850"
-    },
-    {
-      "cat": "소재",
-      "sub": "프러시안 블루 양극",
-      "title": "AI-Driven Development of Near-Surface-Reconstructed M–O(H)/High-Entropy Prussian Blue Analogue Composite Cathodes",
-      "org": "Guo et al. (USTC)",
-      "journal": "JACS",
-      "date": "2026-11-28",
-      "added": "2026-11-29",
-      "link": "https://doi.org/10.1021/jacs.6c16261"
-    },
-    {
-      "cat": "소재",
-      "sub": "나트륨",
-      "title": "Nonplanar Electron-Deficient Intermediate-Driven Controllable Growth of Carbon Nanosheets toward Enhanced Sodium-Ion Transport Kinetics",
-      "org": "Chai et al.",
-      "journal": "Nano Energy",
-      "date": "2026-11",
-      "added": "2026-11-29",
-      "link": "https://doi.org/10.1016/j.nanoen.2026.112668"
     }
   ],
   "industry": [
+    {
+      "region": "해외",
+      "type": "정책",
+      "company": "United States",
+      "date": "2026-12-04",
+      "added": "2026-12-06",
+      "link": "https://www.utilitydive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876143/"
+    },
     {
       "region": "해외",
       "type": "정책",
@@ -528,6 +546,22 @@
   "science": [
     {
       "field": "우주",
+      "title": "Gaia’s Biggest Data Release Yet Reveals Thousands of Possible Exoplanets and Record Black Holes",
+      "source": "Sci.News / ESA",
+      "date": "2026-12-04",
+      "added": "2026-12-06",
+      "link": "https://www.sci.news/astronomy/gaias-data-release-4-15240.html"
+    },
+    {
+      "field": "기술",
+      "title": "Light reveals the invisible flaws in next-generation semiconductors",
+      "source": "ScienceDaily / NIMS (MANA)",
+      "date": "2026-12-04",
+      "added": "2026-12-06",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm"
+    },
+    {
+      "field": "우주",
       "title": "Tardigrades Can Survive Mars-Like Conditions, New Experiments Show",
       "source": "Sci.News / Penn State",
       "date": "2026-12-03",
@@ -581,22 +615,6 @@
       "date": "2026-11-28",
       "added": "2026-11-30",
       "link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
-    },
-    {
-      "field": "기술",
-      "title": "Scientists create stunning, non-fading paint without a single pigment",
-      "source": "ScienceDaily / Kobe Univ.",
-      "date": "2026-11-28",
-      "added": "2026-11-29",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm"
-    },
-    {
-      "field": "우주",
-      "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
-      "source": "ScienceDaily / Kanazawa Univ.",
-      "date": "2026-11-27",
-      "added": "2026-11-29",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm"
     }
   ],
   "student": {
