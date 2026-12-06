@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -5051,6 +5051,24 @@
       "flag": false
     },
     {
+      "key": "sunil-kumar|department-of-metallurgical-engineering-and-materials-science-indian-institute-of-technology-indore-simrol-india",
+      "pi": "Sunil Kumar",
+      "org": "Department of Metallurgical Engineering and Materials Science Indian Institute of Technology Indore  Simrol India",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/smll.77076",
+          "date": "2026-12-06",
+          "journal": "Small",
+          "title": "Asymmetric Electrolyte with Engineered Interfacial Layers for High‐Performance Solid‐State Lithium Metal Batteries",
+          "link": "https://doi.org/10.1002/smll.77076"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "taro-hitosugi|institute-of-science-tokyo-2-12-1-ookayama",
       "pi": "Taro Hitosugi",
       "org": "Institute of Science Tokyo , , 2-12-1 Ookayama , , ,",
@@ -5982,6 +6000,24 @@
           "journal": "ACS Nano",
           "title": "In Situ Mn–Fe Redox Coupling Enables Nanoscale Elemental Homogeneity and Crystal Reconstruction of Spent LiFePO4 into High-Performance LiMnxFe1–xPO4",
           "link": "https://doi.org/10.1021/acsnano.6c19436"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "xuzixu-cui|sanken-the-institute-of-scientific-and-industrial-research-osaka-university-osaka-japan",
+      "pi": "Xuzixu Cui",
+      "org": "SANKEN (The Institute of Scientific and Industrial Research) Osaka University  Osaka Japan",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/smll.77109",
+          "date": "2026-12-06",
+          "journal": "Small",
+          "title": "A Weakly Solvating and Nonflammable Fluorinated‐carbonate Electrolyte for 4.8 V Lithium Metal Batteries",
+          "link": "https://doi.org/10.1002/smll.77109"
         }
       ],
       "flag": false
@@ -9295,6 +9331,26 @@
       "link": "https://doi.org/10.1016/j.electacta.2026.150589",
       "orgs": [],
       "pi_guess": "Jonas Mindemark",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105713",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "Structural convergence of partially disordered Mn-rich cathodes",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105713",
+      "orgs": [],
+      "pi_guess": "Dong-Hwa Seo",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105717",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "High-Throughput Defect Engineering of LiFe0.5Mn1.5O4 Spinel Cathodes: Linking Fe point defects to electrochemical performance",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105717",
+      "orgs": [],
+      "pi_guess": "Montse Casas-Cabanas",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
