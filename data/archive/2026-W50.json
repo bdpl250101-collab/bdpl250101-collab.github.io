@@ -2,20 +2,130 @@
   "week": "2026-W50",
   "iso_year": 2026,
   "iso_week": 50,
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "note": {
     "ko": "주차별 스냅샷입니다. 페이지는 최근 7일 롤링 창이라, 이 파일은 그 주의 마지막 실행 시점 상태를 담습니다. 일별 기록은 data/archive/daily/ 에 있습니다.",
     "en": "A per-week snapshot. The page is a rolling 7-day window, so this file holds the state at the week's last run. Per-day records live in data/archive/daily/."
   },
   "counts": {
-    "research": 45,
-    "industry": 14,
-    "science": 10,
+    "research": 56,
+    "industry": 18,
+    "science": 12,
     "jobs": 3,
     "postdoc": 10,
     "grants": 1
   },
   "research": [
+    {
+      "cat": "소재",
+      "sub": "음이온 산화환원",
+      "title": "Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO4 as lithium battery cathodes",
+      "org": "Yu et al.",
+      "journal": "Nature Materials",
+      "date": "2026-12-07",
+      "added": "2026-12-08",
+      "link": "https://doi.org/10.1038/s41563-026-02818-w"
+    },
+    {
+      "cat": "소재",
+      "sub": "겔 고분자 전해질",
+      "title": "Dual Ion‐Dipole Bridging Gel Polymer Electrolyte for Wide‑Temperature Lithium Metal Batteries",
+      "org": "Zhao et al. (Central South Univ.)",
+      "journal": "Advanced Materials",
+      "date": "2026-12-06",
+      "added": "2026-12-08",
+      "link": "https://doi.org/10.1002/adma.75982"
+    },
+    {
+      "cat": "셀",
+      "sub": "수명 예측",
+      "title": "Degradation‐Diverse Training Enables Full Discharge‐Curve Reconstruction From Early Electrochemical Fingerprints",
+      "org": "Shin et al. (Seoul National Univ.)",
+      "journal": "Advanced Energy Materials",
+      "date": "2026-12-07",
+      "added": "2026-12-08",
+      "link": "https://doi.org/10.1002/aenm.71929"
+    },
+    {
+      "cat": "소재",
+      "sub": "아지로다이트 고체전해질",
+      "title": "Two‐Mode Rotational Dynamics of BH4− Enable Adaptive Li+ Transport in Argyrodite Solid Electrolytes",
+      "org": "Kang et al. (Sungkyunkwan Univ.)",
+      "journal": "Advanced Energy Materials",
+      "date": "2026-12-07",
+      "added": "2026-12-08",
+      "link": "https://doi.org/10.1002/aenm.71934"
+    },
+    {
+      "cat": "소재",
+      "sub": "고리형 에테르 전해질",
+      "title": "Engineering the Coordination Capability and Molecular Orbital Energies of Cyclic Ether Electrolytes for High-Voltage Lithium-Metal Batteries",
+      "org": "Yu et al. (Nankai Univ.)",
+      "journal": "JACS",
+      "date": "2026-12-07",
+      "added": "2026-12-08",
+      "link": "https://doi.org/10.1021/jacs.6c14500"
+    },
+    {
+      "cat": "소재",
+      "sub": "Si/C 음극",
+      "title": "Electrochemo-Mechanical Coupling for Reversible Lithiation in Carbon-Confined Nanosilicon",
+      "org": "Lin et al. (Xiamen Univ.)",
+      "journal": "JACS",
+      "date": "2026-12-07",
+      "added": "2026-12-08",
+      "link": "https://doi.org/10.1021/jacs.6c19998"
+    },
+    {
+      "cat": "전극",
+      "sub": "건식 전극",
+      "title": "Long-cycling lithium-metal batteries enabled by uniformly passivated nano lithium powder dry electrodes",
+      "org": "Jiang et al.",
+      "journal": "Journal of Power Sources",
+      "date": "2027-02",
+      "added": "2026-12-08",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242203"
+    },
+    {
+      "cat": "셀",
+      "sub": "EIS 진단",
+      "title": "Temperature-aware electrochemical impedance-based battery diagnostics with core temperature regime inference and impedance parameter compensation",
+      "org": "Shoa et al.",
+      "journal": "Journal of Power Sources",
+      "date": "2027-02",
+      "added": "2026-12-08",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242146"
+    },
+    {
+      "cat": "셀",
+      "sub": "파우치 셀 응력",
+      "title": "Internal-external stress decoupling reveals mechanical heterogeneity and early degradation in LiFePO4 pouch cells",
+      "org": "Huang et al.",
+      "journal": "Energy Storage Materials",
+      "date": "2026-12",
+      "added": "2026-12-08",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105720"
+    },
+    {
+      "cat": "소재",
+      "sub": "고전압 LCO",
+      "title": "Hierarchical Screening of Multi-Element Doping for High-Voltage LiCoO2 Cathodes",
+      "org": "Yao et al.",
+      "journal": "Energy Storage Materials",
+      "date": "2026-12",
+      "added": "2026-12-08",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105719"
+    },
+    {
+      "cat": "소재",
+      "sub": "Na 고체전해질",
+      "title": "Precursor Dimensionality Governs Ion Transport in Amorphous Sodium Oxychloride Electrolytes",
+      "org": "Yan et al. (Chinese Academy of Sciences)",
+      "journal": "ACS Energy Letters",
+      "date": "2026-12-07",
+      "added": "2026-12-08",
+      "link": "https://doi.org/10.1021/acsenergylett.6c03198"
+    },
     {
       "cat": "셀",
       "sub": "비대칭 고체전해질",
@@ -470,6 +580,38 @@
   "industry": [
     {
       "region": "국내",
+      "type": "공장/공정",
+      "company": "LG에너지솔루션",
+      "date": "2026-12-07",
+      "added": "2026-12-08",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66434"
+    },
+    {
+      "region": "국내",
+      "type": "신기술",
+      "company": "데스틴파워",
+      "date": "2026-12-07",
+      "added": "2026-12-08",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66449"
+    },
+    {
+      "region": "국내",
+      "type": "공장/공정",
+      "company": "디알티",
+      "date": "2026-12-07",
+      "added": "2026-12-08",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66460"
+    },
+    {
+      "region": "해외",
+      "type": "신기술",
+      "company": "BMW",
+      "date": "2026-12-07",
+      "added": "2026-12-08",
+      "link": "https://battery-news.de/en/2026/12/07/bmws-direct-battery-recycling-process-wins-german-sustainability-award/"
+    },
+    {
+      "region": "국내",
       "type": "판매",
       "company": "국내 배터리 3사",
       "date": "2026-12-06",
@@ -582,6 +724,22 @@
     }
   ],
   "science": [
+    {
+      "field": "물리",
+      "title": "Stretching diamonds unlocks a hidden quantum power",
+      "source": "ScienceDaily / SUTD",
+      "date": "2026-12-07",
+      "added": "2026-12-08",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm"
+    },
+    {
+      "field": "우주",
+      "title": "Uranus and Neptune look like twins, but their origins may be worlds apart",
+      "source": "ScienceDaily / SwRI",
+      "date": "2026-12-07",
+      "added": "2026-12-08",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm"
+    },
     {
       "field": "물리",
       "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -171,6 +171,32 @@
       "flagged_since": "2026-10-22"
     },
     {
+      "key": "jongwoo-lim|department-of-chemistry-seoul-national-university-seoul-republic-of-korea",
+      "pi": "Jongwoo Lim",
+      "org": "Department of Chemistry Seoul National University  Seoul Republic of Korea",
+      "count": 2,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/aenm.71746",
+          "date": "2026-10-26",
+          "journal": "Advanced Energy Materials",
+          "title": "Resolving the Structural Origin of Lattice Oxygen Release across Scales in Practical Lithium‐Manganese‐Rich Electrodes",
+          "link": "https://doi.org/10.1002/aenm.71746"
+        },
+        {
+          "doi": "10.1002/aenm.71929",
+          "date": "2026-12-07",
+          "journal": "Advanced Energy Materials",
+          "title": "Degradation‐Diverse Training Enables Full Discharge‐Curve Reconstruction From Early Electrochemical Fingerprints",
+          "link": "https://doi.org/10.1002/aenm.71929"
+        }
+      ],
+      "flag": true,
+      "flagged_since": "2026-12-07"
+    },
+    {
       "key": "jongwoo-lim|seoul-national-university-1-gwanak-ro-gwanak-gu",
       "pi": "Jongwoo Lim",
       "org": "Seoul National University , , 1 Gwanak-ro, Gwanak-gu , ,",
@@ -299,6 +325,32 @@
       ],
       "flag": true,
       "flagged_since": "2026-10-27"
+    },
+    {
+      "key": "yong-sheng-hu|chinese-academy-of-sciences",
+      "pi": "Yong-Sheng Hu",
+      "org": "Chinese Academy of Sciences , , ,",
+      "count": 2,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsenergylett.6c02972",
+          "date": "2026-10-22",
+          "journal": "ACS Energy Letters",
+          "title": "Low-Cost Iron/Manganese-Based Polyanionic Cathodes for Sustainable Na-Ion Batteries",
+          "link": "https://doi.org/10.1021/acsenergylett.6c02972"
+        },
+        {
+          "doi": "10.1021/acsenergylett.6c03198",
+          "date": "2026-12-07",
+          "journal": "ACS Energy Letters",
+          "title": "Precursor Dimensionality Governs Ion Transport in Amorphous Sodium Oxychloride Electrolytes",
+          "link": "https://doi.org/10.1021/acsenergylett.6c03198"
+        }
+      ],
+      "flag": true,
+      "flagged_since": "2026-12-07"
     },
     {
       "key": "yong-sheng-hu|institute-of-physics-chinese-academy-of-sciences",
@@ -1428,6 +1480,24 @@
           "journal": "Angewandte Chemie Int. Ed.",
           "title": "Cluster-Directed Solvation Engineering for Dual-Interface Stabilized Gel Polymer Electrolytes Enabling High-Voltage and Fast-Charging Lithium-Ion Batteries",
           "link": "https://doi.org/10.1002/anie.3651820"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "feixiang-wu|school-of-metallurgy-and-environment-central-south-university-changsha-p-r-china",
+      "pi": "Feixiang Wu",
+      "org": "School of Metallurgy and Environment Central South University  Changsha P.R. China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.75982",
+          "date": "2026-12-06",
+          "journal": "Advanced Materials",
+          "title": "Dual Ion‐Dipole Bridging Gel Polymer Electrolyte for Wide‑Temperature Lithium Metal Batteries",
+          "link": "https://doi.org/10.1002/adma.75982"
         }
       ],
       "flag": false
@@ -3017,24 +3087,6 @@
       "flag": false
     },
     {
-      "key": "jongwoo-lim|department-of-chemistry-seoul-national-university-seoul-republic-of-korea",
-      "pi": "Jongwoo Lim",
-      "org": "Department of Chemistry Seoul National University  Seoul Republic of Korea",
-      "count": 1,
-      "corresponding_confirmed": false,
-      "resolved_by": "crossref-last-author",
-      "papers": [
-        {
-          "doi": "10.1002/aenm.71746",
-          "date": "2026-10-26",
-          "journal": "Advanced Energy Materials",
-          "title": "Resolving the Structural Origin of Lattice Oxygen Release across Scales in Practical Lithium‐Manganese‐Rich Electrodes",
-          "link": "https://doi.org/10.1002/aenm.71746"
-        }
-      ],
-      "flag": false
-    },
-    {
       "key": "jun-cheng|xiamen-university",
       "pi": "Jun Cheng",
       "org": "Xiamen University , , ,",
@@ -4277,6 +4329,24 @@
       "flag": false
     },
     {
+      "key": "qing-zhao|nankai-university",
+      "pi": "Qing Zhao",
+      "org": "Nankai University , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/jacs.6c14500",
+          "date": "2026-12-07",
+          "journal": "JACS",
+          "title": "Engineering the Coordination Capability and Molecular Orbital Energies of Cyclic Ether Electrolytes for High-Voltage Lithium-Metal Batteries",
+          "link": "https://doi.org/10.1021/jacs.6c14500"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "qinghua-liang|school-of-rare-earth-university-of-science-and-technology-of-china-hefei-anhui-china",
       "pi": "Qinghua Liang",
       "org": "School of Rare Earth University of Science and Technology of China Hefei Anhui China",
@@ -4614,6 +4684,24 @@
           "journal": "ChemRxiv (preprint)",
           "title": "There is no knee in Ragone: clarifying battery energy and power fade using Ragone plots",
           "link": "https://doi.org/10.26434/chemrxiv.15005694/v2"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "sang-uck-lee|school-of-chemical-engineering-sungkyunkwan-university-suwon-republic-of-korea",
+      "pi": "Sang Uck Lee",
+      "org": "School of Chemical Engineering Sungkyunkwan University  Suwon Republic of Korea",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/aenm.71934",
+          "date": "2026-12-07",
+          "journal": "Advanced Energy Materials",
+          "title": "Two‐Mode Rotational Dynamics of BH4− Enable Adaptive Li+ Transport in Argyrodite Solid Electrolytes",
+          "link": "https://doi.org/10.1002/aenm.71934"
         }
       ],
       "flag": false
@@ -6455,24 +6543,6 @@
       "flag": false
     },
     {
-      "key": "yong-sheng-hu|chinese-academy-of-sciences",
-      "pi": "Yong-Sheng Hu",
-      "org": "Chinese Academy of Sciences , , ,",
-      "count": 1,
-      "corresponding_confirmed": false,
-      "resolved_by": "crossref-last-author",
-      "papers": [
-        {
-          "doi": "10.1021/acsenergylett.6c02972",
-          "date": "2026-10-22",
-          "journal": "ACS Energy Letters",
-          "title": "Low-Cost Iron/Manganese-Based Polyanionic Cathodes for Sustainable Na-Ion Batteries",
-          "link": "https://doi.org/10.1021/acsenergylett.6c02972"
-        }
-      ],
-      "flag": false
-    },
-    {
       "key": "yong-tae-kim|department-of-materials-science-and-engineering-pohang-university-of-science-and-technology-postech-pohang-republic-of-korea",
       "pi": "Yong‐Tae Kim",
       "org": "Department of Materials Science and Engineering Pohang University of Science and Technology (POSTECH)  Pohang Republic of Korea",
@@ -6522,6 +6592,24 @@
           "journal": "Angewandte Chemie Int. Ed.",
           "title": "Operando Quantifying Li Plating Processes in Lithium-Ion Pouch Cells",
           "link": "https://doi.org/10.1002/anie.1710608"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "yong-yang|xiamen-university",
+      "pi": "Yong Yang",
+      "org": "Xiamen University , , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/jacs.6c19998",
+          "date": "2026-12-07",
+          "journal": "JACS",
+          "title": "Electrochemo-Mechanical Coupling for Reversible Lithiation in Carbon-Confined Nanosilicon",
+          "link": "https://doi.org/10.1021/jacs.6c19998"
         }
       ],
       "flag": false
@@ -9351,6 +9439,56 @@
       "link": "https://doi.org/10.1016/j.ensm.2026.105717",
       "orgs": [],
       "pi_guess": "Montse Casas-Cabanas",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1038/s41563-026-02818-w",
+      "date": "2026-12-07",
+      "journal": "Nature Materials",
+      "title": "Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO4 as lithium battery cathodes",
+      "link": "https://doi.org/10.1038/s41563-026-02818-w",
+      "orgs": [],
+      "pi_guess": "Xiulei Ji",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242203",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Long-cycling lithium-metal batteries enabled by uniformly passivated nano lithium powder dry electrodes",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242203",
+      "orgs": [],
+      "pi_guess": "Hongxu Li",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242146",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Temperature-aware electrochemical impedance-based battery diagnostics with core temperature regime inference and impedance parameter compensation",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242146",
+      "orgs": [],
+      "pi_guess": "Shabnam Razmjooei",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105720",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "Internal-external stress decoupling reveals mechanical heterogeneity and early degradation in LiFePO4 pouch cells",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105720",
+      "orgs": [],
+      "pi_guess": "Ning Wang",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105719",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "Hierarchical Screening of Multi-Element Doping for High-Voltage LiCoO2 Cathodes",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105719",
+      "orgs": [],
+      "pi_guess": "Yong Xiang",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
