@@ -2,20 +2,120 @@
   "week": "2026-W50",
   "iso_year": 2026,
   "iso_week": 50,
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "note": {
     "ko": "주차별 스냅샷입니다. 페이지는 최근 7일 롤링 창이라, 이 파일은 그 주의 마지막 실행 시점 상태를 담습니다. 일별 기록은 data/archive/daily/ 에 있습니다.",
     "en": "A per-week snapshot. The page is a rolling 7-day window, so this file holds the state at the week's last run. Per-day records live in data/archive/daily/."
   },
   "counts": {
-    "research": 56,
-    "industry": 18,
-    "science": 12,
+    "research": 66,
+    "industry": 22,
+    "science": 13,
     "jobs": 3,
     "postdoc": 10,
     "grants": 1
   },
   "research": [
+    {
+      "cat": "소재",
+      "sub": "광온도 전해질",
+      "title": "Wide‐Temperature Sulfone‐Based Crystallinity Gap Electrolytes for High‐Voltage Lithium Metal Batteries",
+      "org": "Kim et al. (DGIST)",
+      "journal": "Advanced Energy Materials",
+      "date": "2026-12-07",
+      "added": "2026-12-09",
+      "link": "https://doi.org/10.1002/aenm.71921"
+    },
+    {
+      "cat": "소재",
+      "sub": "프리리튬화",
+      "title": "Interface‐Adaptive Catalysis Mediated High‐Decomposition‐Efficiency Prelithiation Agent for Practical Lithium‐Ion Batteries",
+      "org": "Gu et al. (Beihang Univ.)",
+      "journal": "Advanced Materials",
+      "date": "2026-12-07",
+      "added": "2026-12-09",
+      "link": "https://doi.org/10.1002/adma.75988"
+    },
+    {
+      "cat": "소재",
+      "sub": "Li-S 전지",
+      "title": "A Non‐Fluorinated Single‐Solvent Electrolyte Paradigm Enabling Li–S Batteries Operation From −20°C to 80°C",
+      "org": "Lin et al. (South China Normal Univ.)",
+      "journal": "Advanced Materials",
+      "date": "2026-12-07",
+      "added": "2026-12-09",
+      "link": "https://doi.org/10.1002/adma.75981"
+    },
+    {
+      "cat": "셀",
+      "sub": "안전성",
+      "title": "Structure-driven origins of thermal safety and flammability in highly concentrated lithium electrolytes",
+      "org": "Paillot et al.",
+      "journal": "Journal of Power Sources",
+      "date": "2027-02",
+      "added": "2026-12-09",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242171"
+    },
+    {
+      "cat": "셀",
+      "sub": "내부 단락 진단",
+      "title": "Failure analysis and internal short circuit prediction of lithium-ion batteries upon mechanical abuse based on the ultrasonic guided waves",
+      "org": "Shu et al.",
+      "journal": "Journal of Power Sources",
+      "date": "2027-02",
+      "added": "2026-12-09",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242199"
+    },
+    {
+      "cat": "소재",
+      "sub": "무음극 나트륨전지",
+      "title": "Sodium Mesoxalate as a Multifunctional Sacrificial Additive for Anode-Free Sodium Metal Batteries: Beyond Sodium Compensation",
+      "org": "Martínez-Ruiz et al.",
+      "journal": "Electrochimica Acta",
+      "date": "2026-12",
+      "added": "2026-12-09",
+      "link": "https://doi.org/10.1016/j.electacta.2026.150600"
+    },
+    {
+      "cat": "공정",
+      "sub": "양극 재활용",
+      "title": "Lithium-vacancy-assisted direct regeneration of spent NCM523 cathodes by hydrothermal activation and solid-state relithiation",
+      "org": "Lu et al.",
+      "journal": "Journal of Energy Chemistry",
+      "date": "2026-12",
+      "added": "2026-12-09",
+      "link": "https://doi.org/10.1016/j.jechem.2026.11.052"
+    },
+    {
+      "cat": "소재",
+      "sub": "분리막 코팅",
+      "title": "Synergistic Ion Desolvation and Transport in Coordination Nanochannels Enabling Long-Life Lithium Metal Pouch Cells",
+      "org": "Li et al. (Jianghan Univ.)",
+      "journal": "ACS Energy Letters",
+      "date": "2026-12-07",
+      "added": "2026-12-09",
+      "link": "https://doi.org/10.1021/acsenergylett.6c01742"
+    },
+    {
+      "cat": "셀",
+      "sub": "불연 전해질",
+      "title": "Entropy-Driven Phosphate Electrolytes Enabled by Differentiated Multianion Coordination for Safe Ah-Level Sodium-Ion Pouch Cells",
+      "org": "Zhou et al. (Wenzhou Univ.)",
+      "journal": "ACS Energy Letters",
+      "date": "2026-12-07",
+      "added": "2026-12-09",
+      "link": "https://doi.org/10.1021/acsenergylett.6c03432"
+    },
+    {
+      "cat": "공정",
+      "sub": "재활용",
+      "title": "A glocalized battery circular economy amidst the EU black mass export ban",
+      "org": "Yang et al.",
+      "journal": "Joule",
+      "date": "2026-12",
+      "added": "2026-12-09",
+      "link": "https://doi.org/10.1016/j.joule.2026.102783"
+    },
     {
       "cat": "소재",
       "sub": "음이온 산화환원",
@@ -580,6 +680,38 @@
   "industry": [
     {
       "region": "국내",
+      "type": "판매",
+      "company": "LG에너지솔루션",
+      "date": "2026-12-08",
+      "added": "2026-12-09",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66517"
+    },
+    {
+      "region": "국내",
+      "type": "정책",
+      "company": "한국배터리산업협회",
+      "date": "2026-12-08",
+      "added": "2026-12-09",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66553"
+    },
+    {
+      "region": "국내",
+      "type": "소재사",
+      "company": "동화일렉트로라이트",
+      "date": "2026-12-08",
+      "added": "2026-12-09",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66501"
+    },
+    {
+      "region": "해외",
+      "type": "신기술",
+      "company": "CATL",
+      "date": "2026-12-08",
+      "added": "2026-12-09",
+      "link": "https://cnevpost.com/2026/12/08/catl-powers-autoflight-v5000-matrix-passenger-evtol/"
+    },
+    {
+      "region": "국내",
       "type": "공장/공정",
       "company": "LG에너지솔루션",
       "date": "2026-12-07",
@@ -724,6 +856,14 @@
     }
   ],
   "science": [
+    {
+      "field": "기술",
+      "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+      "source": "ScienceDaily / Arizona State Univ.",
+      "date": "2026-12-07",
+      "added": "2026-12-09",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm"
+    },
     {
       "field": "물리",
       "title": "Stretching diamonds unlocks a hidden quantum power",

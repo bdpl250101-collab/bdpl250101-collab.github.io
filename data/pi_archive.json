@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -273,6 +273,32 @@
       ],
       "flag": true,
       "flagged_since": "2026-11-21"
+    },
+    {
+      "key": "shulei-chou|wenzhou-university",
+      "pi": "Shulei Chou",
+      "org": "Wenzhou University , , , ,",
+      "count": 2,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsenergylett.6c02299",
+          "date": "2026-10-02",
+          "journal": "ACS Energy Letters",
+          "title": "A Hybrid Phosphate–Ether Electrolyte for High-Temperature and High-Safety 18650 Cylindrical Sodium-Ion Batteries",
+          "link": "https://doi.org/10.1021/acsenergylett.6c02299"
+        },
+        {
+          "doi": "10.1021/acsenergylett.6c03432",
+          "date": "2026-12-07",
+          "journal": "ACS Energy Letters",
+          "title": "Entropy-Driven Phosphate Electrolytes Enabled by Differentiated Multianion Coordination for Safe Ah-Level Sodium-Ion Pouch Cells",
+          "link": "https://doi.org/10.1021/acsenergylett.6c03432"
+        }
+      ],
+      "flag": true,
+      "flagged_since": "2026-12-08"
     },
     {
       "key": "xianfeng-li|dalian-institute-of-chemical-physics-chinese-academy-of-sciences",
@@ -2146,6 +2172,24 @@
           "journal": "Small",
           "title": "Cabbage-Inspired Graphene Aerogel Microspheres as Efficient Micro-Reactors for High-Yield Production of Short Carbon Nanotubes Toward Li+ Battery",
           "link": "https://doi.org/10.1002/smll.75860"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "hochun-lee|department-of-energy-science-amp-engineering-dgist-daegu-republic-of-korea",
+      "pi": "Hochun Lee",
+      "org": "Department of Energy Science &amp; Engineering DGIST  Daegu Republic of Korea",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/aenm.71921",
+          "date": "2026-12-07",
+          "journal": "Advanced Energy Materials",
+          "title": "Wide‐Temperature Sulfone‐Based Crystallinity Gap Electrolytes for High‐Voltage Lithium Metal Batteries",
+          "link": "https://doi.org/10.1002/aenm.71921"
         }
       ],
       "flag": false
@@ -4293,6 +4337,24 @@
       "flag": false
     },
     {
+      "key": "qifeng-zheng|school-of-chemistry-guangzhou-key-laboratory-of-materials-for-energy-conversion-and-storage-south-china-normal-university-guangzhou-p-r-china",
+      "pi": "Qifeng Zheng",
+      "org": "School of Chemistry Guangzhou Key Laboratory of Materials for Energy Conversion and Storage South China Normal University  Guangzhou P.R. China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.75981",
+          "date": "2026-12-07",
+          "journal": "Advanced Materials",
+          "title": "A Non‐Fluorinated Single‐Solvent Electrolyte Paradigm Enabling Li–S Batteries Operation From −20°C to 80°C",
+          "link": "https://doi.org/10.1002/adma.75981"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "qifeng-zheng|south-china-normal-university",
       "pi": "Qifeng Zheng",
       "org": "South China Normal University , , , ,",
@@ -5008,24 +5070,6 @@
           "journal": "Angewandte Chemie Int. Ed.",
           "title": "Trigonal Prismatic Coordination Field‐Induced d‐Orbital Splitting Enables σ Electron Activation for Efficient Polysulfide Conversion in Li–S Batteries",
           "link": "https://doi.org/10.1002/anie.5340472"
-        }
-      ],
-      "flag": false
-    },
-    {
-      "key": "shulei-chou|wenzhou-university",
-      "pi": "Shulei Chou",
-      "org": "Wenzhou University , , , ,",
-      "count": 1,
-      "corresponding_confirmed": false,
-      "resolved_by": "crossref-last-author",
-      "papers": [
-        {
-          "doi": "10.1021/acsenergylett.6c02299",
-          "date": "2026-10-02",
-          "journal": "ACS Energy Letters",
-          "title": "A Hybrid Phosphate–Ether Electrolyte for High-Temperature and High-Safety 18650 Cylindrical Sodium-Ion Batteries",
-          "link": "https://doi.org/10.1021/acsenergylett.6c02299"
         }
       ],
       "flag": false
@@ -6705,6 +6749,24 @@
       "flag": false
     },
     {
+      "key": "yongji-gong|school-of-materials-science-and-engineering-beihang-university-beijing-p-r-china",
+      "pi": "Yongji Gong",
+      "org": "School of Materials Science and Engineering Beihang University  Beijing P. R. China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.75988",
+          "date": "2026-12-07",
+          "journal": "Advanced Materials",
+          "title": "Interface‐Adaptive Catalysis Mediated High‐Decomposition‐Efficiency Prelithiation Agent for Practical Lithium‐Ion Batteries",
+          "link": "https://doi.org/10.1002/adma.75988"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "yongsheng-chen|nankai-university",
       "pi": "Yongsheng Chen",
       "org": "Nankai University , , ,",
@@ -7168,6 +7230,24 @@
           "journal": "Batteries & Supercaps",
           "title": "Progress on Failure Mechanisms and Modification Strategies of Ni-Rich Ternary Cathode Materials",
           "link": "https://doi.org/10.1002/batt.70479"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "zhaohuai-li|enerol-nanotechnologies-inc",
+      "pi": "Zhaohuai Li",
+      "org": "EneRol Nanotechnologies, Inc. , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsenergylett.6c01742",
+          "date": "2026-12-07",
+          "journal": "ACS Energy Letters",
+          "title": "Synergistic Ion Desolvation and Transport in Coordination Nanochannels Enabling Long-Life Lithium Metal Pouch Cells",
+          "link": "https://doi.org/10.1021/acsenergylett.6c01742"
         }
       ],
       "flag": false
@@ -9489,6 +9569,56 @@
       "link": "https://doi.org/10.1016/j.ensm.2026.105719",
       "orgs": [],
       "pi_guess": "Yong Xiang",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242171",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Structure-driven origins of thermal safety and flammability in highly concentrated lithium electrolytes",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242171",
+      "orgs": [],
+      "pi_guess": "Mickael Dollé",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242199",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Failure analysis and internal short circuit prediction of lithium-ion batteries upon mechanical abuse based on the ultrasonic guided waves",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242199",
+      "orgs": [],
+      "pi_guess": "Binghe Liu",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.electacta.2026.150600",
+      "date": "2026-12",
+      "journal": "Electrochimica Acta",
+      "title": "Sodium Mesoxalate as a Multifunctional Sacrificial Additive for Anode-Free Sodium Metal Batteries: Beyond Sodium Compensation",
+      "link": "https://doi.org/10.1016/j.electacta.2026.150600",
+      "orgs": [],
+      "pi_guess": "Idoia Ruiz de Larramendi",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jechem.2026.11.052",
+      "date": "2026-12",
+      "journal": "Journal of Energy Chemistry",
+      "title": "Lithium-vacancy-assisted direct regeneration of spent NCM523 cathodes by hydrothermal activation and solid-state relithiation",
+      "link": "https://doi.org/10.1016/j.jechem.2026.11.052",
+      "orgs": [],
+      "pi_guess": "Zhenghe Xu",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.joule.2026.102783",
+      "date": "2026-12",
+      "journal": "Joule",
+      "title": "A glocalized battery circular economy amidst the EU black mass export ban",
+      "link": "https://doi.org/10.1016/j.joule.2026.102783",
+      "orgs": [],
+      "pi_guess": "Peng Wang",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
