@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -14,6 +14,39 @@
     "en": "The names in this edition come from the weekly report summary, not from a direct reading of each paper's author list, so corresponding_confirmed is false throughout. From the next automated run the intent is to resolve corresponding authors through Crossref and OpenAlex."
   },
   "entries": [
+    {
+      "key": "partha-p-mukherjee|purdue-university",
+      "pi": "Partha P. Mukherjee",
+      "org": "Purdue University , , , ,",
+      "count": 3,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsenergylett.6c02060",
+          "date": "2026-09-18",
+          "journal": "ACS Energy Letters",
+          "title": "Pressure-Driven Performance and Thermal Safety Tradeoff in Solid-State Batteries",
+          "link": "https://doi.org/10.1021/acsenergylett.6c02060"
+        },
+        {
+          "doi": "10.1021/acsenergylett.6c02372",
+          "date": "2026-10-02",
+          "journal": "ACS Energy Letters",
+          "title": "Understanding the Role of Lithium Metal Microstructure in Chemo-Mechanical Instability of Solid-State Batteries",
+          "link": "https://doi.org/10.1021/acsenergylett.6c02372"
+        },
+        {
+          "doi": "10.1149/1945-7111/aec8b6",
+          "date": "2026-12-09",
+          "journal": "J. Electrochemical Society",
+          "title": "Evaluating the Impact of Overcharge and Overdischarge on Lithium-Ion Battery Safety: Long-Term Cycling and Aging",
+          "link": "https://doi.org/10.1149/1945-7111/aec8b6"
+        }
+      ],
+      "flag": true,
+      "flagged_since": "2026-10-15"
+    },
     {
       "key": "baohua-li|tsinghua-shenzhen-international-graduate-school-tsinghua-university-shenzhen-china",
       "pi": "Baohua Li",
@@ -223,32 +256,6 @@
       "flagged_since": "2026-10-21"
     },
     {
-      "key": "partha-p-mukherjee|purdue-university",
-      "pi": "Partha P. Mukherjee",
-      "org": "Purdue University , , , ,",
-      "count": 2,
-      "corresponding_confirmed": false,
-      "resolved_by": "crossref-last-author",
-      "papers": [
-        {
-          "doi": "10.1021/acsenergylett.6c02060",
-          "date": "2026-09-18",
-          "journal": "ACS Energy Letters",
-          "title": "Pressure-Driven Performance and Thermal Safety Tradeoff in Solid-State Batteries",
-          "link": "https://doi.org/10.1021/acsenergylett.6c02060"
-        },
-        {
-          "doi": "10.1021/acsenergylett.6c02372",
-          "date": "2026-10-02",
-          "journal": "ACS Energy Letters",
-          "title": "Understanding the Role of Lithium Metal Microstructure in Chemo-Mechanical Instability of Solid-State Batteries",
-          "link": "https://doi.org/10.1021/acsenergylett.6c02372"
-        }
-      ],
-      "flag": true,
-      "flagged_since": "2026-10-15"
-    },
-    {
       "key": "quanquan-pang|peking-university",
       "pi": "Quanquan Pang",
       "org": "Peking University , , ,",
@@ -403,6 +410,32 @@
       ],
       "flag": true,
       "flagged_since": "2026-10-22"
+    },
+    {
+      "key": "yong-yang|xiamen-university",
+      "pi": "Yong Yang",
+      "org": "Xiamen University , , , ,",
+      "count": 2,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/jacs.6c19998",
+          "date": "2026-12-07",
+          "journal": "JACS",
+          "title": "Electrochemo-Mechanical Coupling for Reversible Lithiation in Carbon-Confined Nanosilicon",
+          "link": "https://doi.org/10.1021/jacs.6c19998"
+        },
+        {
+          "doi": "10.1021/jacs.6c17232",
+          "date": "2026-12-10",
+          "journal": "JACS",
+          "title": "Interfacial Chemo-Mechanical Decoupling Stabilizes High-Voltage LiCoO2 Cathode",
+          "link": "https://doi.org/10.1021/jacs.6c17232"
+        }
+      ],
+      "flag": true,
+      "flagged_since": "2026-12-10"
     },
     {
       "key": "yongyao-xia|fudan-university",
@@ -3216,6 +3249,24 @@
           "journal": "ACS Energy Letters",
           "title": "Competitive Coordination of Solvent in Electrolyte to Stabilize Li-Rich Mn-Based Batteries",
           "link": "https://doi.org/10.1021/acsenergylett.6c02523"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "jun-woo-park|next-generation-battery-research-center-battery-research-division-korea-electrotechnology-research-institute-keri-gyeongsangnam-do-republic-of-korea",
+      "pi": "Jun‐Woo Park",
+      "org": "Next Generation Battery Research Center Battery Research Division Korea Electrotechnology Research Institute (KERI)  Gyeongsangnam‐do Republic of Korea",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.76041",
+          "date": "2026-12-08",
+          "journal": "Advanced Materials",
+          "title": "Critical Entanglement Density as a Universal Geometric Criterion for Self‐Supporting Carbon Nanotube–Sulfur Cathodes for High‐Energy‐Density Li–S Batteries",
+          "link": "https://doi.org/10.1002/adma.76041"
         }
       ],
       "flag": false
@@ -6641,24 +6692,6 @@
       "flag": false
     },
     {
-      "key": "yong-yang|xiamen-university",
-      "pi": "Yong Yang",
-      "org": "Xiamen University , , , ,",
-      "count": 1,
-      "corresponding_confirmed": false,
-      "resolved_by": "crossref-last-author",
-      "papers": [
-        {
-          "doi": "10.1021/jacs.6c19998",
-          "date": "2026-12-07",
-          "journal": "JACS",
-          "title": "Electrochemo-Mechanical Coupling for Reversible Lithiation in Carbon-Confined Nanosilicon",
-          "link": "https://doi.org/10.1021/jacs.6c19998"
-        }
-      ],
-      "flag": false
-    },
-    {
       "key": "yongchen-song|key-laboratory-of-ocean-energy-utilization-and-energy-conservation-of-ministry-of-education-dalian-university-of-technology-dalian-people-s-republic-of-china",
       "pi": "Yongchen Song",
       "org": "Key Laboratory of Ocean Energy Utilization and Energy Conservation of Ministry of Education Dalian University of Technology  Dalian People's Republic of China",
@@ -9619,6 +9652,56 @@
       "link": "https://doi.org/10.1016/j.joule.2026.102783",
       "orgs": [],
       "pi_guess": "Peng Wang",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1038/s41565-026-02345-4",
+      "date": "2026-12-09",
+      "journal": "Nature Nanotechnology",
+      "title": "Halide–polyanion polyhedral networks in inorganic amorphous solid electrolyte solutions for lithium-based batteries",
+      "link": "https://doi.org/10.1038/s41565-026-02345-4",
+      "orgs": [],
+      "pi_guess": "Xiaona Li",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242193",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Anode-less sulfide-based all-solid-state batteries: Toward low stack pressure operation",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242193",
+      "orgs": [],
+      "pi_guess": "Jihoon Oh",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105709",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "Direct Upcycling of Spent Ni-Rich Layered Cathodes into Crack-Free Structures via Homogenization Method",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105709",
+      "orgs": [],
+      "pi_guess": "Jiayu Wan",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1039/d6ee06163j",
+      "date": "2027",
+      "journal": "Energy & Environmental Science",
+      "title": "Automated screening of large-scale retired batteries without manual labeling via a pretrained vision model beyond the battery domain",
+      "link": "https://doi.org/10.1039/d6ee06163j",
+      "orgs": [],
+      "pi_guess": "Huadong MO",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1039/d6ee07271b",
+      "date": "2027",
+      "journal": "Energy & Environmental Science",
+      "title": "Thermodynamic–Kinetic Coupled Failure in Zero-Excess Solid-State Batteries",
+      "link": "https://doi.org/10.1039/d6ee07271b",
+      "orgs": [],
+      "pi_guess": "Xinran Wang",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
