@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -3542,6 +3542,24 @@
       "flag": false
     },
     {
+      "key": "li-li|beijing-institute-of-technology",
+      "pi": "Li Li",
+      "org": "Beijing Institute of Technology , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsnano.6c16943",
+          "date": "2026-12-11",
+          "journal": "ACS Nano",
+          "title": "Homogeneous Surface Reconstruction and Lattice Anchoring Stabilizes Ni-Rich Cathodes for High-Performance Lithium-Ion Batteries",
+          "link": "https://doi.org/10.1021/acsnano.6c16943"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "li-li|innovative-research-team-in-high-safety-energy-storage-system-and-smart-microgrids-of-guangdong-province-beijing-institute-of-technology-zhuhai-zhuhai-china",
       "pi": "Li Li",
       "org": "Innovative Research Team in High–Safety Energy Storage System and Smart Microgrids of Guangdong Province Beijing Institute of Technology (Zhuhai) Zhuhai China",
@@ -4352,6 +4370,24 @@
       "flag": false
     },
     {
+      "key": "qiang-zhang|tsinghua-university",
+      "pi": "Qiang Zhang",
+      "org": "Tsinghua University , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/jacs.6c20913",
+          "date": "2026-12-11",
+          "journal": "JACS",
+          "title": "Dual-Descriptor Solvent Screening Enables Rapid Presodiation of Hard Carbon Anodes",
+          "link": "https://doi.org/10.1021/jacs.6c20913"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "qichun-zhang|city-university-of-hong-kong-tat-chee-avenue",
       "pi": "Qichun Zhang",
       "org": "City University of Hong Kong , , Tat Chee Avenue , , ,",
@@ -5090,6 +5126,24 @@
       "flag": false
     },
     {
+      "key": "shinichi-komaba|department-of-applied-chemistry-tokyo-university-of-science-shinjuku-tokyo-japan",
+      "pi": "Shinichi Komaba",
+      "org": "Department of Applied Chemistry Tokyo University of Science  Shinjuku Tokyo Japan",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/smll.76882",
+          "date": "2026-12-10",
+          "journal": "Small",
+          "title": "Impact of Alkaline Earth Metal Doping in P2‐Type Na2/3Fe1/2Mn1/2O2 for Na‐Ion Batteries",
+          "link": "https://doi.org/10.1002/smll.76882"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "shuaifeng-lou|school-of-chemistry-and-chemical-engineering-harbin-institute-of-technology",
       "pi": "Shuaifeng Lou",
       "org": "School of Chemistry and Chemical Engineering, Harbin Institute of Technology , , ,",
@@ -5193,6 +5247,24 @@
           "journal": "Science",
           "title": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries",
           "link": "https://doi.org/10.1126/science.aei8355"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "soojin-park|department-of-chemistry-pohang-university-of-science-and-technology-postech-pohang-republic-of-korea",
+      "pi": "Soojin Park",
+      "org": "Department of Chemistry Pohang University of Science and Technology (POSTECH)  Pohang Republic of Korea",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/smll.77113",
+          "date": "2026-12-10",
+          "journal": "Small",
+          "title": "Trace Lithium Iodide Redirects Formation‐Stage Interfacial Chemistry for Long‐Lived Lithium Metal Batteries",
+          "link": "https://doi.org/10.1002/smll.77113"
         }
       ],
       "flag": false
@@ -9702,6 +9774,46 @@
       "link": "https://doi.org/10.1039/d6ee07271b",
       "orgs": [],
       "pi_guess": "Xinran Wang",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.joule.2026.102758",
+      "date": "2026-12",
+      "journal": "Joule",
+      "title": "A rapid and scalable observable for battery capacity loss detection enabled by symmetric bipolar pulse perturbations",
+      "link": "https://doi.org/10.1016/j.joule.2026.102758",
+      "orgs": [],
+      "pi_guess": "Changfu Zou",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242201",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Mo2Ga2C engineered sodiumphilic interfaces enabling Na3Zr2Si2PO12 electrolyte for high-stability sodium metal batteries",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242201",
+      "orgs": [],
+      "pi_guess": "Yanping Huo",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242070",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Fast lithium-ion conduction via anisotropic lattice modulation in multicycle dry pressed LFP electrodes",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242070",
+      "orgs": [],
+      "pi_guess": "Jin-Ping Qu",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1039/d6ee07407c",
+      "date": "2027",
+      "journal": "Energy & Environmental Science",
+      "title": "Function-oriented defect engineering in lithium-ion battery cathodes",
+      "link": "https://doi.org/10.1039/d6ee07407c",
+      "orgs": [],
+      "pi_guess": "Guangmin Zhou",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
