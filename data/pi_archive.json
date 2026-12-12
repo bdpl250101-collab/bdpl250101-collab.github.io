@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -5036,6 +5036,24 @@
       "flag": false
     },
     {
+      "key": "shenglian-luo|key-laboratory-of-jiangxi-province-for-persistent-pollutants-control-and-resources-recycle-college-of-environmental-and-chemical-engineering-nanchang-hangkong-university-nanchang-jiangxi-people-s-republic-of-china",
+      "pi": "Shenglian Luo",
+      "org": "Key Laboratory of Jiangxi Province For Persistent Pollutants Control and Resources Recycle College of Environmental and Chemical Engineering Nanchang Hangkong University  Nanchang Jiangxi People's Republic of China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/aenm.71950",
+          "date": "2026-12-11",
+          "journal": "Advanced Energy Materials",
+          "title": "Crystal‐Facet‐Induced Spin Rearrangement Facilitating Bidirectional Catalysis of Polysulfides in Lithium‐Sulfur Batteries",
+          "link": "https://doi.org/10.1002/aenm.71950"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "shi-zhang-qiao|adelaide-university",
       "pi": "Shi-Zhang Qiao",
       "org": "Adelaide University , , , ,",
@@ -9814,6 +9832,36 @@
       "link": "https://doi.org/10.1039/d6ee07407c",
       "orgs": [],
       "pi_guess": "Guangmin Zhou",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105729",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "Operando Pressure Mapping Reveals and Regulates the Spatial Propagation of Structural-Heterogeneity-Associated Degradation in Lithium-Ion Batteries",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105729",
+      "orgs": [],
+      "pi_guess": "Yingying Lu",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105731",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "Interfacial Bridging Strategy for Reconstructing Fragmented Carbon Domains in Coal Gasification Slag toward High-Performance Hard Carbon Anodes",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105731",
+      "orgs": [],
+      "pi_guess": "Fuchen Wang",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.electacta.2026.150629",
+      "date": "2026-12",
+      "journal": "Electrochimica Acta",
+      "title": "Synergistic FeN/CoN/MoO2 heterointerfaces accelerate polysulfides conversion in lithium–sulfur batteries",
+      "link": "https://doi.org/10.1016/j.electacta.2026.150629",
+      "orgs": [],
+      "pi_guess": "Quan Li",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]

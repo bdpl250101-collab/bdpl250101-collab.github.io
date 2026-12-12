@@ -2,20 +2,60 @@
   "week": "2026-W50",
   "iso_year": 2026,
   "iso_week": 50,
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "note": {
     "ko": "주차별 스냅샷입니다. 페이지는 최근 7일 롤링 창이라, 이 파일은 그 주의 마지막 실행 시점 상태를 담습니다. 일별 기록은 data/archive/daily/ 에 있습니다.",
     "en": "A per-week snapshot. The page is a rolling 7-day window, so this file holds the state at the week's last run. Per-day records live in data/archive/daily/."
   },
   "counts": {
-    "research": 47,
-    "industry": 20,
+    "research": 45,
+    "industry": 21,
     "science": 11,
     "jobs": 3,
     "postdoc": 10,
     "grants": 1
   },
   "research": [
+    {
+      "cat": "셀",
+      "sub": "Operando 응력",
+      "title": "Operando Pressure Mapping Reveals and Regulates the Spatial Propagation of Structural-Heterogeneity-Associated Degradation in Lithium-Ion Batteries",
+      "org": "Chen et al.",
+      "journal": "Energy Storage Materials",
+      "date": "2026-12",
+      "added": "2026-12-13",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105729"
+    },
+    {
+      "cat": "소재",
+      "sub": "하드카본",
+      "title": "Interfacial Bridging Strategy for Reconstructing Fragmented Carbon Domains in Coal Gasification Slag toward High-Performance Hard Carbon Anodes",
+      "org": "Yue et al.",
+      "journal": "Energy Storage Materials",
+      "date": "2026-12",
+      "added": "2026-12-13",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105731"
+    },
+    {
+      "cat": "소재",
+      "sub": "Li-S 전지",
+      "title": "Crystal‐Facet‐Induced Spin Rearrangement Facilitating Bidirectional Catalysis of Polysulfides in Lithium‐Sulfur Batteries",
+      "org": "He et al. (Nanchang Hangkong Univ.)",
+      "journal": "Advanced Energy Materials",
+      "date": "2026-12-11",
+      "added": "2026-12-13",
+      "link": "https://doi.org/10.1002/aenm.71950"
+    },
+    {
+      "cat": "소재",
+      "sub": "Li-S 전지",
+      "title": "Synergistic FeN/CoN/MoO2 heterointerfaces accelerate polysulfides conversion in lithium–sulfur batteries",
+      "org": "Zhu et al.",
+      "journal": "Electrochimica Acta",
+      "date": "2026-12",
+      "added": "2026-12-13",
+      "link": "https://doi.org/10.1016/j.electacta.2026.150629"
+    },
     {
       "cat": "셀",
       "sub": "용량 열화 진단",
@@ -425,69 +465,25 @@
       "date": "2026-12",
       "added": "2026-12-07",
       "link": "https://doi.org/10.1016/j.ensm.2026.105717"
-    },
-    {
-      "cat": "셀",
-      "sub": "안전성",
-      "title": "Mismatch between cycling abnormalities and thermal runaway responses in lithium-ion batteries with manufacturing defects",
-      "org": "Yang et al.",
-      "journal": "Energy Storage Materials",
-      "date": "2026-12",
-      "added": "2026-12-06",
-      "link": "https://doi.org/10.1016/j.ensm.2026.105715"
-    },
-    {
-      "cat": "전극",
-      "sub": "집전체",
-      "title": "High-Index-Facet-Textured Copper Current Collector for Anode-Free Lithium Metal Batteries",
-      "org": "Zhao et al.",
-      "journal": "Energy Storage Materials",
-      "date": "2026-12",
-      "added": "2026-12-06",
-      "link": "https://doi.org/10.1016/j.ensm.2026.105714"
-    },
-    {
-      "cat": "셀",
-      "sub": "전고체 Li-S",
-      "title": "Constructing long-lifespan PEO-based all-solid-state lithium-sulfurized poly(acrylonitrile) batteries through molecular coordination regulation",
-      "org": "Liu et al.",
-      "journal": "Journal of Energy Chemistry",
-      "date": "2026-12",
-      "added": "2026-12-06",
-      "link": "https://doi.org/10.1016/j.jechem.2026.11.045"
-    },
-    {
-      "cat": "소재",
-      "sub": "하이니켈 양극",
-      "title": "Mitigating moisture-induced degradation of nickel-rich cobalt-free LiNi0.9Mn0.05Al0.05O2 (NMA) cathodes via poly(acrylic acid) surface coating",
-      "org": "Indriani et al.",
-      "journal": "Journal of Power Sources",
-      "date": "2027-02",
-      "added": "2026-12-06",
-      "link": "https://doi.org/10.1016/j.jpowsour.2026.242159"
-    },
-    {
-      "cat": "셀",
-      "sub": "전기화학 모델",
-      "title": "Lithium-ion Battery Model Parameterization: A fast characterization methodology combining impedance spectroscopy and thermodynamic considerations",
-      "org": "Chandesris et al.",
-      "journal": "Electrochimica Acta",
-      "date": "2026-12",
-      "added": "2026-12-06",
-      "link": "https://doi.org/10.1016/j.electacta.2026.150593"
-    },
-    {
-      "cat": "소재",
-      "sub": "고분자 전해질",
-      "title": "Poly(ether–ester)-based solid polymer electrolytes from radical ring-opening polymerisation of cyclic ketene acetals",
-      "org": "Kumar et al.",
-      "journal": "Electrochimica Acta",
-      "date": "2026-12",
-      "added": "2026-12-06",
-      "link": "https://doi.org/10.1016/j.electacta.2026.150589"
     }
   ],
   "industry": [
+    {
+      "region": "해외",
+      "type": "판매",
+      "company": "rPlus Energies",
+      "date": "2026-12-11",
+      "added": "2026-12-13",
+      "link": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall/"
+    },
+    {
+      "region": "국내",
+      "type": "신기술",
+      "company": "크레스트",
+      "date": "2026-12-12",
+      "added": "2026-12-13",
+      "link": "https://www.etnews.com/20261211000242"
+    },
     {
       "region": "국내",
       "type": "판매",
@@ -639,17 +635,25 @@
       "date": "2026-12-06",
       "added": "2026-12-07",
       "link": "https://cnevpost.com/2026/12/06/ev-battery-market-share-ex-china-jan-oct-2026/"
-    },
-    {
-      "region": "해외",
-      "type": "정책",
-      "company": "United States",
-      "date": "2026-12-04",
-      "added": "2026-12-06",
-      "link": "https://www.utilitydive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876143/"
     }
   ],
   "science": [
+    {
+      "field": "기술",
+      "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
+      "source": "ScienceDaily / UMass Amherst",
+      "date": "2026-12-12",
+      "added": "2026-12-13",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm"
+    },
+    {
+      "field": "물리",
+      "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+      "source": "ScienceDaily / CERN ATLAS",
+      "date": "2026-12-12",
+      "added": "2026-12-13",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm"
+    },
     {
       "field": "물리",
       "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
@@ -721,22 +725,6 @@
       "date": "2026-12-05",
       "added": "2026-12-07",
       "link": "https://www.sci.news/othersciences/anthropology/homo-naledi-feet-15241.html"
-    },
-    {
-      "field": "우주",
-      "title": "Gaia’s Biggest Data Release Yet Reveals Thousands of Possible Exoplanets and Record Black Holes",
-      "source": "Sci.News / ESA",
-      "date": "2026-12-04",
-      "added": "2026-12-06",
-      "link": "https://www.sci.news/astronomy/gaias-data-release-4-15240.html"
-    },
-    {
-      "field": "기술",
-      "title": "Light reveals the invisible flaws in next-generation semiconductors",
-      "source": "ScienceDaily / NIMS (MANA)",
-      "date": "2026-12-04",
-      "added": "2026-12-06",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm"
     }
   ],
   "student": {
