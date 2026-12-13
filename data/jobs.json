@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "notice": {
     "ko": "공고 자동수집은 best-effort이며 누락 가능 — 아래 공식 포털에서 직접 확인 권장.",
     "en": "Automated collection of postings is best-effort and may miss items — please confirm directly on the official portals below."
   },
   "context": {
-    "ko": "2026-12-07 확인. 삼성SDI의 <b>경력사원 채용(전자재료사업부, 중대형사업부(ESS)) — 11월 30일 마감</b> 공고는 마감이 지나 내렸습니다. 이번 확인 때 삼성SDI 포털에는 제목 없는 ‘공고마감 게시 — 12월 3일 09:00 마감’ 표시만 남아 있었고 열린 공고는 없었으며, 배터리 R&D 직무(셀/소재, 공정/설비, 팩/모듈, 평가·공법)는 ‘인재 등록’ 상시지원 경로만 있습니다. LG에너지솔루션 포털은 이번에도 로그인 없이는 개별 공고가 전혀 표시되지 않았고, SK온(sk-on.com)은 <b>이번에도</b> 인증서 이름 불일치(skenergy.com 인증서)로 접속 자체가 실패했습니다 — 두 회사 항목은 상태를 확인하지 못해 ‘재확인 필요’로 유지했습니다.",
-    "en": "Checked on 7 December 2026. Samsung SDI’s <b>experienced-hire posting for the Electronic Materials and Large Battery (ESS) divisions, which closed on 30 November</b>, has been removed. This time the Samsung SDI portal showed only an untitled ‘closed’ notice (closing 3 December, 09:00) and no open posting; the battery R&D job families (cell and materials, process and equipment, pack and module, evaluation and process methods) offer only the rolling talent-registration route. The LG Energy Solution portal again displayed no individual postings without a login, and sk-on.com <b>once again</b> failed to open because its certificate (issued for skenergy.com) does not match the host name — items for both companies remain marked ‘needs re-check’ because their status could not be confirmed."
+    "ko": "2026-12-14 확인. 삼성SDI 포털에 <b>경력사원 채용(전략마케팅실, 인프라센터) — 12월 10일~21일</b> 공고가 새로 게시돼 올렸습니다(ESS 미주 해외영업·UPS 해외영업·F/T 기술·안전환경, R&D 직무는 아님). 배터리 R&D 직무(셀/소재, 공정/설비, 팩/모듈, 평가·공법)는 여전히 ‘인재 등록’ 상시지원 경로만 있습니다. LG에너지솔루션 포털은 이번에도 로그인 없이는 개별 공고가 전혀 표시되지 않았고, SK온(sk-on.com)은 <b>이번에도</b> 인증서 이름 불일치로 접속 자체가 실패했으며, SK커리어스 공고 목록도 스크립트로만 채워져 확인하지 못했습니다 — 두 회사 항목은 상태를 확인하지 못해 ‘재확인 필요’로 유지했습니다.",
+    "en": "Checked on 14 December 2026. The Samsung SDI portal has a new <b>experienced-hire posting for the Strategic Marketing Office and Infrastructure Center (10–21 December)</b>, which has been added (ESS sales for the Americas, UPS overseas sales, F/T engineering, safety and environment — not R&D roles). The battery R&D job families (cell and materials, process and equipment, pack and module, evaluation and process methods) still offer only the rolling talent-registration route. The LG Energy Solution portal again displayed no individual postings without a login, sk-on.com <b>once again</b> failed to open because of a certificate name mismatch, and the SK Careers job list is filled in only by script and could not be read — items for both companies remain marked ‘needs re-check’ because their status could not be confirmed."
   },
   "portals_title": {
     "ko": "공식 채용포털 (상시)",
@@ -38,6 +38,25 @@
     {
       "group": "삼성SDI",
       "group_en": "Samsung SDI",
+      "tag": "경력",
+      "tag_en": "Experienced",
+      "title": "삼성SDI 경력사원 채용(전략마케팅실, 인프라센터)",
+      "title_en": "Samsung SDI experienced hires (Strategic Marketing Office, Infrastructure Center)",
+      "meta": "삼성SDI 채용포털 — ESS 미주 해외영업 · UPS 해외영업 · F/T 기술 · 안전환경(보건)",
+      "meta_en": "Samsung SDI careers portal — ESS sales (Americas), UPS overseas sales, F/T engineering, safety and environment (health)",
+      "deadline": "2026-12-21",
+      "deadline_en": "21 Dec 2026",
+      "ok": true,
+      "link": "https://www.samsungcareers.com/subsid/detail/C31",
+      "link_type": "portal",
+      "query": "경력사원 채용(전략마케팅실, 인프라센터)",
+      "query_en": "experienced hires (Strategic Marketing Office, Infrastructure Center)",
+      "desc": "2026-12-14 삼성SDI 채용포털에 접수기간 2026년 12월 10일~12월 21일(D-7)로 게시돼 있던 경력 공고로, 모집 직무는 ESS 미주 해외영업, UPS 해외영업, F/T 기술, 안전환경(보건)입니다. R&D 직무는 아니지만 ESS 배터리 사업 관련 공고라 올렸습니다. 개별 공고 페이지는 스크립트로만 열려 직접 연결하지 못했으니 포털에서 공고명으로 찾아보세요.",
+      "desc_en": "An experienced-hire posting shown on the Samsung SDI careers portal on 14 December 2026 with an application window of 10–21 December 2026 (D-7). The roles are ESS sales for the Americas, UPS overseas sales, F/T engineering, and safety and environment (health). They are not R&D roles, but the posting is tied to the ESS battery business, so it is listed here. The individual posting page opens only through a script and could not be linked directly, so search for the title on the portal."
+    },
+    {
+      "group": "삼성SDI",
+      "group_en": "Samsung SDI",
       "tag": "상시",
       "tag_en": "Rolling",
       "title": "인재 등록 — 상시 지원",
@@ -51,8 +70,8 @@
       "link_type": "portal",
       "query": "인재 등록",
       "query_en": "talent registration",
-      "desc": "2026-12-07 확인 시에도 채용포털의 ‘인재 등록 안내’와 직무 소개마다의 ‘인재 등록’ 상시지원 경로가 그대로 게시돼 있었습니다. 직무 소개에는 배터리 셀/소재 개발, 공정/설비 개발, 팩/모듈 개발, 평가 및 공법 개발 등 R&D 직무가 정리돼 있어, 배터리 R&D 공고가 열려 있지 않은 지금 R&D 지망자가 지원 이력을 남겨 둘 수 있는 경로입니다.",
-      "desc_en": "As of 7 December 2026 the careers portal still offers its talent-registration notice and a rolling talent-registration route on every job-family page. Those pages list R&D tracks including battery cell and materials development, process and equipment development, pack and module development, and evaluation and process-method development, so this is the route for R&D candidates to register interest while no battery R&D posting is open."
+      "desc": "2026-12-14 확인 시에도 채용포털의 ‘인재 등록’ 상시지원 경로가 직무 소개마다 그대로 게시돼 있었습니다. 직무 소개에는 배터리 셀/소재 개발, 공정/설비 개발, 팩/모듈 개발, 평가 및 공법 개발 등 R&D 직무가 정리돼 있어, 배터리 R&D 공고가 열려 있지 않은 지금 R&D 지망자가 지원 이력을 남겨 둘 수 있는 경로입니다.",
+      "desc_en": "As of 14 December 2026 the careers portal still offers a rolling talent-registration route on every job-family page. Those pages list R&D tracks including battery cell and materials development, process and equipment development, pack and module development, and evaluation and process-method development, so this is the route for R&D candidates to register interest while no battery R&D posting is open."
     },
     {
       "group": "LG에너지솔루션",
@@ -70,8 +89,8 @@
       "link_type": "portal",
       "query": "LG에너지솔루션 인재풀",
       "query_en": "LG Energy Solution talent pool",
-      "desc": "2026-12-07 확인 시에도 포털 페이지는 제목(‘LG Careers’)만 표시되고 로그인 없이는 개별 공고가 전혀 보이지 않아 현재 열린 공고를 확인하지 못했습니다. 인재풀 등록은 상시로 알려져 있으나 이번 회차에도 직접 확인하지 못해 재확인이 필요합니다.",
-      "desc_en": "As of 7 December 2026 the portal page again showed only its heading (‘LG Careers’) and no individual postings without a login, so no open role could be confirmed. The talent pool is understood to be rolling, but that could not be verified this run either and needs re-checking."
+      "desc": "2026-12-14 확인 시에도 포털 페이지는 로그인 없이는 내용이 거의 없는 빈 화면만 내려 줘 개별 공고를 전혀 확인하지 못했습니다. 인재풀 등록은 상시로 알려져 있으나 이번 회차에도 직접 확인하지 못해 재확인이 필요합니다.",
+      "desc_en": "As of 14 December 2026 the portal again returned an essentially empty page without a login, so no individual posting could be seen. The talent pool is understood to be rolling, but that could not be verified this run either and needs re-checking."
     },
     {
       "group": "SK온",
@@ -89,8 +108,8 @@
       "link_type": "portal",
       "query": "선행Cell공정개발",
       "query_en": "advanced cell process development",
-      "desc": "선행Cell공정개발·Cell개발·System개발 직무가 대전 배터리연구원 기준으로 수시 게시됩니다. 다만 2026-12-07 확인 시에도 sk-on.com이 인증서 이름 불일치(skenergy.com 인증서)로 접속에 실패해 현재 게시 여부를 확인하지 못했습니다.",
-      "desc_en": "Roles in advanced cell process development, cell development and system development are posted on a continuous basis at the Daejeon Battery Research Institute. As of 7 December 2026, however, sk-on.com again failed to open because of a certificate name mismatch (its certificate is issued for skenergy.com), so no current posting could be confirmed."
+      "desc": "선행Cell공정개발·Cell개발·System개발 직무가 대전 배터리연구원 기준으로 수시 게시됩니다. 다만 2026-12-14 확인 시에도 sk-on.com이 인증서 이름 불일치로 접속에 실패했고, SK그룹 통합 채용사이트(SK커리어스)의 공고 목록은 스크립트로만 채워져 내용을 확인할 수 없어 현재 게시 여부를 확인하지 못했습니다.",
+      "desc_en": "Roles in advanced cell process development, cell development and system development are posted on a continuous basis at the Daejeon Battery Research Institute. As of 14 December 2026, however, sk-on.com again failed to open because of a certificate name mismatch, and the job list on the SK group-wide site (SK Careers) is filled in only by script and could not be read, so no current posting could be confirmed."
     }
   ]
 }

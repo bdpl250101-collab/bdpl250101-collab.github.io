@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "notice": {
     "ko": "공고 자동수집은 best-effort이며 누락 가능 — 아래 공식 잡보드에서 직접 확인 권장.",
     "en": "Automated collection of postings is best-effort and may miss items — please confirm directly on the official job boards below."
   },
   "context": {
-    "ko": "시드 워치리스트(data/postdoc_watchlist.json)의 그룹 페이지와 잡보드를 매주 확인해 채웁니다. <b>2026-12-07 확인 결과:</b> 공고상 마감이 지난 레스터대 리튬이온 전지 재활용 연구원(12월 4일 마감)과 코번트리대 BESS Research Fellow(12월 6일 마감)를 내렸습니다. 워릭대 operando TEM 공고(공고상 12월 10일 마감)는 Faraday 잡보드에서 빠졌고 다시 열지 못해 ‘재확인 필요’로 돌렸습니다. 케임브리지대 나트륨 전해질(12월 15일) 공고는 개별 공고 페이지에서 ‘Apply online’이 살아 있음을 다시 확인했고, Ceder 그룹 모집, Sandia·Argonne 게시물, Integrals Power(Faraday 잡보드)도 그대로입니다. MEET에는 박사과정 연구원(E13, 12월 13일 마감) 1건만 올라왔고, HIU는 0건, 옥스퍼드 공학과 공고 목록(9건)에는 배터리 포닥이 없었으며, 케임브리지 화학과의 다른 포닥(Jenny Zhang 그룹, 12월 11일 마감)은 바이오 광전기화학이라 올리지 않았습니다. <b>ECS 잡보드와 jobs.ac.uk는 이번 주 자동 접속이 차단(403)</b>됐고, 워릭대 채용 사이트도 열지 못했습니다. 엑서터대 CASCADE 공고는 여전히 확인하지 못해 ‘재확인 필요’로 유지했습니다. flag가 붙은 PI 13명 중 범위(미국·영국·독일) 안의 Yi Cui(스탠퍼드)·Partha P. Mukherjee(퍼듀대)는 웹 검색에서 공개된 포닥 공고를 찾지 못해 ‘아카이브 2회+’ 항목은 추가하지 않았습니다(Daniel Rettenwander는 노르웨이 NTNU 소속이라 범위 밖).",
-    "en": "This list is filled each week by checking the group pages and job boards in the seed watchlist (data/postdoc_watchlist.json). <b>Checked on 7 December 2026:</b> the Leicester lithium-ion battery recycling role (closed 4 December) and the Coventry BESS Research Fellow role (closed 6 December) have passed their advertised closing dates and were removed. The Warwick operando TEM role (advertised closing date 10 December) has dropped off the Faraday board and could not be reopened, so it has been moved to ‘needs re-check’. The Cambridge sodium electrolyte role (15 December) was reopened on its own posting page with ‘Apply online’ still active, and the Ceder group’s recruitment, the Sandia and Argonne listings and the Integrals Power role (Faraday board) are unchanged. MEET lists only one doctoral-track research associate post (E13, closing 13 December), HIU lists none, Oxford Engineering Science’s vacancy list (9 roles) has no battery postdoc, and the other Cambridge Chemistry postdoc (Jenny Zhang’s group, closing 11 December) is in bio-photoelectrochemistry, so it was not added. <b>The ECS job board and jobs.ac.uk both refused automated access (HTTP 403) this week</b>, and Warwick’s jobs site could not be opened either. The Exeter CASCADE role still could not be confirmed and remains ‘needs re-check’. Of the 13 flagged PIs, the two inside the US/UK/Germany scope — Yi Cui (Stanford) and Partha P. Mukherjee (Purdue) — showed no public postdoc posting in web searches, so no ‘2+ in archive’ item was added (Daniel Rettenwander is at NTNU in Norway, outside the scope)."
+    "ko": "시드 워치리스트(data/postdoc_watchlist.json)의 그룹 페이지와 잡보드를 매주 확인해 채웁니다. <b>2026-12-14 확인 결과:</b> 지난주 차단됐던 jobs.ac.uk에 다시 접속돼 ‘battery’ 검색(27건)과 Faraday 잡보드에서 영국 포닥·연구원 5건을 새로 올렸습니다 — 노팅엄대 전지 화성·SEI 연구(12월 21일 마감), 코번트리대 전지 LCA·TEA 연구원(12월 20일), 버밍엄대 전지 직접 재활용(2027년 1월 3일), 옥스퍼드대 고체전지용 고분자(Williams 그룹, 1월 5일)와 전지 중성자 반사율(Weatherup 그룹, 1월 6일). 워릭대 operando TEM 공고는 12월 11일자로 재게시돼 마감이 12월 20일로 바뀌었고, 엑서터대 CASCADE 공고는 jobs.ac.uk 개별 공고에서 확인돼 마감이 2027년 1월 2일로 정정돼 둘 다 ‘오픈’으로 돌렸습니다. 케임브리지대 나트륨 전해질(12월 15일 마감), Ceder 그룹 모집, Sandia·Argonne 게시물, Integrals Power(Faraday 잡보드)는 그대로입니다. MEET에는 마감이 지난 박사과정 연구원 공고 1건만 남아 있고, HIU는 0건, 옥스퍼드 공학과 목록에는 배터리 포닥이 없었습니다. 버밍엄대의 다른 Research Fellow(12월 13일 마감)는 마감이 지나 올리지 않았습니다. <b>ECS 잡보드는 이번 주에도 자동 접속이 차단(403)</b>됐습니다. flag가 붙은 PI 중 범위(미국·영국·독일) 안의 Yi Cui(스탠퍼드)·Partha P. Mukherjee(퍼듀대)는 그룹 홈페이지(Cui 그룹, Purdue ETSL)에 포닥 모집 안내가 없어 ‘아카이브 2회+’ 항목은 추가하지 않았습니다(Daniel Rettenwander는 노르웨이 NTNU, 나머지는 중국·한국 소속이라 범위 밖).",
+    "en": "This list is filled each week by checking the group pages and job boards in the seed watchlist (data/postdoc_watchlist.json). <b>Checked on 14 December 2026:</b> jobs.ac.uk, blocked last week, was reachable again, and its ‘battery’ search (27 results) and the Faraday board yielded five new UK postdoc and research-fellow posts — battery formation and SEI chemistry at Nottingham (closing 21 December), battery LCA and TEA at Coventry (20 December), direct battery recycling at Birmingham (3 January 2027), and at Oxford polymers for solid-state batteries (Williams group, 5 January) and neutron reflectometry of batteries (Weatherup group, 6 January). The Warwick operando TEM role was re-advertised on 11 December with a new closing date of 20 December, and the Exeter CASCADE role was confirmed on its own jobs.ac.uk listing with a corrected closing date of 2 January 2027, so both are back to ‘open’. The Cambridge sodium electrolyte role (closing 15 December), the Ceder group’s recruitment, the Sandia and Argonne listings and the Integrals Power role (Faraday board) are unchanged. MEET lists only one doctoral-track post whose closing date has passed, HIU lists none, and Oxford Engineering Science’s list has no battery postdoc. Another Birmingham Research Fellow post (closing 13 December) had already closed and was not added. <b>The ECS job board again refused automated access (HTTP 403) this week.</b> Of the flagged PIs, the two inside the US/UK/Germany scope — Yi Cui (Stanford) and Partha P. Mukherjee (Purdue) — show no postdoc recruitment on their group sites (Cui group, Purdue ETSL), so no ‘2+ in archive’ item was added (Daniel Rettenwander is at NTNU in Norway and the rest are in China or Korea, outside the scope)."
   },
   "portals_title": {
     "ko": "모니터링 잡보드",
@@ -64,8 +64,8 @@
       "ok": true,
       "link": "https://ceder.berkeley.edu/contact-us/openings/",
       "link_type": "deep",
-      "desc": "2026-12-07 확인 시에도 ‘대학원생·포닥 자리가 있다’는 안내와 함께 에너지 소재의 전산 설계, 실험 합성·분석, 머신러닝/AI 세 분야로 모집하고 있었습니다. 하위 ‘Postdoctoral Positions’ 페이지는 이론 포닥을 상시(rolling) 채용한다고 밝히고 있습니다. 시작 시점은 협의 가능하고 국적 제한이 없으며, 지원서(CV·추천인)는 전산(ceder-hr-comp@lbl.gov)·실험(ceder-hr-exp@lbl.gov) 분야별 주소로 받습니다.",
-      "desc_en": "As of 7 December 2026 the page still states that graduate student and postdoctoral positions are available, in three areas: computational design of energy materials, experimental synthesis and characterisation, and machine learning and AI. Its ‘Postdoctoral Positions’ subpage says theory postdocs are hired on a rolling basis. Starting dates are negotiable, applicants of any citizenship are welcome, and applications (CV and references) go to separate addresses for computational (ceder-hr-comp@lbl.gov) and experimental (ceder-hr-exp@lbl.gov) roles."
+      "desc": "2026-12-14 확인 시에도 ‘현재 Ceder 그룹에 자리가 있다’는 안내와 함께 에너지 소재의 전산 설계·이해, 실험 합성·분석, 머신러닝/AI 세 분야로 모집하고 있었고, 열린 포닥 자리 목록(‘Postdoctoral Positions’) 링크도 그대로였습니다. 하위 페이지는 이론 포닥을 상시(rolling) 채용한다고 밝히고 있습니다. 지원서는 전산(ceder-hr-comp@lbl.gov)·실험(ceder-hr-exp@lbl.gov) 분야별 주소로 받습니다.",
+      "desc_en": "As of 14 December 2026 the page still states that the Ceder group currently has positions available, in three areas: computational design and understanding of energy materials, experimental synthesis and characterisation, and machine learning and AI, and still links to its open postdoctoral positions. The ‘Postdoctoral Positions’ subpage says theory postdocs are hired on a rolling basis. Applications go to separate addresses for computational (ceder-hr-comp@lbl.gov) and experimental (ceder-hr-exp@lbl.gov) roles."
     },
     {
       "group": "미국",
@@ -81,8 +81,8 @@
       "ok": false,
       "link": "https://postdocjobs.com/posting/7367765",
       "link_type": "deep",
-      "desc": "ECS 잡보드 대신 postdocjobs.com의 개별 게시물로 추적하고 있는 공고입니다. 리튬·비리튬 전지의 제1원리·축약·데이터 기반 성능/열화 모델을 개발하는 자리로, 2026-12-07 확인 시에도 ‘Apply Now’ 버튼은 남아 있었지만 게시 시점이 이제 ‘4개월 전’으로 표시되고 마감일 없이 ‘최소 3일 게시, 연장 가능’ 문구만 있어 현재도 충원 중인지는 확정할 수 없습니다. 지원 전 Sandia 채용 사이트에서 직접 확인하세요.",
-      "desc_en": "Tracked through its individual listing on postdocjobs.com in place of the ECS job board. The role develops first-principles, reduced-order and data-driven performance and degradation models for lithium and non-lithium batteries; on 7 December 2026 the ‘Apply Now’ button was still shown, but the listing is now stamped ‘posted 4 months ago’ and gives no deadline, only that it stays open at least three days and may be extended, so it cannot be confirmed as still being filled. Check Sandia’s own careers site before applying."
+      "desc": "ECS 잡보드 대신 postdocjobs.com의 개별 게시물로 추적하고 있는 공고입니다. 리튬·비리튬 전지의 제1원리·축약·데이터 기반 성능/열화 모델을 개발하는 자리로, 2026-12-14 확인 시에도 ‘Apply Now’ 버튼은 남아 있었지만 게시 시점이 ‘4개월 전’으로 표시되고 마감일 표기가 없어 현재도 충원 중인지는 확정할 수 없습니다. 지원 전 Sandia 채용 사이트에서 직접 확인하세요.",
+      "desc_en": "Tracked through its individual listing on postdocjobs.com in place of the ECS job board. The role develops first-principles, reduced-order and data-driven performance and degradation models for lithium and non-lithium batteries; on 14 December 2026 the ‘Apply Now’ button was still shown, but the listing is stamped ‘posted 4 months ago’ and gives no deadline, so it cannot be confirmed as still being filled. Check Sandia’s own careers site before applying."
     },
     {
       "group": "미국",
@@ -98,8 +98,8 @@
       "ok": false,
       "link": "https://www.postdocjobs.com/posting/7308882",
       "link_type": "deep",
-      "desc": "리튬이온 전지 전극 소재의 합성·재활용·열화 분석을 맡는 화학과학공학부 포닥입니다. 2026-12-07에 페이지를 다시 열어 공고 본문과 ‘Apply Now’ 버튼이 남아 있는 것은 확인했으나, 게시 시점이 여전히 ‘6개월 전’으로 표시되고 마감일 표기가 없어 현재도 충원 중인지는 확정할 수 없습니다. 지원 전 아르곤 채용 사이트에서 직접 확인하세요.",
-      "desc_en": "A Chemical Sciences and Engineering Division postdoc on the synthesis, recycling and degradation of lithium-ion electrode materials. Reopened on 7 December 2026: the posting text and ‘Apply Now’ button are still up, but the listing is still stamped ‘posted six months ago’ and states no deadline, so it cannot be confirmed as still being filled. Check Argonne’s own careers site before applying."
+      "desc": "리튬이온 전지 전극 소재의 합성·재활용·열화 분석을 맡는 화학과학공학부 포닥입니다. 2026-12-14에 페이지를 다시 열어 공고 본문과 ‘Apply Now’ 버튼이 남아 있는 것은 확인했으나, 게시 시점이 여전히 ‘6개월 전’으로 표시되고 마감일 표기가 없어 현재도 충원 중인지는 확정할 수 없습니다. 지원 전 아르곤 채용 사이트에서 직접 확인하세요.",
+      "desc_en": "A Chemical Sciences and Engineering Division postdoc on the synthesis, recycling and degradation of lithium-ion electrode materials. Reopened on 14 December 2026: the posting text and ‘Apply Now’ button are still up, but the listing is still stamped ‘posted six months ago’ and states no deadline, so it cannot be confirmed as still being filled. Check Argonne’s own careers site before applying."
     },
     {
       "group": "영국",
@@ -115,45 +115,128 @@
       "ok": true,
       "link": "https://www.jobs.cam.ac.uk/job/57827/",
       "link_type": "deep",
-      "desc": "Faraday Institution SODA 컨소시엄 과제로, Dominic Wright 교수와 Clare Grey 교수 지도 아래 표준 나트륨 전해질의 스케일업과 새 합성 경로, 나트륨이온·무음극(anode-less) 전지용 새 전해질 계열을 개발하는 포닥입니다. 공기 민감 화합물(특히 주족 화합물) 합성 경험이 요구되며 전기화학은 교육이 제공됩니다. 마감 12월 15일, 우선 2년 기간제(£33,662–£46,970, Ref MA51743)이며 2026-12-07 화학과 잡보드와 케임브리지대 채용 사이트 개별 공고(‘Apply online’ 활성)에서 게시 중임을 확인했습니다.",
-      "desc_en": "A postdoc in the Faraday Institution’s SODA consortium, under Prof. Dominic Wright and Prof. Dame Clare Grey, on scaling up standard sodium electrolytes, developing new routes to them, and new classes of sodium electrolytes for sodium-ion and anode-less batteries. Experience synthesising air-sensitive (especially main-group) compounds is required; electrochemistry training is provided. It closes on 15 December and is funded for two years in the first instance (£33,662–£46,970, ref MA51743); on 7 December 2026 it was still listed on the department’s job board and on its own University of Cambridge jobs page, with ‘Apply online’ active.",
+      "desc": "Faraday Institution SODA 컨소시엄 과제로, Dominic Wright 교수와 Clare Grey 교수 지도 아래 표준 나트륨 전해질의 스케일업과 새 합성 경로, 나트륨이온·무음극(anode-less) 전지용 새 전해질 계열을 개발하는 포닥입니다. 공기 민감 화합물(특히 주족 화합물) 합성 경험이 요구되며 전기화학은 교육이 제공됩니다. <b>마감 12월 15일</b>, 우선 2년 기간제(£33,662–£46,970, Ref MA51743)이며 2026-12-14 화학과 잡보드, jobs.ac.uk, 케임브리지대 채용 사이트 개별 공고(‘Apply online’ 활성)에서 게시 중임을 확인했습니다.",
+      "desc_en": "A postdoc in the Faraday Institution’s SODA consortium, under Prof. Dominic Wright and Prof. Dame Clare Grey, on scaling up standard sodium electrolytes, developing new routes to them, and new classes of sodium electrolytes for sodium-ion and anode-less batteries. Experience synthesising air-sensitive (especially main-group) compounds is required; electrochemistry training is provided. <b>It closes on 15 December</b> and is funded for two years in the first instance (£33,662–£46,970, ref MA51743); on 14 December 2026 it was still listed on the department’s job board, on jobs.ac.uk and on its own University of Cambridge jobs page, with ‘Apply online’ active.",
       "query": "Post Doctoral Research Associate - Battery Electrolyte Synthesis (Fixed Term)"
     },
     {
       "group": "영국",
       "group_en": "UK",
-      "tag": "재확인",
-      "tag_en": "Re-check",
+      "tag": "오픈",
+      "tag_en": "Open",
       "title": "Research Fellow — operando 전기화학 투과전자현미경(TEM) 전지 연구",
       "title_en": "Research Fellow — operando electrochemical TEM of batteries",
       "meta": "Alex Robertson · University of Warwick, Department of Physics",
       "meta_en": "Alex Robertson · University of Warwick, Department of Physics",
-      "deadline": "재확인 필요 — 공고상 2026-12-10",
-      "deadline_en": "Needs re-checking — advertised closing date 10 Dec 2026",
-      "ok": false,
-      "link": "https://jobs.electrochem.org/jobs/function/batteries-and-energy-storage/",
-      "link_type": "portal",
-      "desc": "물리학과에서 WMG·화학과와 협력해 operando 전기화학 TEM(Protochips·Chipnova 홀더) 실험을 수행하는 포닥 연구원으로, 주제는 주로 수계 이차전지이며 이차전지 전반으로 넓어질 수 있습니다. 원 공고 제목은 ‘Research Fellow’뿐이라 카드 제목에 과제 내용을 덧붙였습니다. 공고상 마감 12월 10일(목) 23:59(영국 시간, 조기 마감 가능), £36,320–£46,970, Job Ref 582입니다. 2026-11-30에는 워릭대 채용 사이트에서 ‘Apply now’가 살아 있었지만, 2026-12-07에는 Faraday 잡보드 목록에서 빠졌고 워릭대 채용 사이트·웹 검색으로도 공고를 다시 열지 못해 게시 여부를 확인하지 못했습니다.",
-      "desc_en": "A postdoctoral research fellow in the Department of Physics, working with WMG and Chemistry, running operando electrochemical TEM experiments (Protochips and Chipnova holders), principally on aqueous rechargeable batteries and potentially rechargeable batteries more broadly. The posting is titled only ‘Research Fellow’, so the topic has been added to the card title. Its advertised closing time is Thursday 10 December at 23:59 UK time (it may close early), £36,320–£46,970, job ref 582. On 30 November 2026 the posting on Warwick’s careers site still showed ‘Apply now’, but on 7 December 2026 it was no longer on the Faraday board and could not be reopened via Warwick’s jobs site or a web search, so whether it is still listed could not be confirmed.",
-      "query": "Research Fellow — operando 전기화학 투과전자현미경(TEM) 전지 연구"
+      "deadline": "2026-12-20",
+      "deadline_en": "20 Dec 2026",
+      "ok": true,
+      "link": "https://workwithus.warwick.ac.uk/job/COVENTRY-Research-Fellow-CV4-7AL/1456740333/",
+      "link_type": "deep",
+      "desc": "물리학과에서 WMG·화학과와 협력해 operando 전기화학 TEM(Protochips·Chipnova 홀더) 실험을 수행하는 포닥 연구원으로, 주제는 주로 수계 이차전지이며 이차전지 전반과 다른 전기화학 시스템으로 넓어질 수 있습니다. 원 공고 제목은 ‘Research Fellow’뿐이라 카드 제목에 과제 내용을 덧붙였습니다. 지난주 확인하지 못했던 공고가 12월 11일자로 다시 게시돼 <b>마감이 2026년 12월 20일(일) 23:59(영국 시간)</b>로 바뀌었고, 기간제 종료일은 2029년 8월 4일, £36,320–£46,970, Ref 582입니다. 2026-12-14 워릭대 채용 사이트 개별 공고에서 ‘Apply now’가 살아 있음을 확인했습니다.",
+      "desc_en": "A postdoctoral research fellow in the Department of Physics, working with WMG and Chemistry, running operando electrochemical TEM experiments (Protochips and Chipnova holders), principally on aqueous rechargeable batteries and potentially rechargeable batteries more broadly and other electrochemical systems. The posting is titled only ‘Research Fellow’, so the topic has been added to the card title. The posting, which could not be confirmed last week, is dated 11 December and now <b>closes on Sunday 20 December 2026 at 23:59 UK time</b>; the fixed term ends on 4 August 2029, £36,320–£46,970, ref 582. On 14 December 2026 the posting on Warwick’s own careers site showed ‘Apply now’."
     },
     {
       "group": "영국",
       "group_en": "UK",
-      "tag": "재확인",
-      "tag_en": "Re-check",
+      "tag": "오픈",
+      "tag_en": "Open",
       "title": "Postdoctoral Research Associate/Postdoctoral Research Fellow — 영국 배터리 원료 순환경제(CASCADE)",
       "title_en": "Postdoctoral Research Associate/Postdoctoral Research Fellow — UK battery raw-material circularity (CASCADE)",
       "meta": "Eva Marquis · Rich Crane · Frances Wall · University of Exeter (Penryn)",
       "meta_en": "Eva Marquis · Rich Crane · Frances Wall · University of Exeter (Penryn)",
-      "deadline": "재확인 필요 — 공고상 2027-01-13",
-      "deadline_en": "Needs re-checking — advertised closing date 13 Jan 2027",
-      "ok": false,
-      "link": "https://www.jobs.ac.uk",
-      "link_type": "portal",
-      "desc": "Innovate UK Battery Innovation Programme이 지원하는 CASCADE 과제(ReOre Technologies 주관)에서 영국 내 폐기물 흐름의 2차 핵심금속 자원을 평가하고 배터리 원료 수급 데이터베이스를 구축하는 포닥입니다. 전지 소재 실험직이 아니라 핵심광물·물질흐름 분석 경험이 요구되는 자리입니다. 원 공고 제목은 직급뿐이라 카드 제목에 과제 내용을 덧붙였습니다. 11월 18일 게시, 공고상 마감 2027년 1월 13일, 2027년 3월 1일~2028년 2월 14일 기간제(£35,302부터, Job Ref 1950)입니다. 2026-11-30과 2026-12-07 모두 jobs.ac.uk를 쓸 수 없었고(12월 7일에는 자동 접속 403 차단) 엑서터대 채용 사이트와 웹 검색에서도 공고를 다시 찾지 못해, 게시 여부를 확인하지 못했습니다.",
-      "desc_en": "A postdoc on the CASCADE project (led by ReOre Technologies, funded through Innovate UK’s Battery Innovation Programme), assessing secondary sources of critical metals in UK waste streams and building a database of UK battery raw-material supply and demand. It calls for critical-minerals or material-flow analysis experience rather than battery lab work. The posting is titled only by grade, so the topic has been added to the card title. Posted on 18 November with an advertised closing date of 13 January 2027, it runs from 1 March 2027 to 14 February 2028 (from £35,302, job ref 1950). Neither on 30 November nor on 7 December 2026 could jobs.ac.uk be used (on 7 December it refused automated access with HTTP 403), and the posting could not be found again on Exeter’s own jobs site or in a web search, so whether it is still listed could not be confirmed.",
-      "query": "Postdoctoral Research Associate/Postdoctoral Research Fellow — 영국 배터리 원료 순환경제(CASCADE)"
+      "deadline": "2027-01-02",
+      "deadline_en": "2 Jan 2027",
+      "ok": true,
+      "link": "https://www.jobs.ac.uk/job/DTR794/postdoctoral-research-associate-postdoctoral-research-fellow",
+      "link_type": "deep",
+      "desc": "Innovate UK Battery Innovation Programme이 지원하는 CASCADE 과제(ReOre Technologies 주관)에서 영국 내 폐기물 흐름의 2차 핵심금속 자원을 평가하고 배터리 원료 수급 데이터베이스를 구축하는 포닥입니다. 전지 소재 실험직이 아니라 핵심광물·물질흐름 분석 경험이 요구되는 자리입니다. 원 공고 제목은 직급뿐이라 카드 제목에 과제 내용을 덧붙였습니다. 2026-12-14 jobs.ac.uk 개별 공고(Job Ref 1950)를 열어 게시 중임을 확인했고, <b>마감일은 2027년 1월 2일</b>로 표기돼 있습니다(이전 카드에 적었던 1월 13일이 아님). 2027년 3월 1일~2028년 2월 14일 기간제, PDRA £35,302부터·PDRF £44,352부터입니다.",
+      "desc_en": "A postdoc on the CASCADE project (led by ReOre Technologies, funded through Innovate UK’s Battery Innovation Programme), assessing secondary sources of critical metals in UK waste streams and building a database of UK battery raw-material supply and demand. It calls for critical-minerals or material-flow analysis experience rather than battery lab work. The posting is titled only by grade, so the topic has been added to the card title. On 14 December 2026 its own jobs.ac.uk listing (job ref 1950) was open, and it gives <b>a closing date of 2 January 2027</b> (not 13 January as the earlier card said). It runs from 1 March 2027 to 14 February 2028, from £35,302 for a PDRA and from £44,352 for a PDRF."
+    },
+    {
+      "group": "영국",
+      "group_en": "UK",
+      "tag": "오픈",
+      "tag_en": "Open",
+      "title": "Research Fellow in Life Cycle Assessment and Techno-Economic Modelling",
+      "title_en": "Research Fellow in Life Cycle Assessment and Techno-Economic Modelling",
+      "meta": "Coventry University · Sustainable Manufacturing and Materials (EU SUCCESSOR 과제)",
+      "meta_en": "Coventry University · Sustainable Manufacturing and Materials (EU SUCCESSOR project)",
+      "deadline": "2026-12-20",
+      "deadline_en": "20 Dec 2026",
+      "ok": true,
+      "link": "https://www.jobs.ac.uk/job/DTU566/research-fellow-in-life-cycle-assessment-and-techno-economic-modelling",
+      "link_type": "deep",
+      "desc": "유럽 SUCCESSOR 과제에서 전기차용 지속가능·저비용 리튬이온 전지, 특히 LMFP 기술의 산업 스케일업을 전과정평가(LCA)와 기술경제성평가(TEA)로 분석하는 연구원입니다. 박사 또는 동등 연구경력이 필요하며 전지 실험직이 아니라 LCA·TEA·공정 모델링 직무입니다. 마감 2026년 12월 20일, £38,784–£42,254, 2029년 12월까지 기간제(Job Ref 3836)이며 2026-12-14 jobs.ac.uk 개별 공고에서 확인했습니다.",
+      "desc_en": "A research fellow on the European SUCCESSOR project, applying life cycle assessment (LCA) and techno-economic assessment (TEA) to the industrial scale-up of sustainable, low-cost lithium-ion batteries for electric mobility, particularly LMFP technology. It needs a PhD or equivalent research experience and is an LCA, TEA and process-modelling role rather than battery lab work. It closes on 20 December 2026, £38,784–£42,254, fixed-term until December 2029 (job ref 3836); confirmed on its jobs.ac.uk listing on 14 December 2026."
+    },
+    {
+      "group": "영국",
+      "group_en": "UK",
+      "tag": "오픈",
+      "tag_en": "Open",
+      "title": "Postdoctoral Research Associate / Fellow in Battery Science",
+      "title_en": "Postdoctoral Research Associate / Fellow in Battery Science",
+      "meta": "Lee Johnson · University of Nottingham, School of Chemistry (NAMI 그룹)",
+      "meta_en": "Lee Johnson · University of Nottingham, School of Chemistry (NAMI group)",
+      "deadline": "2026-12-21",
+      "deadline_en": "21 Dec 2026",
+      "ok": true,
+      "link": "https://jobs.nottingham.ac.uk/Vacancy.aspx?id=56819&forced=2",
+      "link_type": "deep",
+      "desc": "Faraday Institution FAST 프로그램 과제로, 리튬이온 전지 화성(formation) 공정에서 SEI 형성과 전해질 분해 화학을 전기화학·전지 시험과 분광 분석으로 추적해 가속 화성 프로토콜 개발의 근거를 세우는 연구원입니다. 2026-12-14 Faraday 잡보드가 연결한 노팅엄대 채용 사이트 개별 공고에서 확인했으며, <b>마감 2026년 12월 21일(월)</b>, £32,722–£48,337(관련 박사 소지 시 최소 £36,320), 2027년 1월 22일부터 12개월 기간제(Ref SCI368126)입니다.",
+      "desc_en": "A Faraday Institution FAST programme post studying the chemistry of lithium-ion battery formation — SEI formation and electrolyte degradation — by combining electrochemistry and battery testing with spectroscopic characterisation, to underpin faster formation protocols. Confirmed on 14 December 2026 on Nottingham’s own jobs page, linked from the Faraday board: <b>it closes on Monday 21 December 2026</b>, £32,722–£48,337 (minimum £36,320 with a relevant PhD), fixed-term for 12 months from 22 January 2027 (ref SCI368126)."
+    },
+    {
+      "group": "영국",
+      "group_en": "UK",
+      "tag": "오픈",
+      "tag_en": "Open",
+      "title": "Research Fellow (Battery Recycling) - Metallurgy and Materials",
+      "title_en": "Research Fellow (Battery Recycling) - Metallurgy and Materials",
+      "meta": "University of Birmingham · School of Metallurgy and Materials, Energy Materials Group",
+      "meta_en": "University of Birmingham · School of Metallurgy and Materials, Energy Materials Group",
+      "deadline": "2027-01-03",
+      "deadline_en": "3 Jan 2027",
+      "ok": true,
+      "link": "https://www.jobs.ac.uk/job/DTX650/research-fellow-battery-recycling-metallurgy-and-materials",
+      "link_type": "deep",
+      "desc": "Horizon Europe DRAGONS 과제에서 전지 제조 스크랩과 폐전지의 직접 재활용(direct recycling) 공정 — 전극 분리·슬리팅·박리·불순물 제거·소재 회수 — 을 설계·스케일업하고, 회수 소재로 슬러리와 시험 셀을 만들어 성능을 평가하는 연구원입니다. 기계·공정·화공·재료 분야 박사(또는 취득 직전)와 분리·입자 공정 장비 경험이 요구됩니다. 12월 9일 게시, <b>마감 2027년 1월 3일</b>, £39,560–£46,970, 2027년 9월 30일까지 기간제(Job Ref 108410)이며 2026-12-14 jobs.ac.uk 개별 공고에서 확인했습니다.",
+      "desc_en": "A research fellow on the Horizon Europe DRAGONS project, designing and scaling direct-recycling processes for battery manufacturing scrap and end-of-life material — electrode separation, slitting, delamination, impurity removal and materials recovery — and making slurries and test cells from the recovered material to evaluate it. A PhD (or near completion) in mechanical, process or chemical engineering, materials or a related field and experience with separation or particle-processing equipment are required. Posted on 9 December, <b>it closes on 3 January 2027</b>, £39,560–£46,970, fixed-term to 30 September 2027 (job ref 108410); confirmed on its jobs.ac.uk listing on 14 December 2026."
+    },
+    {
+      "group": "영국",
+      "group_en": "UK",
+      "tag": "오픈",
+      "tag_en": "Open",
+      "title": "Postdoctoral Research Associate in Polymers for Use in Solid State Lithium Ion Batteries",
+      "title_en": "Postdoctoral Research Associate in Polymers for Use in Solid State Lithium Ion Batteries",
+      "meta": "Charlotte K. Williams · University of Oxford, Department of Chemistry",
+      "meta_en": "Charlotte K. Williams · University of Oxford, Department of Chemistry",
+      "deadline": "2027-01-05",
+      "deadline_en": "5 Jan 2027",
+      "ok": true,
+      "link": "https://www.jobs.ac.uk/job/DTY179/postdoctoral-research-associate-in-polymers-for-use-in-solid-state-lithium-ion-batteries",
+      "link_type": "deep",
+      "desc": "Faraday Institution SOLBAT 과제로, 고체전지 양극용 이온전도성 고분자 바인더·접착제와 세라믹 전해질·전극 제조용 고분자 보조제를 개환(공)중합으로 합성하고 고분자 구조와 전기화학 성능의 관계를 밝히는 포닥입니다. 고분자 합성·열/유변 분석 경험과 슐렝크 라인·글러브박스 취급 경험이 필요합니다. 12월 11일 게시, <b>마감 2027년 1월 5일</b>, Grade 7(£40,178–£48,700), 2027년 1월부터 2028년 3월 31일까지(Job Ref 190325)이며 2026-12-14 jobs.ac.uk 개별 공고에서 확인했습니다.",
+      "desc_en": "A Faraday Institution SOLBAT postdoc making ionically conductive polymer binders and adhesives for solid-state battery cathodes, and polymeric deposition aids for ceramic electrolytes and electrodes, by ring-opening (co)polymerisation, and relating polymer structure to electrochemical performance. Polymer synthesis, thermal and rheological characterisation, and Schlenk-line and glovebox experience are required. Posted on 11 December, <b>it closes on 5 January 2027</b>, Grade 7 (£40,178–£48,700), from January 2027 to 31 March 2028 (job ref 190325); confirmed on its jobs.ac.uk listing on 14 December 2026."
+    },
+    {
+      "group": "영국",
+      "group_en": "UK",
+      "tag": "오픈",
+      "tag_en": "Open",
+      "title": "Postdoctoral Research Associate in Neutron Reflectometry of Batteries",
+      "title_en": "Postdoctoral Research Associate in Neutron Reflectometry of Batteries",
+      "meta": "Robert Weatherup · University of Oxford, Department of Materials (ESS 룬드 협력)",
+      "meta_en": "Robert Weatherup · University of Oxford, Department of Materials (with ESS, Lund)",
+      "deadline": "2027-01-06",
+      "deadline_en": "6 Jan 2027",
+      "ok": true,
+      "link": "https://www.jobs.ac.uk/job/DTV241/postdoctoral-research-associate-in-neutron-reflectometry-of-batteries",
+      "link_type": "deep",
+      "desc": "Energy Materials Interfaces 그룹에서 유럽 파쇄중성자원(ESS)의 ESTIA 반사율계를 이용한 operando 중성자 반사율(NR) 측정법을 개발해 리튬이온 전지 계면 현상을 연구하는 포닥입니다. 옥스퍼드에서 1년 근무한 뒤 스웨덴 룬드 ESS 캠퍼스에서 2년 연속 근무하는 구조이며, 옥스퍼드와 ESS 양쪽에 따로 지원해야 합니다. 전지 제작·분석·시험 경험이 필요합니다. 12월 2일 게시, <b>마감 2027년 1월 6일</b>, Grade 7(£40,178–£48,700, Job Ref 190209)이며 2026-12-14 jobs.ac.uk 개별 공고에서 확인했습니다.",
+      "desc_en": "A postdoc in the Energy Materials Interfaces group developing operando neutron reflectometry on the ESTIA reflectometer at the European Spallation Source (ESS) to study interfacial processes in lithium-ion batteries. It is one year in Oxford followed by a consecutive two-year post at the ESS campus in Lund, Sweden, and candidates must apply separately to Oxford and to ESS. Experience in battery fabrication, characterisation and testing is required. Posted on 2 December, <b>it closes on 6 January 2027</b>, Grade 7 (£40,178–£48,700, job ref 190209); confirmed on its jobs.ac.uk listing on 14 December 2026."
     },
     {
       "group": "영국",
@@ -171,8 +254,8 @@
       "link_type": "portal",
       "query": "Integrals Power Battery Chemical Scientist",
       "query_en": "Integrals Power Battery Chemical Scientist",
-      "desc": "2026-12-07 확인 시에도 Faraday 잡보드에 그대로 남아 있던 배터리 화학 연구직입니다. Integrals Power는 LFP·LMFP 양극재를 개발하는 영국 소재 기업(밀턴킨스)으로, 박사 후 소재 개발 트랙에 해당합니다. 잡보드는 LinkedIn 게시물로 연결되며 잡보드에도 마감일 표기가 없어, 마감일이나 상세 요건은 확인하지 못했습니다.",
-      "desc_en": "A battery chemistry research role still on the Faraday board as of 7 December 2026. Integrals Power is a UK materials company in Milton Keynes developing LFP and LMFP cathode materials, so this is a post-PhD materials development track. The board links to a LinkedIn post and shows no closing date, so neither a deadline nor detailed requirements could be confirmed."
+      "desc": "2026-12-14 확인 시에도 Faraday 잡보드에 그대로 남아 있던 배터리 화학 연구직입니다. Integrals Power는 LFP·LMFP 양극재를 개발하는 영국 소재 기업(밀턴킨스)으로, 박사 후 소재 개발 트랙에 해당합니다. 잡보드는 LinkedIn 게시물로 연결되며 잡보드에도 마감일 표기가 없어, 마감일이나 상세 요건은 확인하지 못했습니다.",
+      "desc_en": "A battery chemistry research role still on the Faraday board as of 14 December 2026. Integrals Power is a UK materials company in Milton Keynes developing LFP and LMFP cathode materials, so this is a post-PhD materials development track. The board links to a LinkedIn post and shows no closing date, so neither a deadline nor detailed requirements could be confirmed."
     },
     {
       "group": "영국",
@@ -190,8 +273,8 @@
       "link_type": "portal",
       "query": "battery",
       "query_en": "battery",
-      "desc": "2026-12-07 확인 시에도 이 그룹 명의의 신규 포닥 공고는 확인되지 않았습니다. 옥스퍼드 공학과 공고 목록(9건)에 배터리·전기화학 포닥은 없었습니다(에너지 관련은 에너지 수요 유연성 연구원 2건뿐). jobs.ac.uk는 이번 주 자동 접속이 차단(403)돼 검색하지 못했습니다.",
-      "desc_en": "Still no new postdoc posting under this group’s name as of 7 December 2026. The Oxford Engineering Science vacancy list (9 roles) had no battery or electrochemistry postdoc (only two energy-demand-flexibility research roles touch on energy). jobs.ac.uk refused automated access (HTTP 403) this week, so it could not be searched."
+      "desc": "2026-12-14 확인 시에도 이 그룹 명의의 신규 포닥 공고는 확인되지 않았습니다. 옥스퍼드 공학과 공고 목록에 배터리·전기화학 포닥은 없었고(에너지 관련은 에너지 수요 유연성 연구원 2건뿐), jobs.ac.uk ‘battery’ 검색에서 보인 옥스퍼드 배터리 포닥 2건은 각각 재료학과 Weatherup 그룹과 화학과 Williams 그룹 공고라 별도 카드로 올렸습니다.",
+      "desc_en": "Still no new postdoc posting under this group’s name as of 14 December 2026. The Oxford Engineering Science vacancy list had no battery or electrochemistry postdoc (only two energy-demand-flexibility research roles touch on energy), and the two Oxford battery postdocs found through the jobs.ac.uk ‘battery’ search belong to the Weatherup group in Materials and the Williams group in Chemistry, so they have been added as separate cards."
     },
     {
       "group": "독일",
@@ -209,8 +292,8 @@
       "link_type": "portal",
       "query": "MEET jobs",
       "query_en": "MEET jobs",
-      "desc": "2026-12-07 확인 시 MEET 채용 페이지에 ‘Cell System’ 분과 연구원(Wissenschaftliche*r Mitarbeiter*in, E 13 TV-L, 65%, 3년, 마감 2026년 12월 13일, Ref 2026_11_25) 1건이 새로 올라와 있었습니다. 다만 석사 학위자가 박사과정 프로젝트를 수행하는 자리(건식 공정 전극·계면·전해질 최적화)라 포닥 공고로 올리지 않았습니다. 그 밖에는 온라인 지원 포털로 자유지원(동기서·CV·성적증명서 필수)을 받는다고 안내합니다.",
-      "desc_en": "On 7 December 2026 the MEET jobs page listed one new vacancy: a research associate in the ‘Cell System’ division (E 13 TV-L, 65%, three years, closing 13 December 2026, ref 2026_11_25). It is a doctoral-track post for master’s graduates (dry-processed electrodes, interfaces and electrolyte optimisation), so it has not been added as a postdoc card. Otherwise MEET invites unsolicited applications through its online portal, which must include a motivation letter, CV and graded certificates."
+      "desc": "2026-12-14 확인 시 MEET 채용 페이지에는 지난주와 같은 ‘Cell System’ 분과 연구원(E 13 TV-L) 1건만 남아 있었습니다. 공고상 마감(2026년 12월 13일)이 지났고, 석사 학위자가 박사과정 프로젝트를 수행하는 자리라 포닥 공고로 올리지 않았습니다. 그 밖에는 온라인 지원 포털로 자유지원(동기서·CV·성적증명서 필수)을 받는다고 안내합니다.",
+      "desc_en": "On 14 December 2026 the MEET jobs page still listed only last week’s research associate post in the ‘Cell System’ division (E 13 TV-L). Its advertised closing date (13 December 2026) has passed and it is a doctoral-track post for master’s graduates, so it has not been added as a postdoc card. Otherwise MEET invites unsolicited applications through its online portal, which must include a motivation letter, CV and graded certificates."
     },
     {
       "group": "독일",
@@ -226,8 +309,8 @@
       "ok": true,
       "link": "https://hiu-batteries.de/karriere/offene-stellen/",
       "link_type": "deep",
-      "desc": "2026-12-07 확인 시에도 HIU의 ‘현재 열린 자리(Offene Stellen)’ 페이지에는 단 한 건도 게시돼 있지 않았습니다. 페이지는 공고가 없더라도 연구그룹 리더에게 직접 연락해 자유지원하라고 안내하고 있습니다.",
-      "desc_en": "As of 7 December 2026 HIU’s open-positions page still listed nothing at all. The page invites candidates to apply on their own initiative and to contact the relevant research group leader directly even when nothing is advertised."
+      "desc": "2026-12-14 확인 시에도 HIU의 ‘현재 열린 자리(Offene Stellen)’ 페이지에는 단 한 건도 게시돼 있지 않았습니다. 페이지는 맞는 자리가 없으면 연구그룹 리더에게 직접 연락해 자유지원하라고 안내하고 있습니다.",
+      "desc_en": "As of 14 December 2026 HIU’s open-positions page still listed nothing at all. The page invites candidates to apply on their own initiative and to contact the relevant research group leader directly if nothing suitable is advertised."
     }
   ]
 }
