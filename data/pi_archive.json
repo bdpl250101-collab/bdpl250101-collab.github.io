@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -2403,6 +2403,24 @@
           "journal": "ACS Energy Letters",
           "title": "Making 1000 Wh/kg LiNiO2 Cathode Nearly Strain-Free by Complex-Concentrated Doping",
           "link": "https://doi.org/10.1021/acsenergylett.6c01681"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "hye-ryung-byon|korea-advanced-institute-of-science-and-technology-kaist-291-daehak-ro-yuseong-gu",
+      "pi": "Hye Ryung Byon",
+      "org": "Korea Advanced Institute of Science and Technology (KAIST) , , 291 Daehak-ro , Yuseong-gu, ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/jacs.6c16673",
+          "date": "2026-12-13",
+          "journal": "JACS",
+          "title": "Noninnocent Ligands in the Li+ Solvation Shell: Ligand Exchange Governs Interfacial Chemistry in Lithium Metal Batteries",
+          "link": "https://doi.org/10.1021/jacs.6c16673"
         }
       ],
       "flag": false
@@ -9862,6 +9880,36 @@
       "link": "https://doi.org/10.1016/j.electacta.2026.150629",
       "orgs": [],
       "pi_guess": "Quan Li",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.electacta.2026.150637",
+      "date": "2026-12",
+      "journal": "Electrochimica Acta",
+      "title": "Electroepitaxial deposition of Zn on polycrystalline copper for highly reversible zinc metal anodes",
+      "link": "https://doi.org/10.1016/j.electacta.2026.150637",
+      "orgs": [],
+      "pi_guess": "Chiayu Chang",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.electacta.2026.150636",
+      "date": "2026-12",
+      "journal": "Electrochimica Acta",
+      "title": "In situ Hard X-ray XANES Microspectroscopy and XRF Microscopy of Rechargeable Alkaline Zn/MnO2-Bi2O3 Full Batteries: Methodological Developments and Validation with Cathode Analyses",
+      "link": "https://doi.org/10.1016/j.electacta.2026.150636",
+      "orgs": [],
+      "pi_guess": "Benedetto Bozzini",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242209",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "In situ polymerized electrolytes for solid-state lithium metal batteries: From molecular design to scalable manufacturing and future frontiers",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242209",
+      "orgs": [],
+      "pi_guess": "Khizar Hayat Khan",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
