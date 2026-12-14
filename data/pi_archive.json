@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -626,6 +626,24 @@
       "flag": false
     },
     {
+      "key": "amanda-v-ellis|department-of-chemical-engineering-the-university-of-melbourne-parkville-vic-australia",
+      "pi": "Amanda V. Ellis",
+      "org": "Department of Chemical Engineering The University of Melbourne  Parkville VIC Australia",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/aenm.71960",
+          "date": "2026-12-14",
+          "journal": "Advanced Energy Materials",
+          "title": "Metal‐Phenolic Network Coatings Reveal Liquid‐Interfacial Transport Coupling in Batteries",
+          "link": "https://doi.org/10.1002/aenm.71960"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "anatoliy-senyshyn|forschungs-neutronenquelle-heinz-maier-leibnitz-frm-ii-mlz-technische-universit-t-m-nchen-garching-germany",
       "pi": "Anatoliy Senyshyn",
       "org": "Forschungs‐Neutronenquelle Heinz Maier‐Leibnitz FRM II (MLZ) Technische Universität München  Garching Germany",
@@ -747,6 +765,24 @@
           "journal": "Advanced Materials",
           "title": "Mechanically-Driven Reconstruction of Lithium Metal for Stable All-Solid-State Batteries",
           "link": "https://doi.org/10.1002/adma.75548"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "arumugam-manthiram|walker-department-of-mechanical-engineering-the-university-of-texas-at-austin-austin-texas-usa",
+      "pi": "Arumugam Manthiram",
+      "org": "Walker Department of Mechanical Engineering The University of Texas at Austin  Austin Texas USA",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.76129",
+          "date": "2026-12-14",
+          "journal": "Advanced Materials",
+          "title": "Delineating the Two‐Way Crossover Phenomenon in Sodium‐Ion Full Cells With Hard Carbon Anode and NFM111 Cathode",
+          "link": "https://doi.org/10.1002/adma.76129"
         }
       ],
       "flag": false
@@ -2210,6 +2246,24 @@
       "flag": false
     },
     {
+      "key": "hisayoshi-matsushima|hokkaido-university",
+      "pi": "Hisayoshi Matsushima",
+      "org": "Hokkaido University",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1149/1945-7111/aec812",
+          "date": "2026-12-14",
+          "journal": "J. Electrochemical Society",
+          "title": "In Situ Quantitative Observation of Lithium-Ion Depletion Dynamics and Triggered Morphological Transition in Lithium Electrodeposition",
+          "link": "https://doi.org/10.1149/1945-7111/aec812"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "hochun-lee|department-of-energy-science-amp-engineering-dgist-daegu-republic-of-korea",
       "pi": "Hochun Lee",
       "org": "Department of Energy Science &amp; Engineering DGIST  Daegu Republic of Korea",
@@ -2871,6 +2925,24 @@
           "journal": "Advanced Energy Materials",
           "title": "Rethinking Battery Safety: Unveiling Aluminum Propellant-Like Reactions During Thermal Runaway and Developing Protective Solutions",
           "link": "https://doi.org/10.1002/aenm.71790"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "jianjun-liu|chinese-academy-of-sciences",
+      "pi": "Jianjun Liu",
+      "org": "Chinese Academy of Sciences , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acs.chemmater.6c02640",
+          "date": "2026-12-14",
+          "journal": "Chemistry of Materials",
+          "title": "Quantitative Investigation of Percolation Networks in Solid-State Electrolytes",
+          "link": "https://doi.org/10.1021/acs.chemmater.6c02640"
         }
       ],
       "flag": false
@@ -6440,6 +6512,24 @@
       "flag": false
     },
     {
+      "key": "yan-yu|university-of-science-and-technology-of-china",
+      "pi": "Yan Yu",
+      "org": "University of Science and Technology of China , , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsnano.6c16732",
+          "date": "2026-12-14",
+          "journal": "ACS Nano",
+          "title": "Z-Phase Transition in P2-Type Layered Oxides Enabled by Restricted Interlayer Sliding for Sodium-Ion Batteries",
+          "link": "https://doi.org/10.1021/acsnano.6c16732"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "yang-kook-sun|department-of-energy-engineering-hanyang-university-seoul-south-korea",
       "pi": "Yang‐Kook Sun",
       "org": "Department of Energy Engineering Hanyang University  Seoul South Korea",
@@ -6651,6 +6741,24 @@
           "journal": "Small",
           "title": "Feather‐Light and Silk‐Strong Nanofiber Separator by Extreme Alignment of Liquid‐Crystalline Polyelectrolyte",
           "link": "https://doi.org/10.1002/smll.76979"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "ying-yu|institute-of-nanoscience-and-nanotechnology-college-of-physical-science-and-technology-central-china-normal-university-wuhan-china",
+      "pi": "Ying Yu",
+      "org": "Institute of Nanoscience and Nanotechnology College of Physical Science and Technology Central China Normal University  Wuhan China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.76113",
+          "date": "2026-12-14",
+          "journal": "Advanced Materials",
+          "title": "Promoting Solid‐Gas LiCl/Cl₂ Interconversion by Hydroxyl‐Functionalized MOFs for Highly Reversible Lithium‐Chlorine Batteries",
+          "link": "https://doi.org/10.1002/adma.76113"
         }
       ],
       "flag": false
@@ -9910,6 +10018,36 @@
       "link": "https://doi.org/10.1016/j.jpowsour.2026.242209",
       "orgs": [],
       "pi_guess": "Khizar Hayat Khan",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1038/s41560-026-02169-5",
+      "date": "2026-12-14",
+      "journal": "Nature Energy",
+      "title": "Trimodal particle packing preserves ion transport in high-loading solid-state cathodes",
+      "link": "https://doi.org/10.1038/s41560-026-02169-5",
+      "orgs": [],
+      "pi_guess": null,
+      "reason": "Crossref record has no author list"
+    },
+    {
+      "doi": "10.1039/d6ee07597e",
+      "date": "2027",
+      "journal": "Energy & Environmental Science",
+      "title": "Coordination reconstruction-driven spatial rearrangement of Li⁺ enables long-life high-voltage PVDF-based solid-state lithium metal batteries",
+      "link": "https://doi.org/10.1039/d6ee07597e",
+      "orgs": [],
+      "pi_guess": "Meinan Liu",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jechem.2026.11.074",
+      "date": "2026-12",
+      "journal": "Journal of Energy Chemistry",
+      "title": "Sonication-plasma-engineered dual-channel lithiophilic hard carbon hosts with rapid and uniform Li-ion transport for stable anode-less Li metal batteries",
+      "link": "https://doi.org/10.1016/j.jechem.2026.11.074",
+      "orgs": [],
+      "pi_guess": "Oi Lun Li",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]

@@ -2,20 +2,110 @@
   "week": "2026-W51",
   "iso_year": 2026,
   "iso_week": 51,
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "note": {
     "ko": "주차별 스냅샷입니다. 페이지는 최근 7일 롤링 창이라, 이 파일은 그 주의 마지막 실행 시점 상태를 담습니다. 일별 기록은 data/archive/daily/ 에 있습니다.",
     "en": "A per-week snapshot. The page is a rolling 7-day window, so this file holds the state at the week's last run. Per-day records live in data/archive/daily/."
   },
   "counts": {
-    "research": 45,
-    "industry": 21,
+    "research": 43,
+    "industry": 19,
     "science": 11,
     "jobs": 4,
     "postdoc": 15,
     "grants": 1
   },
   "research": [
+    {
+      "cat": "전극",
+      "sub": "고로딩 고체 복합양극",
+      "title": "Trimodal particle packing preserves ion transport in high-loading solid-state cathodes",
+      "org": "—",
+      "journal": "Nature Energy",
+      "date": "2026-12-14",
+      "added": "2026-12-15",
+      "link": "https://doi.org/10.1038/s41560-026-02169-5"
+    },
+    {
+      "cat": "소재",
+      "sub": "Li–Cl₂ 전지",
+      "title": "Promoting Solid‐Gas LiCl/Cl₂ Interconversion by Hydroxyl‐Functionalized MOFs for Highly Reversible Lithium‐Chlorine Batteries",
+      "org": "Cao et al. (Central China Normal Univ.)",
+      "journal": "Advanced Materials",
+      "date": "2026-12-14",
+      "added": "2026-12-15",
+      "link": "https://doi.org/10.1002/adma.76113"
+    },
+    {
+      "cat": "셀",
+      "sub": "Na이온 크로스오버",
+      "title": "Delineating the Two‐Way Crossover Phenomenon in Sodium‐Ion Full Cells With Hard Carbon Anode and NFM111 Cathode",
+      "org": "Cui et al. (UT Austin)",
+      "journal": "Advanced Materials",
+      "date": "2026-12-14",
+      "added": "2026-12-15",
+      "link": "https://doi.org/10.1002/adma.76129"
+    },
+    {
+      "cat": "전극",
+      "sub": "후막 전극 계면 코팅",
+      "title": "Metal‐Phenolic Network Coatings Reveal Liquid‐Interfacial Transport Coupling in Batteries",
+      "org": "Park et al. (Univ. of Melbourne)",
+      "journal": "Advanced Energy Materials",
+      "date": "2026-12-14",
+      "added": "2026-12-15",
+      "link": "https://doi.org/10.1002/aenm.71960"
+    },
+    {
+      "cat": "소재",
+      "sub": "PVDF계 고체전해질",
+      "title": "Coordination reconstruction-driven spatial rearrangement of Li⁺ enables long-life high-voltage PVDF-based solid-state lithium metal batteries",
+      "org": "Wang et al.",
+      "journal": "Energy & Environmental Science",
+      "date": "2027",
+      "added": "2026-12-15",
+      "link": "https://doi.org/10.1039/d6ee07597e"
+    },
+    {
+      "cat": "소재",
+      "sub": "Li 전착 농도분극",
+      "title": "In Situ Quantitative Observation of Lithium-Ion Depletion Dynamics and Triggered Morphological Transition in Lithium Electrodeposition",
+      "org": "Takahashi et al. (Hokkaido Univ.)",
+      "journal": "J. Electrochemical Society",
+      "date": "2026-12-14",
+      "added": "2026-12-15",
+      "link": "https://doi.org/10.1149/1945-7111/aec812"
+    },
+    {
+      "cat": "전극",
+      "sub": "무음극 Li금속 호스트",
+      "title": "Sonication-plasma-engineered dual-channel lithiophilic hard carbon hosts with rapid and uniform Li-ion transport for stable anode-less Li metal batteries",
+      "org": "Luo et al.",
+      "journal": "Journal of Energy Chemistry",
+      "date": "2026-12",
+      "added": "2026-12-15",
+      "link": "https://doi.org/10.1016/j.jechem.2026.11.074"
+    },
+    {
+      "cat": "소재",
+      "sub": "산화물 고체전해질",
+      "title": "Quantitative Investigation of Percolation Networks in Solid-State Electrolytes",
+      "org": "Guo et al. (Chinese Academy of Sciences)",
+      "journal": "Chemistry of Materials",
+      "date": "2026-12-14",
+      "added": "2026-12-15",
+      "link": "https://doi.org/10.1021/acs.chemmater.6c02640"
+    },
+    {
+      "cat": "소재",
+      "sub": "Na이온 층상 양극",
+      "title": "Z-Phase Transition in P2-Type Layered Oxides Enabled by Restricted Interlayer Sliding for Sodium-Ion Batteries",
+      "org": "Li et al. (USTC)",
+      "journal": "ACS Nano",
+      "date": "2026-12-14",
+      "added": "2026-12-15",
+      "link": "https://doi.org/10.1021/acsnano.6c16732"
+    },
     {
       "cat": "소재",
       "sub": "Li금속 전해질 용매화",
@@ -355,119 +445,25 @@
       "date": "2026-12",
       "added": "2026-12-09",
       "link": "https://doi.org/10.1016/j.joule.2026.102783"
-    },
-    {
-      "cat": "소재",
-      "sub": "음이온 산화환원",
-      "title": "Cu-ion implantation enables reversible anionic redox of Li2CO3 and Li2SO4 as lithium battery cathodes",
-      "org": "Yu et al.",
-      "journal": "Nature Materials",
-      "date": "2026-12-07",
-      "added": "2026-12-08",
-      "link": "https://doi.org/10.1038/s41563-026-02818-w"
-    },
-    {
-      "cat": "소재",
-      "sub": "겔 고분자 전해질",
-      "title": "Dual Ion‐Dipole Bridging Gel Polymer Electrolyte for Wide‑Temperature Lithium Metal Batteries",
-      "org": "Zhao et al. (Central South Univ.)",
-      "journal": "Advanced Materials",
-      "date": "2026-12-06",
-      "added": "2026-12-08",
-      "link": "https://doi.org/10.1002/adma.75982"
-    },
-    {
-      "cat": "셀",
-      "sub": "수명 예측",
-      "title": "Degradation‐Diverse Training Enables Full Discharge‐Curve Reconstruction From Early Electrochemical Fingerprints",
-      "org": "Shin et al. (Seoul National Univ.)",
-      "journal": "Advanced Energy Materials",
-      "date": "2026-12-07",
-      "added": "2026-12-08",
-      "link": "https://doi.org/10.1002/aenm.71929"
-    },
-    {
-      "cat": "소재",
-      "sub": "아지로다이트 고체전해질",
-      "title": "Two‐Mode Rotational Dynamics of BH4− Enable Adaptive Li+ Transport in Argyrodite Solid Electrolytes",
-      "org": "Kang et al. (Sungkyunkwan Univ.)",
-      "journal": "Advanced Energy Materials",
-      "date": "2026-12-07",
-      "added": "2026-12-08",
-      "link": "https://doi.org/10.1002/aenm.71934"
-    },
-    {
-      "cat": "소재",
-      "sub": "고리형 에테르 전해질",
-      "title": "Engineering the Coordination Capability and Molecular Orbital Energies of Cyclic Ether Electrolytes for High-Voltage Lithium-Metal Batteries",
-      "org": "Yu et al. (Nankai Univ.)",
-      "journal": "JACS",
-      "date": "2026-12-07",
-      "added": "2026-12-08",
-      "link": "https://doi.org/10.1021/jacs.6c14500"
-    },
-    {
-      "cat": "소재",
-      "sub": "Si/C 음극",
-      "title": "Electrochemo-Mechanical Coupling for Reversible Lithiation in Carbon-Confined Nanosilicon",
-      "org": "Lin et al. (Xiamen Univ.)",
-      "journal": "JACS",
-      "date": "2026-12-07",
-      "added": "2026-12-08",
-      "link": "https://doi.org/10.1021/jacs.6c19998"
-    },
-    {
-      "cat": "전극",
-      "sub": "건식 전극",
-      "title": "Long-cycling lithium-metal batteries enabled by uniformly passivated nano lithium powder dry electrodes",
-      "org": "Jiang et al.",
-      "journal": "Journal of Power Sources",
-      "date": "2027-02",
-      "added": "2026-12-08",
-      "link": "https://doi.org/10.1016/j.jpowsour.2026.242203"
-    },
-    {
-      "cat": "셀",
-      "sub": "EIS 진단",
-      "title": "Temperature-aware electrochemical impedance-based battery diagnostics with core temperature regime inference and impedance parameter compensation",
-      "org": "Shoa et al.",
-      "journal": "Journal of Power Sources",
-      "date": "2027-02",
-      "added": "2026-12-08",
-      "link": "https://doi.org/10.1016/j.jpowsour.2026.242146"
-    },
-    {
-      "cat": "셀",
-      "sub": "파우치 셀 응력",
-      "title": "Internal-external stress decoupling reveals mechanical heterogeneity and early degradation in LiFePO4 pouch cells",
-      "org": "Huang et al.",
-      "journal": "Energy Storage Materials",
-      "date": "2026-12",
-      "added": "2026-12-08",
-      "link": "https://doi.org/10.1016/j.ensm.2026.105720"
-    },
-    {
-      "cat": "소재",
-      "sub": "고전압 LCO",
-      "title": "Hierarchical Screening of Multi-Element Doping for High-Voltage LiCoO2 Cathodes",
-      "org": "Yao et al.",
-      "journal": "Energy Storage Materials",
-      "date": "2026-12",
-      "added": "2026-12-08",
-      "link": "https://doi.org/10.1016/j.ensm.2026.105719"
-    },
-    {
-      "cat": "소재",
-      "sub": "Na 고체전해질",
-      "title": "Precursor Dimensionality Governs Ion Transport in Amorphous Sodium Oxychloride Electrolytes",
-      "org": "Yan et al. (Chinese Academy of Sciences)",
-      "journal": "ACS Energy Letters",
-      "date": "2026-12-07",
-      "added": "2026-12-08",
-      "link": "https://doi.org/10.1021/acsenergylett.6c03198"
     }
   ],
   "industry": [
+    {
+      "region": "국내",
+      "type": "소재사",
+      "company": "피지티",
+      "date": "2026-12-14",
+      "added": "2026-12-15",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16426"
+    },
+    {
+      "region": "해외",
+      "type": "신기술",
+      "company": "Chalmers",
+      "date": "2026-12-14",
+      "added": "2026-12-15",
+      "link": "https://www.electrive.com/2026/12/14/residual-capacity-of-battery-cells-researchers-develop-3-minute-rapid-test/"
+    },
     {
       "region": "국내",
       "type": "소재사",
@@ -603,41 +599,25 @@
       "date": "2026-12-08",
       "added": "2026-12-09",
       "link": "https://cnevpost.com/2026/12/08/catl-powers-autoflight-v5000-matrix-passenger-evtol/"
-    },
-    {
-      "region": "국내",
-      "type": "공장/공정",
-      "company": "LG에너지솔루션",
-      "date": "2026-12-07",
-      "added": "2026-12-08",
-      "link": "https://www.thelec.kr/news/articleView.html?idxno=66434"
-    },
-    {
-      "region": "국내",
-      "type": "신기술",
-      "company": "데스틴파워",
-      "date": "2026-12-07",
-      "added": "2026-12-08",
-      "link": "https://www.thelec.kr/news/articleView.html?idxno=66449"
-    },
-    {
-      "region": "국내",
-      "type": "공장/공정",
-      "company": "디알티",
-      "date": "2026-12-07",
-      "added": "2026-12-08",
-      "link": "https://www.thelec.kr/news/articleView.html?idxno=66460"
-    },
-    {
-      "region": "해외",
-      "type": "신기술",
-      "company": "BMW",
-      "date": "2026-12-07",
-      "added": "2026-12-08",
-      "link": "https://battery-news.de/en/2026/12/07/bmws-direct-battery-recycling-process-wins-german-sustainability-award/"
     }
   ],
   "science": [
+    {
+      "field": "우주",
+      "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+      "source": "ScienceDaily / Royal Astronomical Society",
+      "date": "2026-12-14",
+      "added": "2026-12-15",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
+    },
+    {
+      "field": "기술",
+      "title": "Tiny wires that outperform copper could revolutionize computer chips",
+      "source": "ScienceDaily / Stanford Univ.",
+      "date": "2026-12-14",
+      "added": "2026-12-15",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm"
+    },
     {
       "field": "물리",
       "title": "Time itself may have a tiny flaw that no clock can escape",
@@ -709,22 +689,6 @@
       "date": "2026-12-07",
       "added": "2026-12-09",
       "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm"
-    },
-    {
-      "field": "물리",
-      "title": "Stretching diamonds unlocks a hidden quantum power",
-      "source": "ScienceDaily / SUTD",
-      "date": "2026-12-07",
-      "added": "2026-12-08",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm"
-    },
-    {
-      "field": "우주",
-      "title": "Uranus and Neptune look like twins, but their origins may be worlds apart",
-      "source": "ScienceDaily / SwRI",
-      "date": "2026-12-07",
-      "added": "2026-12-08",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm"
     }
   ],
   "student": {
