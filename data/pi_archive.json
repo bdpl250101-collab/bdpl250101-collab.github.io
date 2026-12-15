@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -46,6 +46,39 @@
       ],
       "flag": true,
       "flagged_since": "2026-10-15"
+    },
+    {
+      "key": "yong-sheng-hu|institute-of-physics-chinese-academy-of-sciences",
+      "pi": "Yong-Sheng Hu",
+      "org": "Institute of Physics, Chinese Academy of Sciences , , ,",
+      "count": 3,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsenergylett.6c01963",
+          "date": "2026-09-26",
+          "journal": "ACS Energy Letters",
+          "title": "Phosphoric Acid Cross-linking Regulates Closed Pores for Scalable Hard Carbon Anodes",
+          "link": "https://doi.org/10.1021/acsenergylett.6c01963"
+        },
+        {
+          "doi": "10.1021/jacs.6c04535",
+          "date": "2026-10-22",
+          "journal": "JACS",
+          "title": "Dual-Polyhedral Distortion for Low-Cost Amorphous Halide Electrolytes with Improved Ionic Conductivity",
+          "link": "https://doi.org/10.1021/jacs.6c04535"
+        },
+        {
+          "doi": "10.1021/jacs.6c22829",
+          "date": "2026-12-15",
+          "journal": "JACS",
+          "title": "All-Solid-State Na-Ion Battery with Anionic Redox Chemistry",
+          "link": "https://doi.org/10.1021/jacs.6c22829"
+        }
+      ],
+      "flag": true,
+      "flagged_since": "2026-10-22"
     },
     {
       "key": "baohua-li|tsinghua-shenzhen-international-graduate-school-tsinghua-university-shenzhen-china",
@@ -150,6 +183,32 @@
       ],
       "flag": true,
       "flagged_since": "2026-12-03"
+    },
+    {
+      "key": "guangmin-zhou|tsinghua-shenzhen-international-graduate-school-tsinghua-university-shenzhen-china",
+      "pi": "Guangmin Zhou",
+      "org": "Tsinghua Shenzhen International Graduate School Tsinghua University  Shenzhen China",
+      "count": 2,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.75847",
+          "date": "2026-11-23",
+          "journal": "Advanced Materials",
+          "title": "Reaction-Pathway Regulation for Degradation-Insensitive Direct Regeneration of Spent LiNi0.5Co0.2Mn0.3O2 Cathode Materials",
+          "link": "https://doi.org/10.1002/adma.75847"
+        },
+        {
+          "doi": "10.1002/adma.76111",
+          "date": "2026-12-14",
+          "journal": "Advanced Materials",
+          "title": "Upcycling Spent LiCoO₂ Into a Dual‐Reservoir Prelithiation Additive Enabling High Capacity and Air Tolerance",
+          "link": "https://doi.org/10.1002/adma.76111"
+        }
+      ],
+      "flag": true,
+      "flagged_since": "2026-12-15"
     },
     {
       "key": "hongge-pan|institute-of-science-and-technology-for-new-energy-xi-an-technological-university-xi-an-china",
@@ -384,32 +443,6 @@
       ],
       "flag": true,
       "flagged_since": "2026-12-07"
-    },
-    {
-      "key": "yong-sheng-hu|institute-of-physics-chinese-academy-of-sciences",
-      "pi": "Yong-Sheng Hu",
-      "org": "Institute of Physics, Chinese Academy of Sciences , , ,",
-      "count": 2,
-      "corresponding_confirmed": false,
-      "resolved_by": "crossref-last-author",
-      "papers": [
-        {
-          "doi": "10.1021/acsenergylett.6c01963",
-          "date": "2026-09-26",
-          "journal": "ACS Energy Letters",
-          "title": "Phosphoric Acid Cross-linking Regulates Closed Pores for Scalable Hard Carbon Anodes",
-          "link": "https://doi.org/10.1021/acsenergylett.6c01963"
-        },
-        {
-          "doi": "10.1021/jacs.6c04535",
-          "date": "2026-10-22",
-          "journal": "JACS",
-          "title": "Dual-Polyhedral Distortion for Low-Cost Amorphous Halide Electrolytes with Improved Ionic Conductivity",
-          "link": "https://doi.org/10.1021/jacs.6c04535"
-        }
-      ],
-      "flag": true,
-      "flagged_since": "2026-10-22"
     },
     {
       "key": "yong-yang|xiamen-university",
@@ -1850,24 +1883,6 @@
       "flag": false
     },
     {
-      "key": "guangmin-zhou|tsinghua-shenzhen-international-graduate-school-tsinghua-university-shenzhen-china",
-      "pi": "Guangmin Zhou",
-      "org": "Tsinghua Shenzhen International Graduate School Tsinghua University  Shenzhen China",
-      "count": 1,
-      "corresponding_confirmed": false,
-      "resolved_by": "crossref-last-author",
-      "papers": [
-        {
-          "doi": "10.1002/adma.75847",
-          "date": "2026-11-23",
-          "journal": "Advanced Materials",
-          "title": "Reaction-Pathway Regulation for Degradation-Insensitive Direct Regeneration of Spent LiNi0.5Co0.2Mn0.3O2 Cathode Materials",
-          "link": "https://doi.org/10.1002/adma.75847"
-        }
-      ],
-      "flag": false
-    },
-    {
       "key": "guangmin-zhou|tsinghua-university",
       "pi": "Guangmin Zhou",
       "org": "Tsinghua University , , , ,",
@@ -3213,6 +3228,24 @@
           "journal": "Advanced Energy Materials",
           "title": "Function-Decoupled Dual-Anion Doping via Site-Preferential Regulation Enables High-Performance Lithium Argyrodite Electrolytes",
           "link": "https://doi.org/10.1002/aenm.71857"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "jiwoong-bae|hanyang-university",
+      "pi": "Jiwoong Bae",
+      "org": "Hanyang University , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsenergylett.6c03282",
+          "date": "2026-12-14",
+          "journal": "ACS Energy Letters",
+          "title": "A High-Rate Discharge Pulse at Low State of Charge Chemomechanically Extends the Cycle Life of Lithium-Ion Cells",
+          "link": "https://doi.org/10.1021/acsenergylett.6c03282"
         }
       ],
       "flag": false
@@ -5918,6 +5951,24 @@
       "flag": false
     },
     {
+      "key": "won-sub-yoon|department-of-energy-science-sungkyunkwan-university-suwon-republic-of-korea",
+      "pi": "Won‐Sub Yoon",
+      "org": "Department of Energy Science Sungkyunkwan University  Suwon Republic of Korea",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/aenm.71968",
+          "date": "2026-12-15",
+          "journal": "Advanced Energy Materials",
+          "title": "Decoupling Charge and Discharge Fading for Optimized Battery Design",
+          "link": "https://doi.org/10.1002/aenm.71968"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "wonjoon-choi|korea-university",
       "pi": "Wonjoon Choi",
       "org": "Korea University , , ,",
@@ -7731,6 +7782,24 @@
           "journal": "JACS",
           "title": "Dual-Anchoring Solvation Programming in Polymer Electrolytes for Stable Lithium–Metal Batteries",
           "link": "https://doi.org/10.1021/jacs.6c19766"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "zhuangzhi-wu|school-of-materials-science-and-engineering-central-south-university-changsha-hunan-china",
+      "pi": "Zhuangzhi Wu",
+      "org": "School of Materials Science and Engineering Central South University  Changsha Hunan China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/smll.77147",
+          "date": "2026-12-14",
+          "journal": "Small",
+          "title": "Compositionally Engineered Low‐Cost Sulfide Electrolytes With Enhanced Moisture and Interfacial Stability for Long‐Life All‐Solid‐State Lithium Batteries",
+          "link": "https://doi.org/10.1002/smll.77147"
         }
       ],
       "flag": false
@@ -10048,6 +10117,56 @@
       "link": "https://doi.org/10.1016/j.jechem.2026.11.074",
       "orgs": [],
       "pi_guess": "Oi Lun Li",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1039/d6ee05706c",
+      "date": "2027",
+      "journal": "Energy & Environmental Science",
+      "title": "Coordinating Solvation-to-Deposition Kinetics through Molecular Asymmetry and Interphase Engineering for Lithium-Metal Pouch Cells at −40°C",
+      "link": "https://doi.org/10.1039/d6ee05706c",
+      "orgs": [],
+      "pi_guess": "Chaojiang Niu",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1039/d6ee06572d",
+      "date": "2027",
+      "journal": "Energy & Environmental Science",
+      "title": "Positive-to-negative electrode cross-talk in lithium-ion batteries",
+      "link": "https://doi.org/10.1039/d6ee06572d",
+      "orgs": [],
+      "pi_guess": "Bryan D. McCloskey",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.joule.2026.102788",
+      "date": "2026-12",
+      "journal": "Joule",
+      "title": "Liquid electrolytes for potassium-ion batteries",
+      "link": "https://doi.org/10.1016/j.joule.2026.102788",
+      "orgs": [],
+      "pi_guess": "Mauro Pasta",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242244",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Continuous Cu surface protection enables aluminium as an anode current collector for lithium-ion batteries",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242244",
+      "orgs": [],
+      "pi_guess": "Jinhua Sun",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242251",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Superior electrochemical performances of LiFePO4 cathode using designated aqueous processes",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242251",
+      "orgs": [],
+      "pi_guess": "Ten-Chin Wen",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
