@@ -2,20 +2,100 @@
   "week": "2026-W51",
   "iso_year": 2026,
   "iso_week": 51,
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "note": {
     "ko": "주차별 스냅샷입니다. 페이지는 최근 7일 롤링 창이라, 이 파일은 그 주의 마지막 실행 시점 상태를 담습니다. 일별 기록은 data/archive/daily/ 에 있습니다.",
     "en": "A per-week snapshot. The page is a rolling 7-day window, so this file holds the state at the week's last run. Per-day records live in data/archive/daily/."
   },
   "counts": {
-    "research": 43,
-    "industry": 17,
-    "science": 12,
+    "research": 51,
+    "industry": 21,
+    "science": 13,
     "jobs": 4,
     "postdoc": 15,
     "grants": 1
   },
   "research": [
+    {
+      "cat": "전극",
+      "sub": "K금속 음극",
+      "title": "Electronic Partitioning Stages Potassium Deposition Across Separator‒Interleaved Carbon Domains",
+      "org": "Han et al. (UCL)",
+      "journal": "Advanced Materials",
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "link": "https://doi.org/10.1002/adma.76154"
+    },
+    {
+      "cat": "소재",
+      "sub": "전해액 열물성",
+      "title": "Pump probe measurement of thermal properties for battery electrolytes",
+      "org": "Cox et al.",
+      "journal": "Joule",
+      "date": "2026-12",
+      "added": "2026-12-17",
+      "link": "https://doi.org/10.1016/j.joule.2026.102787"
+    },
+    {
+      "cat": "공정",
+      "sub": "업사이클링",
+      "title": "Competitive Cation Occupation Revealing Antisite Defect Formation in Upcycled LiMn0.5Fe0.5PO4 from Spent LiFePO4",
+      "org": "Zeng et al. (Central South Univ.)",
+      "journal": "ACS Nano",
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "link": "https://doi.org/10.1021/acsnano.6c20540"
+    },
+    {
+      "cat": "셀",
+      "sub": "무음극 나트륨전지",
+      "title": "Enabling Reversible Sodium Planar Deposition via Spatial Topological Binding for Anode-Free Sodium Metal Batteries",
+      "org": "Qin et al. (Hefei Univ. of Technology)",
+      "journal": "ACS Nano",
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "link": "https://doi.org/10.1021/acsnano.6c16871"
+    },
+    {
+      "cat": "소재",
+      "sub": "NFPP 양극",
+      "title": "AlPO4 coating induced NaF-rich cathode electrolyte interface with robust interphase for wide-temperature Na4Fe3(PO4)2P2O7 cathodes",
+      "org": "Wang et al.",
+      "journal": "Journal of Energy Chemistry",
+      "date": "2026-12",
+      "added": "2026-12-17",
+      "link": "https://doi.org/10.1016/j.jechem.2026.11.084"
+    },
+    {
+      "cat": "소재",
+      "sub": "Li금속 SEI",
+      "title": "A multiphase artificial interphase with synergistic cation-anion regulation for dendrite-free lithium metal batteries under 100 °C",
+      "org": "Shi et al.",
+      "journal": "Journal of Energy Chemistry",
+      "date": "2026-12",
+      "added": "2026-12-17",
+      "link": "https://doi.org/10.1016/j.jechem.2026.10.087"
+    },
+    {
+      "cat": "소재",
+      "sub": "겔 고분자 전해질",
+      "title": "Cellulose Nanocrystal-Strengthened Gel Poly(ionic liquid) Electrolytes for Long Lifespan High-Voltage Lithium Metal Batteries",
+      "org": "Villacis-Segovia et al.",
+      "journal": "Electrochimica Acta",
+      "date": "2026-12",
+      "added": "2026-12-17",
+      "link": "https://doi.org/10.1016/j.electacta.2026.150646"
+    },
+    {
+      "cat": "저널",
+      "sub": "황화물 고체전해질 개질",
+      "title": "Advances in understanding the roles and mechanisms of modification methods for sulfide solid-state electrolytes: Elemental doping, interfacial modification and beyond",
+      "org": "Zhang et al.",
+      "journal": "Journal of Power Sources",
+      "date": "2027-02",
+      "added": "2026-12-17",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242261"
+    },
     {
       "cat": "셀",
       "sub": "저온 Li금속 파우치",
@@ -450,6 +530,38 @@
   "industry": [
     {
       "region": "국내",
+      "type": "신기술",
+      "company": "삼성SDI",
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66958"
+    },
+    {
+      "region": "국내",
+      "type": "공장/공정",
+      "company": "하나기술",
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16526"
+    },
+    {
+      "region": "해외",
+      "type": "전망",
+      "company": "SES AI",
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16507"
+    },
+    {
+      "region": "해외",
+      "type": "판매",
+      "company": "CATL",
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "link": "https://cnevpost.com/2026/12/16/catl-wins-energy-storage-order-mexico/"
+    },
+    {
+      "region": "국내",
       "type": "판매",
       "company": "포엔",
       "date": "2026-12-15",
@@ -586,6 +698,14 @@
     }
   ],
   "science": [
+    {
+      "field": "우주",
+      "title": "ALMA Detects Key Ingredient for Life’s Building Blocks in Titan’s Atmosphere",
+      "source": "Sci.News / Caltech",
+      "date": "2026-12-15",
+      "added": "2026-12-17",
+      "link": "https://www.sci.news/astronomy/alma-methanimine-titan-15265.html"
+    },
     {
       "field": "지구",
       "title": "Earth’s oldest crystals are rewriting our planet’s origin story",
@@ -776,8 +896,8 @@
           "meta": "Dominic Wright · Clare Grey · University of Cambridge, Yusuf Hamied Department of Chemistry",
           "deadline": "2026-12-15",
           "ok": true,
-          "link": "https://www.jobs.cam.ac.uk/job/57827/",
-          "link_type": "deep",
+          "link": "https://jobs.electrochem.org/jobs/function/batteries-and-energy-storage/",
+          "link_type": "portal",
           "query": "Post Doctoral Research Associate - Battery Electrolyte Synthesis (Fixed Term)"
         },
         {

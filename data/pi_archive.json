@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -4295,6 +4295,24 @@
       "flag": false
     },
     {
+      "key": "peng-ge|central-south-university",
+      "pi": "Peng Ge",
+      "org": "Central South University , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsnano.6c20540",
+          "date": "2026-12-16",
+          "journal": "ACS Nano",
+          "title": "Competitive Cation Occupation Revealing Antisite Defect Formation in Upcycled LiMn0.5Fe0.5PO4 from Spent LiFePO4",
+          "link": "https://doi.org/10.1021/acsnano.6c20540"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "peng-li|state-key-laboratory-of-flexible-electronics-lofe-amp-institute-of-flexible-electronics-ife-shaanxi-key-laboratory-of-flexible-electronics-miit-key-laboratory-of-flexible-electronics-klofe-xi-an-institute-of-biomedical-materials-and-engineering-northwestern-polytechnical-university-xi-an-shaanxi-china",
       "pi": "Peng Li",
       "org": "State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Flexible Electronics (IFE) Shaanxi Key Laboratory of Flexible Electronics MIIT Key Laboratory of Flexible Electronics (KLOFE) Xi’an Institute of Biomedical Materials and Engineering Northwestern Polytechnical University Xi’an Shaanxi China",
@@ -6581,6 +6599,24 @@
       "flag": false
     },
     {
+      "key": "yang-jiang|hefei-university-of-technology",
+      "pi": "Yang Jiang",
+      "org": "Hefei University of Technology , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsnano.6c16871",
+          "date": "2026-12-16",
+          "journal": "ACS Nano",
+          "title": "Enabling Reversible Sodium Planar Deposition via Spatial Topological Binding for Anode-Free Sodium Metal Batteries",
+          "link": "https://doi.org/10.1021/acsnano.6c16871"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "yang-kook-sun|department-of-energy-engineering-hanyang-university-seoul-south-korea",
       "pi": "Yang‐Kook Sun",
       "org": "Department of Energy Engineering Hanyang University  Seoul South Korea",
@@ -6612,6 +6648,24 @@
           "journal": "ACS Energy Letters",
           "title": "High-Performance LiNiO2 Cathodes through Microstructural Engineering",
           "link": "https://doi.org/10.1021/acsenergylett.6c02808"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "yang-xu|department-of-chemistry-university-college-london-london-uk",
+      "pi": "Yang Xu",
+      "org": "Department of Chemistry University College London  London UK",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.76154",
+          "date": "2026-12-16",
+          "journal": "Advanced Materials",
+          "title": "Electronic Partitioning Stages Potassium Deposition Across Separator‒Interleaved Carbon Domains",
+          "link": "https://doi.org/10.1002/adma.76154"
         }
       ],
       "flag": false
@@ -10167,6 +10221,56 @@
       "link": "https://doi.org/10.1016/j.jpowsour.2026.242251",
       "orgs": [],
       "pi_guess": "Ten-Chin Wen",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.joule.2026.102787",
+      "date": "2026-12",
+      "journal": "Joule",
+      "title": "Pump probe measurement of thermal properties for battery electrolytes",
+      "link": "https://doi.org/10.1016/j.joule.2026.102787",
+      "orgs": [],
+      "pi_guess": "Rachel Carter",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jechem.2026.11.084",
+      "date": "2026-12",
+      "journal": "Journal of Energy Chemistry",
+      "title": "AlPO4 coating induced NaF-rich cathode electrolyte interface with robust interphase for wide-temperature Na4Fe3(PO4)2P2O7 cathodes",
+      "link": "https://doi.org/10.1016/j.jechem.2026.11.084",
+      "orgs": [],
+      "pi_guess": "Xifei Li",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jechem.2026.10.087",
+      "date": "2026-12",
+      "journal": "Journal of Energy Chemistry",
+      "title": "A multiphase artificial interphase with synergistic cation-anion regulation for dendrite-free lithium metal batteries under 100 °C",
+      "link": "https://doi.org/10.1016/j.jechem.2026.10.087",
+      "orgs": [],
+      "pi_guess": "Hongfa Xiang",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.electacta.2026.150646",
+      "date": "2026-12",
+      "journal": "Electrochimica Acta",
+      "title": "Cellulose Nanocrystal-Strengthened Gel Poly(ionic liquid) Electrolytes for Long Lifespan High-Voltage Lithium Metal Batteries",
+      "link": "https://doi.org/10.1016/j.electacta.2026.150646",
+      "orgs": [],
+      "pi_guess": "Irune Villaluenga",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242261",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Advances in understanding the roles and mechanisms of modification methods for sulfide solid-state electrolytes: Elemental doping, interfacial modification and beyond",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242261",
+      "orgs": [],
+      "pi_guess": "Chenguang Li",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
