@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -1050,6 +1050,24 @@
           "journal": "ACS Nano",
           "title": "Interfacial Electrochemical Reconstruction Enables Direct Regeneration of Graphite Anodes",
           "link": "https://doi.org/10.1021/acsnano.6c07366"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "chao-wu|institute-of-energy-materials-science-university-of-shanghai-for-science-and-technology-shanghai-china",
+      "pi": "Chao Wu",
+      "org": "Institute of Energy Materials Science University of Shanghai for Science and Technology  Shanghai China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/anie.3424244",
+          "date": "2026-12-16",
+          "journal": "Angewandte Chemie Int. Ed.",
+          "title": "3D Grain‐Boundary Passivation Layer Suppressing Dendrite Penetration for Anode‐Free Solid‐State Sodium Batteries",
+          "link": "https://doi.org/10.1002/anie.3424244"
         }
       ],
       "flag": false
@@ -3251,6 +3269,24 @@
       "flag": false
     },
     {
+      "key": "johannes-landesfeind|university-of-agder",
+      "pi": "Johannes Landesfeind",
+      "org": "University of Agder",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1149/1945-7111/aecb03",
+          "date": "2026-12-17",
+          "journal": "J. Electrochemical Society",
+          "title": "Vacuum-Assisted Liquid Immersion for Porosity Characterization of Lithium-Ion Battery Electrodes: Method Validation and Application to Commercial 18650 Cells",
+          "link": "https://doi.org/10.1149/1945-7111/aecb03"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "jong-won-lee|division-of-materials-science-and-engineering-hanyang-university-seoul-republic-of-korea",
       "pi": "Jong‐Won Lee",
       "org": "Division of Materials Science and Engineering Hanyang University  Seoul Republic of Korea",
@@ -3822,6 +3858,24 @@
           "journal": "JACS",
           "title": "Mechanistic Insights of Jahn–Teller Effect Suppression in High-Entropy Prussian Blue Analogue Cathodes",
           "link": "https://doi.org/10.1021/jacs.6c15227"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "liping-wang|school-of-materials-and-energy-university-of-electronic-science-and-technology-of-china-chengdu-china",
+      "pi": "Liping Wang",
+      "org": "School of Materials and Energy University of Electronic Science and Technology of China  Chengdu China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/aenm.71996",
+          "date": "2026-12-17",
+          "journal": "Advanced Energy Materials",
+          "title": "Non‐planar Ionic Additives for Regulating Anode Interfacial Chemistry toward Stable Lithium Metal Batteries",
+          "link": "https://doi.org/10.1002/aenm.71996"
         }
       ],
       "flag": false
@@ -5555,6 +5609,24 @@
       "flag": false
     },
     {
+      "key": "tiefeng-liu|college-of-chemical-and-biological-engineering-zhejiang-university-hangzhou-p-r-china",
+      "pi": "Tiefeng Liu",
+      "org": "College of Chemical and Biological Engineering Zhejiang University  Hangzhou P. R. China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.76150",
+          "date": "2026-12-16",
+          "journal": "Advanced Materials",
+          "title": "From Passive Frameworks to Interfacial Integration: An Amphiphilic Binder for High‐Voltage LiCoO₂ Cathodes in Lithium‐Ion Batteries",
+          "link": "https://doi.org/10.1002/adma.76150"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "tingliang-xie|college-of-chemistry-and-chemical-engineering-advanced-catalytic-engineering-research-center-of-the-ministry-of-education-state-key-laboratory-of-chemo-and-biosensing-hunan-university-changsha-china",
       "pi": "Tingliang Xie",
       "org": "College of Chemistry and Chemical Engineering Advanced Catalytic Engineering Research Center of the Ministry of Education State Key Laboratory of Chemo and Biosensing Hunan University  Changsha China",
@@ -6000,6 +6072,24 @@
           "journal": "ACS Energy Letters",
           "title": "Rethinking Creep in Solid-State Batteries: From a Chemo-mechanical Liability to a Design Parameter",
           "link": "https://doi.org/10.1021/acsenergylett.6c02770"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "woosuk-cho|advanced-batteries-research-center-korea-electronics-technology-institute-seongnam-republic-of-korea",
+      "pi": "Woosuk Cho",
+      "org": "Advanced Batteries Research Center Korea Electronics Technology Institute  Seongnam Republic of Korea",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/smll.77103",
+          "date": "2026-12-16",
+          "journal": "Small",
+          "title": "Polymer‐Modified Li₆PS₅Cl Solid Electrolyte for Stable High‐Voltage Operation of All‐Solid‐State Batteries",
+          "link": "https://doi.org/10.1002/smll.77103"
         }
       ],
       "flag": false
@@ -6954,6 +7044,24 @@
           "journal": "JACS",
           "title": "Vacancy-Induced Ligand-Hole Character Redirects Oxygen Redox in Li-Rich Layered Oxides",
           "link": "https://doi.org/10.1021/jacs.6c17588"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "yong-shi|nest-lab-gac-r-amp-d-center-guangzhou-automobile-group-co-ltd-gac-group-guangzhou-china",
+      "pi": "Yong Shi",
+      "org": "NEST Lab GAC R&amp;D Center Guangzhou Automobile Group Co. Ltd. (GAC Group)  Guangzhou China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/batt.70568",
+          "date": "2026-12",
+          "journal": "Batteries & Supercaps",
+          "title": "Industrial Perspectives of Engineered Protective Layers on Anodes for Lithium Metal Batteries",
+          "link": "https://doi.org/10.1002/batt.70568"
         }
       ],
       "flag": false
@@ -10271,6 +10379,26 @@
       "link": "https://doi.org/10.1016/j.jpowsour.2026.242261",
       "orgs": [],
       "pi_guess": "Chenguang Li",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242255",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Coupled evolution of gas emissions and temperature during mechanically induced thermal runaway in lithium-ion batteries",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242255",
+      "orgs": [],
+      "pi_guess": "Guang Xu",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242258",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Current-programmed electrochemical redox control of metals in NMC cathode leachates using natural deep eutectic solvents",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242258",
+      "orgs": [],
+      "pi_guess": "Wenhui Jin",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]

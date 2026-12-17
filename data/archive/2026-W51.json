@@ -2,20 +2,100 @@
   "week": "2026-W51",
   "iso_year": 2026,
   "iso_week": 51,
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "note": {
     "ko": "주차별 스냅샷입니다. 페이지는 최근 7일 롤링 창이라, 이 파일은 그 주의 마지막 실행 시점 상태를 담습니다. 일별 기록은 data/archive/daily/ 에 있습니다.",
     "en": "A per-week snapshot. The page is a rolling 7-day window, so this file holds the state at the week's last run. Per-day records live in data/archive/daily/."
   },
   "counts": {
     "research": 51,
-    "industry": 21,
+    "industry": 19,
     "science": 13,
     "jobs": 4,
     "postdoc": 15,
     "grants": 1
   },
   "research": [
+    {
+      "cat": "전극",
+      "sub": "바인더",
+      "title": "From Passive Frameworks to Interfacial Integration: An Amphiphilic Binder for High‐Voltage LiCoO₂ Cathodes in Lithium‐Ion Batteries",
+      "org": "Wu et al. (Guangdong Univ. of Technology)",
+      "journal": "Advanced Materials",
+      "date": "2026-12-16",
+      "added": "2026-12-18",
+      "link": "https://doi.org/10.1002/adma.76150"
+    },
+    {
+      "cat": "소재",
+      "sub": "전해질 첨가제",
+      "title": "Non‐planar Ionic Additives for Regulating Anode Interfacial Chemistry toward Stable Lithium Metal Batteries",
+      "org": "Yan et al. (UESTC)",
+      "journal": "Advanced Energy Materials",
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "link": "https://doi.org/10.1002/aenm.71996"
+    },
+    {
+      "cat": "셀",
+      "sub": "무음극 전고체",
+      "title": "3D Grain‐Boundary Passivation Layer Suppressing Dendrite Penetration for Anode‐Free Solid‐State Sodium Batteries",
+      "org": "Wang et al. (Univ. of Shanghai for Science and Technology)",
+      "journal": "Angewandte Chemie Int. Ed.",
+      "date": "2026-12-16",
+      "added": "2026-12-18",
+      "link": "https://doi.org/10.1002/anie.3424244"
+    },
+    {
+      "cat": "셀",
+      "sub": "열폭주 가스",
+      "title": "Coupled evolution of gas emissions and temperature during mechanically induced thermal runaway in lithium-ion batteries",
+      "org": "Huang et al.",
+      "journal": "Journal of Power Sources",
+      "date": "2027-02",
+      "added": "2026-12-18",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242255"
+    },
+    {
+      "cat": "공정",
+      "sub": "재활용",
+      "title": "Current-programmed electrochemical redox control of metals in NMC cathode leachates using natural deep eutectic solvents",
+      "org": "Afreh et al.",
+      "journal": "Journal of Power Sources",
+      "date": "2027-02",
+      "added": "2026-12-18",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242258"
+    },
+    {
+      "cat": "전극",
+      "sub": "전극 기공률",
+      "title": "Vacuum-Assisted Liquid Immersion for Porosity Characterization of Lithium-Ion Battery Electrodes: Method Validation and Application to Commercial 18650 Cells",
+      "org": "Sivasengaran et al. (Univ. of Agder)",
+      "journal": "J. Electrochemical Society",
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "link": "https://doi.org/10.1149/1945-7111/aecb03"
+    },
+    {
+      "cat": "소재",
+      "sub": "황화물 고체전해질 개질",
+      "title": "Polymer‐Modified Li₆PS₅Cl Solid Electrolyte for Stable High‐Voltage Operation of All‐Solid‐State Batteries",
+      "org": "Lee et al. (KETI)",
+      "journal": "Small",
+      "date": "2026-12-16",
+      "added": "2026-12-18",
+      "link": "https://doi.org/10.1002/smll.77103"
+    },
+    {
+      "cat": "저널",
+      "sub": "리뷰",
+      "title": "Industrial Perspectives of Engineered Protective Layers on Anodes for Lithium Metal Batteries",
+      "org": "You et al. (GAC Group R&D Center)",
+      "journal": "Batteries & Supercaps",
+      "date": "2026-12",
+      "added": "2026-12-18",
+      "link": "https://doi.org/10.1002/batt.70568"
+    },
     {
       "cat": "전극",
       "sub": "K금속 음극",
@@ -445,89 +525,41 @@
       "date": "2027",
       "added": "2026-12-12",
       "link": "https://doi.org/10.1039/d6ee07407c"
-    },
-    {
-      "cat": "소재",
-      "sub": "비정질 고체전해질",
-      "title": "Halide–polyanion polyhedral networks in inorganic amorphous solid electrolyte solutions for lithium-based batteries",
-      "org": "Yue et al. (Hong Kong Polytechnic Univ.)",
-      "journal": "Nature Nanotechnology",
-      "date": "2026-12-09",
-      "added": "2026-12-11",
-      "link": "https://doi.org/10.1038/s41565-026-02345-4"
-    },
-    {
-      "cat": "소재",
-      "sub": "고전압 LCO",
-      "title": "Interfacial Chemo-Mechanical Decoupling Stabilizes High-Voltage LiCoO2 Cathode",
-      "org": "Fu et al. (Xiamen Univ.)",
-      "journal": "JACS",
-      "date": "2026-12-10",
-      "added": "2026-12-11",
-      "link": "https://doi.org/10.1021/jacs.6c17232"
-    },
-    {
-      "cat": "전극",
-      "sub": "Li-S 전지",
-      "title": "Critical Entanglement Density as a Universal Geometric Criterion for Self‐Supporting Carbon Nanotube–Sulfur Cathodes for High‐Energy‐Density Li–S Batteries",
-      "org": "Heo et al. (KERI)",
-      "journal": "Advanced Materials",
-      "date": "2026-12-08",
-      "added": "2026-12-11",
-      "link": "https://doi.org/10.1002/adma.76041"
-    },
-    {
-      "cat": "셀",
-      "sub": "무음극 전고체",
-      "title": "Anode-less sulfide-based all-solid-state batteries: Toward low stack pressure operation",
-      "org": "An et al. (Sookmyung Women’s Univ.)",
-      "journal": "Journal of Power Sources",
-      "date": "2027-02",
-      "added": "2026-12-11",
-      "link": "https://doi.org/10.1016/j.jpowsour.2026.242193"
-    },
-    {
-      "cat": "셀",
-      "sub": "안전성",
-      "title": "Evaluating the Impact of Overcharge and Overdischarge on Lithium-Ion Battery Safety: Long-Term Cycling and Aging",
-      "org": "Saha et al. (Purdue Univ.)",
-      "journal": "J. Electrochemical Society",
-      "date": "2026-12-09",
-      "added": "2026-12-11",
-      "link": "https://doi.org/10.1149/1945-7111/aec8b6"
-    },
-    {
-      "cat": "공정",
-      "sub": "양극 재활용",
-      "title": "Direct Upcycling of Spent Ni-Rich Layered Cathodes into Crack-Free Structures via Homogenization Method",
-      "org": "Zou et al. (Shanghai Jiao Tong Univ.)",
-      "journal": "Energy Storage Materials",
-      "date": "2026-12",
-      "added": "2026-12-11",
-      "link": "https://doi.org/10.1016/j.ensm.2026.105709"
-    },
-    {
-      "cat": "공정",
-      "sub": "폐배터리 선별",
-      "title": "Automated screening of large-scale retired batteries without manual labeling via a pretrained vision model beyond the battery domain",
-      "org": "Tian et al.",
-      "journal": "Energy & Environmental Science",
-      "date": "2027",
-      "added": "2026-12-11",
-      "link": "https://doi.org/10.1039/d6ee06163j"
-    },
-    {
-      "cat": "저널",
-      "sub": "리뷰",
-      "title": "Thermodynamic–Kinetic Coupled Failure in Zero-Excess Solid-State Batteries",
-      "org": "Li et al.",
-      "journal": "Energy & Environmental Science",
-      "date": "2027",
-      "added": "2026-12-11",
-      "link": "https://doi.org/10.1039/d6ee07271b"
     }
   ],
   "industry": [
+    {
+      "region": "국내",
+      "type": "공장/공정",
+      "company": "유진테크놀로지",
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66978"
+    },
+    {
+      "region": "국내",
+      "type": "신기술",
+      "company": "에코프로",
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66984"
+    },
+    {
+      "region": "해외",
+      "type": "신기술",
+      "company": "CATL",
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "link": "https://www.electrive.com/2026/12/17/catl-advances-solid-state-battery-development-with-seven-patent-applications/"
+    },
+    {
+      "region": "해외",
+      "type": "공장/공정",
+      "company": "Tesa / Trumpf",
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "link": "https://www.electrive.com/2026/12/17/tesa-and-trumpf-aim-to-reduce-rejection-rates-in-battery-cell-production/"
+    },
     {
       "region": "국내",
       "type": "신기술",
@@ -647,57 +679,25 @@
       "date": "2026-12-11",
       "added": "2026-12-12",
       "link": "https://battery-news.de/en/2026/12/11/eu-project-successor-aims-to-bring-lmfp-battery-cells-to-220-wh-kg/"
-    },
-    {
-      "region": "국내",
-      "type": "공장/공정",
-      "company": "LG에너지솔루션",
-      "date": "2026-12-09",
-      "added": "2026-12-11",
-      "link": "https://www.thelec.kr/news/articleView.html?idxno=66630"
-    },
-    {
-      "region": "국내",
-      "type": "소재사",
-      "company": "엔켐",
-      "date": "2026-12-09",
-      "added": "2026-12-11",
-      "link": "https://www.thelec.kr/news/articleView.html?idxno=66620"
-    },
-    {
-      "region": "국내",
-      "type": "신기술",
-      "company": "삼성SDI",
-      "date": "2026-12-10",
-      "added": "2026-12-11",
-      "link": "https://www.thelec.kr/news/articleView.html?idxno=66634"
-    },
-    {
-      "region": "국내",
-      "type": "공장/공정",
-      "company": "현대자동차",
-      "date": "2026-12-10",
-      "added": "2026-12-11",
-      "link": "https://www.thelec.kr/news/articleView.html?idxno=66666"
-    },
-    {
-      "region": "해외",
-      "type": "신기술",
-      "company": "CATL",
-      "date": "2026-12-10",
-      "added": "2026-12-11",
-      "link": "https://cnevpost.com/2026/12/10/catl-begins-batch-production-sodium-energy-storage-systems/"
-    },
-    {
-      "region": "해외",
-      "type": "공장/공정",
-      "company": "Tesla",
-      "date": "2026-12-08",
-      "added": "2026-12-11",
-      "link": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/"
     }
   ],
   "science": [
+    {
+      "field": "우주",
+      "title": "Astronomers Find Most Chemically Pristine Galaxy Ever Seen",
+      "source": "Sci.News / NOIRLab",
+      "date": "2026-12-16",
+      "added": "2026-12-18",
+      "link": "https://www.sci.news/astronomy/most-chemically-pristine-galaxy-15269.html"
+    },
+    {
+      "field": "생명",
+      "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+      "source": "ScienceDaily / Concordia Univ.",
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
+    },
     {
       "field": "우주",
       "title": "ALMA Detects Key Ingredient for Life’s Building Blocks in Titan’s Atmosphere",
@@ -785,22 +785,6 @@
       "date": "2026-12-11",
       "added": "2026-12-12",
       "link": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm"
-    },
-    {
-      "field": "우주",
-      "title": "Astronomers discover the first known “disappearing planet”",
-      "source": "ScienceDaily / UCLA",
-      "date": "2026-12-10",
-      "added": "2026-12-11",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
-    },
-    {
-      "field": "지구",
-      "title": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
-      "source": "ScienceDaily / Frontiers",
-      "date": "2026-12-09",
-      "added": "2026-12-11",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm"
     }
   ],
   "student": {
