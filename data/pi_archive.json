@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -2292,6 +2292,24 @@
           "journal": "J. Electrochemical Society",
           "title": "In Situ Quantitative Observation of Lithium-Ion Depletion Dynamics and Triggered Morphological Transition in Lithium Electrodeposition",
           "link": "https://doi.org/10.1149/1945-7111/aec812"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "ho-seok-park|school-of-chemical-engineering-sungkyunkwan-university-skku-suwon-gyeonggi-do-republic-of-korea",
+      "pi": "Ho Seok Park",
+      "org": "School of Chemical Engineering Sungkyunkwan University (SKKU)  Suwon Gyeonggi‐do Republic of Korea",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.76093",
+          "date": "2026-12-17",
+          "journal": "Advanced Materials",
+          "title": "A Task‐Chained Framework for Artificial Intelligence‐Driven Electrolyte Discovery",
+          "link": "https://doi.org/10.1002/adma.76093"
         }
       ],
       "flag": false
@@ -4727,6 +4745,24 @@
       "flag": false
     },
     {
+      "key": "qinmin-pan|state-key-laboratory-of-space-power-sources-moe-engineering-research-center-for-electrochemical-energy-storage-and-carbon-neutrality-in-cold-regions-school-of-chemistry-and-chemical-engineering-harbin-institute-of-technology-harbin-china",
+      "pi": "Qinmin Pan",
+      "org": "State Key Laboratory of Space Power‐Sources MOE Engineering Research Center for Electrochemical Energy Storage and Carbon Neutrality in Cold Regions School of Chemistry and Chemical Engineering Harbin Institute of Technology  Harbin China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/smll.77217",
+          "date": "2026-12-18",
+          "journal": "Small",
+          "title": "Protecting Solid‐State Polymer Batteries From Thermal Impact by Smartly Braking Their Li⁺ Transport Kinetics",
+          "link": "https://doi.org/10.1002/smll.77217"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "qinyou-an|wuhan-university-of-technology",
       "pi": "Qinyou An",
       "org": "Wuhan University of Technology , , ,",
@@ -5393,6 +5429,24 @@
       "flag": false
     },
     {
+      "key": "shuijian-he|co-innovation-center-of-efficient-processing-and-utilization-of-forest-resources-international-innovation-center-for-forest-chemicals-and-materials-nanjing-forestry-university-nanjing-china",
+      "pi": "Shuijian He",
+      "org": "Co‐Innovation Center of Efficient Processing and Utilization of Forest Resources International Innovation Center for Forest Chemicals and Materials Nanjing Forestry University  Nanjing China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.76175",
+          "date": "2026-12-17",
+          "journal": "Advanced Materials",
+          "title": "A Review of Materials, Architectures, and Failure Mechanisms on Dynamic Stability of Conductive Networks in Silicon Anodes",
+          "link": "https://doi.org/10.1002/adma.76175"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "silke-christiansen|correlative-microscopy-and-materials-data-fraunhofer-institute-for-ceramic-technologies-and-systems-ikts-forchheim-germany",
       "pi": "Silke Christiansen",
       "org": "Correlative Microscopy and Materials Data Fraunhofer Institute for Ceramic Technologies and Systems (IKTS)  Forchheim Germany",
@@ -5537,6 +5591,24 @@
       "flag": false
     },
     {
+      "key": "suojiang-zhang|center-of-ionic-liquids-and-green-energy-beijing-key-laboratory-of-solid-state-battery-and-energy-storage-process-institute-of-process-engineering-chinese-academy-of-sciences-beijing-people-s-republic-of-china",
+      "pi": "Suojiang Zhang",
+      "org": "Center of Ionic Liquids and Green Energy, Beijing Key Laboratory of Solid State Battery and Energy Storage Process, Institute of Process Engineering Chinese Academy of Sciences  Beijing People's Republic of China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/aenm.71825",
+          "date": "2026-12-18",
+          "journal": "Advanced Energy Materials",
+          "title": "Spatial Exclusion Enables 4.8 V High‐Voltage Fast‐Charging Li‐Rich Manganese Oxide Batteries",
+          "link": "https://doi.org/10.1002/aenm.71825"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "taro-hitosugi|institute-of-science-tokyo-2-12-1-ookayama",
       "pi": "Taro Hitosugi",
       "org": "Institute of Science Tokyo , , 2-12-1 Ookayama , , ,",
@@ -5658,6 +5730,24 @@
           "journal": "Chemistry of Materials",
           "title": "A Stable and Highly Selective Sodium Solid-State Electrolyte — High-Energy Mechanochemical Treatment of Disodium Dodecahydridododecaborate",
           "link": "https://doi.org/10.1021/acs.chemmater.6c02020"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "u-hyeok-choi|inha-university",
+      "pi": "U Hyeok Choi",
+      "org": "Inha University , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acs.chemmater.6c02272",
+          "date": "2026-12-18",
+          "journal": "Chemistry of Materials",
+          "title": "Unlocking High-Voltage Lithium Metal Batteries with Cyano-Reinforced Single-Ion Polymer Electrolytes",
+          "link": "https://doi.org/10.1021/acs.chemmater.6c02272"
         }
       ],
       "flag": false
@@ -6612,6 +6702,24 @@
           "journal": "JACS",
           "title": "Data-Driven Electrolyte Design by Electrotopological State Descriptors for Na-Ion Batteries with Minimal Solid-Electrolyte Interphase Dissolution",
           "link": "https://doi.org/10.1021/jacs.6c12939"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "yan-lu|helmholtz-zentrum-berlin-fu-r-materialien-und-energie-hahn-meitner-platz-1",
+      "pi": "Yan Lu",
+      "org": "Helmholtz-Zentrum Berlin für Materialien und Energie , , Hahn-Meitner-Platz 1 , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsnano.6c17665",
+          "date": "2026-12-18",
+          "journal": "ACS Nano",
+          "title": "Selective Solvation Engineering Enables Stable Lithium Metal Batteries through Modulated Interphase Evolution",
+          "link": "https://doi.org/10.1021/acsnano.6c17665"
         }
       ],
       "flag": false
@@ -10399,6 +10507,56 @@
       "link": "https://doi.org/10.1016/j.jpowsour.2026.242258",
       "orgs": [],
       "pi_guess": "Wenhui Jin",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105740",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "Structurally Compatible Surface-to-Bulk Gradient Architecture for Stabilizing Ultrahigh-Nickel Layered Oxide Cathodes",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105740",
+      "orgs": [],
+      "pi_guess": "Fangyi Cheng",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242254",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Controlled copper metallization of polypropylene via a tannic acid-silane-silver hybrid interlayer for lightweight lithium-ion battery current collectors",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242254",
+      "orgs": [],
+      "pi_guess": "Junwei Wu",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.electacta.2026.150665",
+      "date": "2026-12",
+      "journal": "Electrochimica Acta",
+      "title": "Binder-Free Hard Carbon Nanofiber Anode Enables Extended-Cycling Sodium-Ion Full-cells with a Mg-Stabilized P2-Type Cathode",
+      "link": "https://doi.org/10.1016/j.electacta.2026.150665",
+      "orgs": [],
+      "pi_guess": "Jorge A. Calderón",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242148",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Effect of prior overcharge history on the direct regeneration of NCA cathodes",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242148",
+      "orgs": [],
+      "pi_guess": "Junghyo Nah",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.nanoen.2026.112719",
+      "date": "2026-12",
+      "journal": "Nano Energy",
+      "title": "Na4Fe3(PO4)2P2O7 Cathode Materials: A Promising Polyanionic Cathode for Low-Cost and Long-Life Sodium-Ion Batteries",
+      "link": "https://doi.org/10.1016/j.nanoen.2026.112719",
+      "orgs": [],
+      "pi_guess": "Xiaoyu Cao",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
