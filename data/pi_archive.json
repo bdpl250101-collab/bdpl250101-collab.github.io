@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -1914,6 +1914,24 @@
           "journal": "ACS Energy Letters",
           "title": "Decoding Symmetry-Breaking Band Structures in Nanocatalysts for Kinetically Favorable Li-S Batteries",
           "link": "https://doi.org/10.1021/acsenergylett.6c02914"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "guanjie-he|christopher-ingold-laboratory-department-of-chemistry-university-college-london-london-uk",
+      "pi": "Guanjie He",
+      "org": "Christopher Ingold Laboratory Department of Chemistry University College London  London UK",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/anie-26-25126",
+          "date": "2026-12-19",
+          "journal": "Angewandte Chemie Int. Ed.",
+          "title": "Regulating the Cation Concentration Gradient in Separators for High‐Performance Aqueous Zinc‐Ion Batteries",
+          "link": "https://doi.org/10.1002/anie-26-25126"
         }
       ],
       "flag": false
@@ -5501,6 +5519,24 @@
       "flag": false
     },
     {
+      "key": "songyan-bai|college-of-chemistry-fuzhou-university-fuzhou-fujian-china",
+      "pi": "Songyan Bai",
+      "org": "College of Chemistry Fuzhou University  Fuzhou Fujian China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/anie-26-24591",
+          "date": "2026-12-19",
+          "journal": "Angewandte Chemie Int. Ed.",
+          "title": "Synergistic Electrolyte Self‐Purifying and Li⁺ Desolvation Regulation via a Permselective MOF‐Tethered‐Polyacrylamide Separator",
+          "link": "https://doi.org/10.1002/anie-26-24591"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "songyan-bai|fujian-key-laboratory-of-electrochemical-energy-storage-materials-college-of-chemistry-fuzhou-university-fuzhou-china",
       "pi": "Songyan Bai",
       "org": "Fujian Key Laboratory of Electrochemical Energy Storage Materials, College of Chemistry, Fuzhou University, Fuzhou, China.",
@@ -5550,6 +5586,24 @@
           "journal": "J. Electrochemical Society",
           "title": "Influence of the Electrolyte Amount on the Aging Behavior of 4695 Lithium-Ion Batteries",
           "link": "https://doi.org/10.1149/1945-7111/aea055"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "subramania-angaiah|school-of-materials-science-and-engineering-jiangsu-university-of-science-and-technology-zhenjiang-people-s-republic-of-china",
+      "pi": "Subramania Angaiah",
+      "org": "School of Materials Science and Engineering Jiangsu University of Science and Technology  Zhenjiang People's Republic of China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/smll.77219",
+          "date": "2026-12-19",
+          "journal": "Small",
+          "title": "Recent Advances in Layered Oxide Cathodes for Sodium‐Ion Batteries: Challenges, Structural Degradation, and Interfacial Engineering",
+          "link": "https://doi.org/10.1002/smll.77219"
         }
       ],
       "flag": false
@@ -7962,6 +8016,24 @@
           "journal": "Advanced Materials",
           "title": "Designing a Thermochemically Active Hydrogel With In Situ‐Formed Ceramic–Carbon Hybrid Barrier for Suppressing Thermal Runaway Propagation",
           "link": "https://doi.org/10.1002/adma.75659"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "zhenghui-pan|key-laboratory-of-advanced-civil-engineering-materials-ministry-of-education-school-of-materials-science-and-engineering-tongji-university-shanghai-china",
+      "pi": "Zhenghui Pan",
+      "org": "Key Laboratory of Advanced Civil Engineering Materials (Ministry of Education) School of Materials Science and Engineering Tongji University  Shanghai China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/smll.77330",
+          "date": "2026-12-19",
+          "journal": "Small",
+          "title": "Selective Regulation of Free Amine Enables Oxidative‐Stable Electrolytes for High‐Efficiency Magnesium Metal Batteries",
+          "link": "https://doi.org/10.1002/smll.77330"
         }
       ],
       "flag": false
@@ -10557,6 +10629,46 @@
       "link": "https://doi.org/10.1016/j.nanoen.2026.112719",
       "orgs": [],
       "pi_guess": "Xiaoyu Cao",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242298",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Quantifying cathode-collector interfacial integrity to enable direct recycling of lithium-ion batteries",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242298",
+      "orgs": [],
+      "pi_guess": "Jun Xu‵",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242309",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Multi-cation coordination reprograms Na⁺ transport in quasi-solid-state electrolytes for fast-charging sodium-metal batteries",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242309",
+      "orgs": [],
+      "pi_guess": "Xianwen Zhang",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105744",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "Kinetic diagnostic framework for early-life screening of Li-ion batteries prone to Li-plating-induced deterioration in health",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105744",
+      "orgs": [],
+      "pi_guess": "Jong-Won Lee",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.electacta.2026.150630",
+      "date": "2026-12",
+      "journal": "Electrochimica Acta",
+      "title": "Electrochemical corrosion of engineering materials in molten chloroaluminate salts for high-temperature sodium–metal chloride batteries",
+      "link": "https://doi.org/10.1016/j.electacta.2026.150630",
+      "orgs": [],
+      "pi_guess": "Tom Weier",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
