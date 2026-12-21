@@ -677,6 +677,24 @@
       "flag": false
     },
     {
+      "key": "an-min-cao|cas-key-laboratory-of-molecular-nanostructure-and-nanotechnology-and-beijing-national-laboratory-for-molecular-sciences-institute-of-chemistry-chinese-academy-of-sciences-cas-beijing-p-r-china",
+      "pi": "An‐Min Cao",
+      "org": "CAS Key Laboratory of Molecular Nanostructure and Nanotechnology, and Beijing National Laboratory for Molecular Sciences Institute of Chemistry Chinese Academy of Sciences (CAS)  Beijing P. R. China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.76177",
+          "date": "2026-12-20",
+          "journal": "Advanced Materials",
+          "title": "Lithium-Deficient Amorphous ZrCl₄–xLi₂O Solid Electrolytes Enabling All-Solid-State Batteries Beyond 4.5 V",
+          "link": "https://doi.org/10.1002/adma.76177"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "anatoliy-senyshyn|forschungs-neutronenquelle-heinz-maier-leibnitz-frm-ii-mlz-technische-universit-t-m-nchen-garching-germany",
       "pi": "Anatoliy Senyshyn",
       "org": "Forschungs‐Neutronenquelle Heinz Maier‐Leibnitz FRM II (MLZ) Technische Universität München  Garching Germany",
@@ -749,6 +767,24 @@
       "flag": false
     },
     {
+      "key": "andrew-s-westover|oak-ridge-national-laboratory",
+      "pi": "Andrew S. Westover",
+      "org": "Oak Ridge National Laboratory , , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsenergylett.6c01820",
+          "date": "2026-12-21",
+          "journal": "ACS Energy Letters",
+          "title": "Using Lithium–Silver Alloys to Suppress Contact Loss at the Lithium Metal–Solid Electrolyte Interface in Solid State Batteries",
+          "link": "https://doi.org/10.1021/acsenergylett.6c01820"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "anja-henss|justus-liebig-university-giessen-heinrich-buff-ring-16",
       "pi": "Anja Henss",
       "org": "Justus Liebig University Giessen , , Heinrich-Buff-Ring 16 , ,",
@@ -780,6 +816,24 @@
           "journal": "ACS Energy Letters",
           "title": "Defect-Targeted Passivation Enabling Capacity Compensation of Hard Carbon Anodes for Sodium-Ion Batteries",
           "link": "https://doi.org/10.1021/acsenergylett.6c01903"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "arumugam-manthiram|the-university-of-texas-at-austin",
+      "pi": "Arumugam Manthiram",
+      "org": "The University of Texas at Austin , , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acs.chemmater.6c02572",
+          "date": "2026-12-21",
+          "journal": "Chemistry of Materials",
+          "title": "Design Guidelines for Oxide Precursor Selection for the Mechanochemical Synthesis of Oxychloride Solid Electrolytes",
+          "link": "https://doi.org/10.1021/acs.chemmater.6c02572"
         }
       ],
       "flag": false
@@ -1824,6 +1878,24 @@
           "journal": "ChemRxiv (preprint)",
           "title": "Surface Flaw Controlled Li Dendrite Initiation in Garnet Solid Electrolyte",
           "link": "https://doi.org/10.26434/chemrxiv.15007887/v1"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "gillian-r-goward|mcmaster-university",
+      "pi": "Gillian R. Goward",
+      "org": "McMaster University , , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsenergylett.6c02977",
+          "date": "2026-12-21",
+          "journal": "ACS Energy Letters",
+          "title": "What Anode Potential Does Not Tell Us: Operando Three-Electrode 7Li NMR Reveals Lithium Plating in Batteries",
+          "link": "https://doi.org/10.1021/acsenergylett.6c02977"
         }
       ],
       "flag": false
@@ -4308,6 +4380,24 @@
           "journal": "Angewandte Chemie Int. Ed.",
           "title": "Fast-Charging All-Solid-State Lithium Selenium–Tellurium Batteries Enabled by Se–Te Alloy Cathode",
           "link": "https://doi.org/10.1002/anie.9950898"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "ning-li|beijing-institute-of-technology",
+      "pi": "Ning Li",
+      "org": "Beijing Institute of Technology , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/jacs.6c20135",
+          "date": "2026-12-21",
+          "journal": "JACS",
+          "title": "Superlattice Disordering and Spin-State Regulation Enables Mitigation of Transition Metal Migration for Voltage-Stable Layered Lithium-Rich Oxide Cathodes",
+          "link": "https://doi.org/10.1021/jacs.6c20135"
         }
       ],
       "flag": false
@@ -10669,6 +10759,56 @@
       "link": "https://doi.org/10.1016/j.electacta.2026.150630",
       "orgs": [],
       "pi_guess": "Tom Weier",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1038/s41563-026-02814-0",
+      "date": "2026-12-21",
+      "journal": "Nature Materials",
+      "title": "Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries",
+      "link": "https://doi.org/10.1038/s41563-026-02814-0",
+      "orgs": [],
+      "pi_guess": "Chunsheng Wang",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105745",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "Lean Graphite Outperforms Anode-Free Design in High-Energy NMC90 18650 Batteries",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105745",
+      "orgs": [],
+      "pi_guess": "Montree Sawangphruk",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105747",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "A dual-functional Si-graphene interfacial architecture enabling stable Li metal interfaces in sulfide-based all-solid-state batteries",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105747",
+      "orgs": [],
+      "pi_guess": "Ki-Hun Nam",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242280",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Past insights, present trends and future strategies in battery cell technology",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242280",
+      "orgs": [],
+      "pi_guess": "Ahmed S. Etman",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.nanoen.2026.112731",
+      "date": "2026-12",
+      "journal": "Nano Energy",
+      "title": "Biotechnology-assisted recovery of critical metals from spent batteries",
+      "link": "https://doi.org/10.1016/j.nanoen.2026.112731",
+      "orgs": [],
+      "pi_guess": "Ashok Kumar Nanjundan",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
