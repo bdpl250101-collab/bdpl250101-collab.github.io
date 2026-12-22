@@ -2,20 +2,120 @@
   "week": "2026-W52",
   "iso_year": 2026,
   "iso_week": 52,
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "note": {
     "ko": "주차별 스냅샷입니다. 페이지는 최근 7일 롤링 창이라, 이 파일은 그 주의 마지막 실행 시점 상태를 담습니다. 일별 기록은 data/archive/daily/ 에 있습니다.",
     "en": "A per-week snapshot. The page is a rolling 7-day window, so this file holds the state at the week's last run. Per-day records live in data/archive/daily/."
   },
   "counts": {
     "research": 55,
-    "industry": 20,
+    "industry": 22,
     "science": 11,
     "jobs": 4,
     "postdoc": 11,
     "grants": 1
   },
   "research": [
+    {
+      "cat": "공정",
+      "sub": "전해액 함침",
+      "title": "Dynamic thermal asymmetry for rapid and homogeneous electrolyte infiltration in lithium-ion batteries",
+      "org": "Zheng et al. (Univ. of Shanghai for Sci. & Tech.)",
+      "journal": "Energy & Environmental Science",
+      "date": "2027",
+      "added": "2026-12-23",
+      "link": "https://doi.org/10.1039/d6ee05704g"
+    },
+    {
+      "cat": "소재",
+      "sub": "보관/취급",
+      "title": "Elucidating Moist Air-Induced Degradation of Sodium Iron Sulfate Cathode for Sodium-Ion Batteries",
+      "org": "Dong et al. (Beijing Normal Univ.)",
+      "journal": "JACS",
+      "date": "2026-12-21",
+      "added": "2026-12-23",
+      "link": "https://doi.org/10.1021/jacs.6c22322"
+    },
+    {
+      "cat": "소재",
+      "sub": "전기이중층",
+      "title": "Potential-Responsive Electric Double Layers through Coupled Ion Transport and Interfacial Organization in Lithium–Metal Batteries",
+      "org": "An et al. (Peking Univ.)",
+      "journal": "JACS",
+      "date": "2026-12-22",
+      "added": "2026-12-23",
+      "link": "https://doi.org/10.1021/jacs.6c17573"
+    },
+    {
+      "cat": "셀",
+      "sub": "Li 도금",
+      "title": "Origin of uneven Li plating in LiFePO4/graphite inside two-phase region",
+      "org": "Shono et al.",
+      "journal": "Journal of Power Sources",
+      "date": "2027-02",
+      "added": "2026-12-23",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242245"
+    },
+    {
+      "cat": "소재",
+      "sub": "분리막",
+      "title": "Decoupled control of ion transport, mechanical properties and flame retardancy in PVDF-CTFE separators via layered silicate and carbon nanofillers",
+      "org": "Szewczyk et al.",
+      "journal": "Journal of Power Sources",
+      "date": "2027-02",
+      "added": "2026-12-23",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242302"
+    },
+    {
+      "cat": "셀",
+      "sub": "안전성",
+      "title": "Influence of preload force on thermal runaway propagation and mitigation in lithium-ion batteries",
+      "org": "Zhou et al.",
+      "journal": "Journal of Energy Chemistry",
+      "date": "2026-12",
+      "added": "2026-12-23",
+      "link": "https://doi.org/10.1016/j.jechem.2026.12.013"
+    },
+    {
+      "cat": "저널",
+      "sub": "나트륨 전고체",
+      "title": "What Limits Solid-State Sodium Metal Batteries: Electrolyte Transport, Interfacial Stability, or Full cell Integration?",
+      "org": "Zamperlin et al.",
+      "journal": "Energy Storage Materials",
+      "date": "2026-12",
+      "added": "2026-12-23",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105752"
+    },
+    {
+      "cat": "공정",
+      "sub": "LFP 재활용",
+      "title": "Residual‐Value‐Guided Regeneration and Upgrading of Spent LiFePO₄ Towards Next‐Generation LFP‐Family Cathodes",
+      "org": "Lv et al. (Wuhan Univ. of Technology)",
+      "journal": "Small",
+      "date": "2026-12-21",
+      "added": "2026-12-23",
+      "link": "https://doi.org/10.1002/smll.77315"
+    },
+    {
+      "cat": "전극",
+      "sub": "집전체",
+      "title": "Carbon-Free Ultralight Aluminum Current Collectors with a Porous/Dense Bilayer toward Ambient Li–Air Batteries",
+      "org": "Nam et al. (KAIST)",
+      "journal": "ACS Nano",
+      "date": "2026-12-22",
+      "added": "2026-12-23",
+      "link": "https://doi.org/10.1021/acsnano.6c16476"
+    },
+    {
+      "cat": "소재",
+      "sub": "할라이드 고체전해질",
+      "title": "Scenario-Adaptive Learning Enables Generalizable Machine-Learning Potential across Complex Solid-State Electrolytes",
+      "org": "You et al. (SIAT, CAS)",
+      "journal": "ACS Nano",
+      "date": "2026-12-22",
+      "added": "2026-12-23",
+      "link": "https://doi.org/10.1021/acsnano.6c21075"
+    },
     {
       "cat": "소재",
       "sub": "불화흑연 양극",
@@ -465,109 +565,41 @@
       "date": "2027-02",
       "added": "2026-12-17",
       "link": "https://doi.org/10.1016/j.jpowsour.2026.242261"
-    },
-    {
-      "cat": "셀",
-      "sub": "저온 Li금속 파우치",
-      "title": "Coordinating Solvation-to-Deposition Kinetics through Molecular Asymmetry and Interphase Engineering for Lithium-Metal Pouch Cells at −40°C",
-      "org": "Zhang et al.",
-      "journal": "Energy & Environmental Science",
-      "date": "2027",
-      "added": "2026-12-16",
-      "link": "https://doi.org/10.1039/d6ee05706c"
-    },
-    {
-      "cat": "셀",
-      "sub": "전고체 Na 음이온 산화환원",
-      "title": "All-Solid-State Na-Ion Battery with Anionic Redox Chemistry",
-      "org": "Hu et al. (Inst. of Physics, CAS)",
-      "journal": "JACS",
-      "date": "2026-12-15",
-      "added": "2026-12-16",
-      "link": "https://doi.org/10.1021/jacs.6c22829"
-    },
-    {
-      "cat": "셀",
-      "sub": "펄스 위치·수명",
-      "title": "A High-Rate Discharge Pulse at Low State of Charge Chemomechanically Extends the Cycle Life of Lithium-Ion Cells",
-      "org": "Park et al. (Hanyang Univ.)",
-      "journal": "ACS Energy Letters",
-      "date": "2026-12-14",
-      "added": "2026-12-16",
-      "link": "https://doi.org/10.1021/acsenergylett.6c03282"
-    },
-    {
-      "cat": "소재",
-      "sub": "양극–음극 크로스토크",
-      "title": "Positive-to-negative electrode cross-talk in lithium-ion batteries",
-      "org": "Rinkel et al.",
-      "journal": "Energy & Environmental Science",
-      "date": "2027",
-      "added": "2026-12-16",
-      "link": "https://doi.org/10.1039/d6ee06572d"
-    },
-    {
-      "cat": "소재",
-      "sub": "저가 황화물 고체전해질",
-      "title": "Compositionally Engineered Low‐Cost Sulfide Electrolytes With Enhanced Moisture and Interfacial Stability for Long‐Life All‐Solid‐State Lithium Batteries",
-      "org": "Han et al. (Central South Univ.)",
-      "journal": "Small",
-      "date": "2026-12-14",
-      "added": "2026-12-16",
-      "link": "https://doi.org/10.1002/smll.77147"
-    },
-    {
-      "cat": "소재",
-      "sub": "K이온 전해질",
-      "title": "Liquid electrolytes for potassium-ion batteries",
-      "org": "Ma et al.",
-      "journal": "Joule",
-      "date": "2026-12",
-      "added": "2026-12-16",
-      "link": "https://doi.org/10.1016/j.joule.2026.102788"
-    },
-    {
-      "cat": "전극",
-      "sub": "Al 음극 집전체",
-      "title": "Continuous Cu surface protection enables aluminium as an anode current collector for lithium-ion batteries",
-      "org": "Badreldin et al.",
-      "journal": "Journal of Power Sources",
-      "date": "2027-02",
-      "added": "2026-12-16",
-      "link": "https://doi.org/10.1016/j.jpowsour.2026.242244"
-    },
-    {
-      "cat": "공정",
-      "sub": "폐양극 업사이클링",
-      "title": "Upcycling Spent LiCoO₂ Into a Dual‐Reservoir Prelithiation Additive Enabling High Capacity and Air Tolerance",
-      "org": "Wu et al. (Tsinghua Shenzhen Intl. Grad. School)",
-      "journal": "Advanced Materials",
-      "date": "2026-12-14",
-      "added": "2026-12-16",
-      "link": "https://doi.org/10.1002/adma.76111"
-    },
-    {
-      "cat": "공정",
-      "sub": "수계 LFP 공정",
-      "title": "Superior electrochemical performances of LiFePO4 cathode using designated aqueous processes",
-      "org": "Liao et al.",
-      "journal": "Journal of Power Sources",
-      "date": "2027-02",
-      "added": "2026-12-16",
-      "link": "https://doi.org/10.1016/j.jpowsour.2026.242251"
-    },
-    {
-      "cat": "저널",
-      "sub": "열화 모드 진단",
-      "title": "Decoupling Charge and Discharge Fading for Optimized Battery Design",
-      "org": "Park et al. (Sungkyunkwan Univ.)",
-      "journal": "Advanced Energy Materials",
-      "date": "2026-12-15",
-      "added": "2026-12-16",
-      "link": "https://doi.org/10.1002/aenm.71968"
     }
   ],
   "industry": [
+    {
+      "region": "국내",
+      "type": "소재사",
+      "company": "포스코퓨처엠",
+      "date": "2026-12-22",
+      "added": "2026-12-23",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67251"
+    },
+    {
+      "region": "국내",
+      "type": "공장/공정",
+      "company": "SK온",
+      "date": "2026-12-22",
+      "added": "2026-12-23",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67192"
+    },
+    {
+      "region": "해외",
+      "type": "신기술",
+      "company": "Toyota",
+      "date": "2026-12-22",
+      "added": "2026-12-23",
+      "link": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/"
+    },
+    {
+      "region": "해외",
+      "type": "공장/공정",
+      "company": "Verkor",
+      "date": "2026-12-22",
+      "added": "2026-12-23",
+      "link": "https://www.electrive.com/2026/12/22/im-waiting-for-my-batteries-renault-boss-loses-patience-with-verkor/"
+    },
     {
       "region": "국내",
       "type": "판매",
@@ -711,25 +743,25 @@
       "date": "2026-12-16",
       "added": "2026-12-17",
       "link": "https://cnevpost.com/2026/12/16/catl-wins-energy-storage-order-mexico/"
-    },
-    {
-      "region": "국내",
-      "type": "판매",
-      "company": "포엔",
-      "date": "2026-12-15",
-      "added": "2026-12-16",
-      "link": "https://www.thelec.kr/news/articleView.html?idxno=66863"
-    },
-    {
-      "region": "해외",
-      "type": "판매",
-      "company": "CATL",
-      "date": "2026-12-15",
-      "added": "2026-12-16",
-      "link": "https://cnevpost.com/2026/12/15/top-ev-battery-makers-share-china-nov-2026/"
     }
   ],
   "science": [
+    {
+      "field": "우주",
+      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+      "source": "ScienceDaily / Brown Univ.",
+      "date": "2026-12-22",
+      "added": "2026-12-23",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+    },
+    {
+      "field": "기술",
+      "title": "This bacteria-powered computer gets more powerful as it grows",
+      "source": "ScienceDaily / McGill Univ.",
+      "date": "2026-12-21",
+      "added": "2026-12-23",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm"
+    },
     {
       "field": "지구",
       "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
@@ -801,22 +833,6 @@
       "date": "2026-12-15",
       "added": "2026-12-17",
       "link": "https://www.sci.news/astronomy/alma-methanimine-titan-15265.html"
-    },
-    {
-      "field": "지구",
-      "title": "Earth’s oldest crystals are rewriting our planet’s origin story",
-      "source": "ScienceDaily / Univ. of Wisconsin-Madison",
-      "date": "2026-12-15",
-      "added": "2026-12-16",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm"
-    },
-    {
-      "field": "생명",
-      "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
-      "source": "ScienceDaily / Univ. of Manchester",
-      "date": "2026-12-15",
-      "added": "2026-12-16",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
     }
   ],
   "student": {
