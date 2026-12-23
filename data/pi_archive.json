@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -3017,6 +3017,24 @@
       "flag": false
     },
     {
+      "key": "jiajie-liu|school-of-advanced-materials-peking-university-shenzhen-graduate-school-peking-university-shenzhen-china",
+      "pi": "Jiajie Liu",
+      "org": "School of Advanced Materials Peking University Shenzhen Graduate School Peking University  Shenzhen China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.76199",
+          "date": "2026-12-22",
+          "journal": "Advanced Materials",
+          "title": "Heating-Rate-Modulated Ion-Exchange Homogeneity for Durable O2-LiCoO₂ Cathodes",
+          "link": "https://doi.org/10.1002/adma.76199"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "jiajun-wang|moe-engineering-research-center-for-electrochemical-energy-storage-and-carbon-neutrality-in-cold-regions-school-of-chemistry-and-chemical-engineering-harbin-institute-of-technology-harbin-pr-china",
       "pi": "Jiajun Wang",
       "org": "MOE Engineering Research Center for Electrochemical Energy Storage and Carbon Neutrality in Cold Regions School of Chemistry and Chemical Engineering Harbin Institute of Technology  Harbin PR China",
@@ -3503,6 +3521,24 @@
       "flag": false
     },
     {
+      "key": "jun-liu|guangdong-provincial-key-laboratory-of-advanced-energy-storage-mater-school-of-materials-science-and-engineering-south-china-university-of-technology-guangzhou-china",
+      "pi": "Jun Liu",
+      "org": "Guangdong Provincial Key Laboratory of Advanced Energy Storage Mater. School of Materials Science and Engineering South China University of Technology  Guangzhou China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/aenm.72010",
+          "date": "2026-12-22",
+          "journal": "Advanced Energy Materials",
+          "title": "Dual-Interface Stabilization by Molecular-Clamp Crosslinker Empowering Poly-DOL Electrolyte for High-Voltage Quasi-Solid-State Lithium Metal Batteries",
+          "link": "https://doi.org/10.1002/aenm.72010"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "jun-lu|college-of-chemical-and-biological-engineering-zhejiang-university-hangzhou-china",
       "pi": "Jun Lu",
       "org": "College of Chemical and Biological Engineering Zhejiang University  Hangzhou China",
@@ -3732,6 +3768,24 @@
           "journal": "Advanced Materials",
           "title": "Topological Superlattice Stabilized Layered Oxide Cathodes With Sustainable Anionic Redox",
           "link": "https://doi.org/10.1002/adma.75716"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "kang-taek-lee|kaist-innocore-prism-ai-center-korea-advanced-institute-of-science-and-technology-kaist-daejeon-republic-of-korea",
+      "pi": "Kang Taek Lee",
+      "org": "KAIST InnoCORE PRISM‐AI Center Korea Advanced Institute of Science and Technology (KAIST) Daejeon Republic of Korea",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/aenm.71995",
+          "date": "2026-12-23",
+          "journal": "Advanced Energy Materials",
+          "title": "In-Electrode Electrolyte Wetting Dynamics in Lithium-Ion Batteries: Insights from Real-World Electrode Architectures",
+          "link": "https://doi.org/10.1002/aenm.71995"
         }
       ],
       "flag": false
@@ -4241,6 +4295,24 @@
       "flag": false
     },
     {
+      "key": "meinan-liu|state-key-laboratory-of-featured-metal-materials-and-life-cycle-safety-for-composite-structures-guangxi-key-laboratory-of-electrochemical-energy-materials-guangxi-key-laboratory-of-processing-for-non-ferrous-metals-and-featured-materials-school-of-resources-environment-and-materials-guangxi-university-nanning-china",
+      "pi": "Meinan Liu",
+      "org": "State Key Laboratory of Featured Metal Materials and Life‐cycle Safety for Composite Structures, Guangxi Key Laboratory of Electrochemical Energy Materials, Guangxi Key Laboratory of Processing for Non‐Ferrous Metals and Featured Materials, School of Resources, Environment and Materials Guangxi University  Nanning China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.76216",
+          "date": "2026-12-22",
+          "journal": "Advanced Materials",
+          "title": "Interfacial Phase Reconstruction by Metal Sulfides Enables Accelerated Ion-Transfer Kinetics in Low-Temperature Solid-State Li Metal Batteries",
+          "link": "https://doi.org/10.1002/adma.76216"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "mer-zg-r-apraz|department-of-chemical-biochemical-and-environmental-engineering",
       "pi": "Ömer Özgür Çapraz",
       "org": "Department of Chemical, Biochemical and Environmental Engineering",
@@ -4254,6 +4326,24 @@
           "journal": "ChemRxiv",
           "title": "Asymmetric Mechanical Deformation During Sodiation and Desodiation of O3-NaNi₁/₃Fe₁/₃Mn₁/₃O₂ Composite Cathodes",
           "link": "https://doi.org/10.26434/chemrxiv.15012808/v1"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "michael-metzger|dalhousie-university",
+      "pi": "Michael Metzger",
+      "org": "Dalhousie University",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1149/1945-7111/aecdb6",
+          "date": "2026-12-23",
+          "journal": "J. Electrochemical Society",
+          "title": "The Impact of Low-Viscosity Esters as Co-Solvents in Layered Oxide/Hard Carbon Sodium Pouch Cells",
+          "link": "https://doi.org/10.1149/1945-7111/aecdb6"
         }
       ],
       "flag": false
@@ -8129,6 +8219,24 @@
       "flag": false
     },
     {
+      "key": "zheng-bo|state-key-laboratory-of-clean-energy-utilization-college-of-energy-engineering-zhejiang-university-hangzhou-zhejiang-china",
+      "pi": "Zheng Bo",
+      "org": "State Key Laboratory of Clean Energy Utilization College of Energy Engineering Zhejiang University  Hangzhou Zhejiang China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/anie.6595575",
+          "date": "2026-12-23",
+          "journal": "Angewandte Chemie Int. Ed.",
+          "title": "Adaptive Proton-Blocking Sodium Layers Enable Air-Stable Sodium-Ion Cathodes",
+          "link": "https://doi.org/10.1002/anie.6595575"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "zheng-chen|aiiso-yufeng-li-department-of-chemical-and-nano-engineering-university-of-california-san-diego-san-diego-california-usa",
       "pi": "Zheng Chen",
       "org": "Aiiso Yufeng Li Department of Chemical and Nano Engineering University of California San Diego  San Diego California USA",
@@ -10957,6 +11065,56 @@
       "link": "https://doi.org/10.1016/j.ensm.2026.105752",
       "orgs": [],
       "pi_guess": "Shanmukaraj Devaraj",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1039/d6ee06799a",
+      "date": "2027",
+      "journal": "Energy & Environmental Science",
+      "title": "Asymmetric Electrolyte Design for Lithium Metal Batteries: From Molecular/Ionic Asymmetry to Topological Asymmetry",
+      "link": "https://doi.org/10.1039/d6ee06799a",
+      "orgs": [],
+      "pi_guess": "Yong Zhao",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242260",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Simultaneous operando synchrotron XRD and interferometric expansion study of a commercial lithium iron phosphate cell under varying load profiles",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242260",
+      "orgs": [],
+      "pi_guess": "Gunther Bohn",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.electacta.2026.150693",
+      "date": "2026-12",
+      "journal": "Electrochimica Acta",
+      "title": "Tunable particle agglomeration: dual degradation mechanisms and oriented ion-transport channel optimization in lithium-ion battery electrodes",
+      "link": "https://doi.org/10.1016/j.electacta.2026.150693",
+      "orgs": [],
+      "pi_guess": "Zhan-Sheng Guo",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jechem.2026.11.099",
+      "date": "2026-12",
+      "journal": "Journal of Energy Chemistry",
+      "title": "Concentration-driven reconstructed ion-highway solid electrolytes for high-voltage and safe lithium-metal batteries",
+      "link": "https://doi.org/10.1016/j.jechem.2026.11.099",
+      "orgs": [],
+      "pi_guess": "Hongtao Liu",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105756",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "Hierarchical-Structured Separators Regulate Interfacial Solvation Environment and Spatial Lithium Deposition toward Stable Lithium-Metal Batteries",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105756",
+      "orgs": [],
+      "pi_guess": "Yufang Chen",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
