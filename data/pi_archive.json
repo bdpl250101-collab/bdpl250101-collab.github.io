@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -2909,6 +2909,24 @@
       "flag": false
     },
     {
+      "key": "janis-k-eckhardt|center-for-materials-research-zfm-justus-liebig-university-giessen-germany",
+      "pi": "Janis K. Eckhardt",
+      "org": "Center for Materials Research (ZfM) Justus Liebig University  Giessen Germany",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/aenm.71893",
+          "date": "2026-12-24",
+          "journal": "Advanced Energy Materials",
+          "title": "Limitations of Impedance Spectroscopy in Detecting Interfacial Contact Quality – Insights from Metal Anode Dissolution in Solid-State Batteries",
+          "link": "https://doi.org/10.1002/aenm.71893"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "jean-marie-tarascon|chimie-du-solide-energie-umr-8260-coll-ge-de-france-paris-france",
       "pi": "Jean‐Marie Tarascon",
       "org": "Chimie du Solide‐Energie UMR 8260 Collège de France  Paris France",
@@ -3431,6 +3449,24 @@
       "flag": false
     },
     {
+      "key": "joachim-r-binder|institute-for-applied-materials-iam-karlsruhe-institute-of-technology-kit-eggenstein-leopoldshafen-germany",
+      "pi": "Joachim R. Binder",
+      "org": "Institute for Applied Materials (IAM) Karlsruhe Institute of Technology (KIT)  Eggenstein‐Leopoldshafen Germany",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/aenm.72008",
+          "date": "2026-12-24",
+          "journal": "Advanced Energy Materials",
+          "title": "Mn-Fe Ratio-Dependent Phase Formation and Cation Ordering in Sodium Layered Oxide Cathodes",
+          "link": "https://doi.org/10.1002/aenm.72008"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "johannes-landesfeind|university-of-agder",
       "pi": "Johannes Landesfeind",
       "org": "University of Agder",
@@ -3539,6 +3575,24 @@
       "flag": false
     },
     {
+      "key": "jun-liu|school-of-materials-science-and-engineering-guangdong-provincial-key-laboratory-of-advanced-energy-storage-materials-south-china-university-of-technology-guangzhou-china",
+      "pi": "Jun Liu",
+      "org": "School of Materials Science and Engineering Guangdong Provincial Key Laboratory of Advanced Energy Storage Materials South China University of Technology  Guangzhou China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.76250",
+          "date": "2026-12-23",
+          "journal": "Advanced Materials",
+          "title": "Halogen-Functionalized COF-Based Gel Polymer Electrolytes for Quasi-Solid-State Lithium Metal Batteries",
+          "link": "https://doi.org/10.1002/adma.76250"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "jun-lu|college-of-chemical-and-biological-engineering-zhejiang-university-hangzhou-china",
       "pi": "Jun Lu",
       "org": "College of Chemical and Biological Engineering Zhejiang University  Hangzhou China",
@@ -3570,6 +3624,24 @@
           "journal": "Advanced Materials",
           "title": "Piezoelectric Field-Derived Mechano-Electrochemical Regulation for Durable SiO Anode",
           "link": "https://doi.org/10.1002/adma.74988"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "jun-lu|zhejiang-university",
+      "pi": "Jun Lu",
+      "org": "Zhejiang University , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/jacs.6c13022",
+          "date": "2026-12-24",
+          "journal": "JACS",
+          "title": "An Oxide Solid Electrolyte with Exposed Li-Rich Active Surfaces and a Low Elastic Modulus",
+          "link": "https://doi.org/10.1021/jacs.6c13022"
         }
       ],
       "flag": false
@@ -6792,6 +6864,24 @@
           "journal": "ACS Energy Letters",
           "title": "Pressure-Driven Topological Reconfiguration toward Fast-Charging Hard Carbon with Plateau-Capacity Retention",
           "link": "https://doi.org/10.1021/acsenergylett.6c02684"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "xing-long-wu|state-key-laboratory-of-integrated-optoelectronics-moe-key-laboratory-for-uv-light-emitting-materials-and-technology-northeast-normal-university-changchun-jilin-p-r-china",
+      "pi": "Xing‐Long Wu",
+      "org": "State Key Laboratory of Integrated Optoelectronics, MOE Key Laboratory For UV Light‐Emitting Materials and Technology Northeast Normal University  Changchun Jilin P. R. China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/anie.6833307",
+          "date": "2026-12-23",
+          "journal": "Angewandte Chemie Int. Ed.",
+          "title": "Supramolecular Anion Recognition Coupled With Solvation Topology Enables Self-Healing Sulfide-Based Solid-State Lithium Metal Batteries",
+          "link": "https://doi.org/10.1002/anie.6833307"
         }
       ],
       "flag": false
@@ -11115,6 +11205,46 @@
       "link": "https://doi.org/10.1016/j.ensm.2026.105756",
       "orgs": [],
       "pi_guess": "Yufang Chen",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105758",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "Particle-Level Integration of Conductive and Binding Networks Enables High-Loading PTFE-Free Dry Cathodes",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105758",
+      "orgs": [],
+      "pi_guess": "Jihee Yoon",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242308",
+      "date": "2027-02",
+      "journal": "Journal of Power Sources",
+      "title": "Multiscale mechanistic insights into the surface stabilization of NCM523 cathodes by LiAlO2 coating in all-solid-state batteries",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242308",
+      "orgs": [],
+      "pi_guess": "Kyung Yoon Chung",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jechem.2026.11.100",
+      "date": "2026-12",
+      "journal": "Journal of Energy Chemistry",
+      "title": "Cathode prelithiation additives for practical lithium-ion batteries: Key challenges, mitigation strategies, and scale-up considerations",
+      "link": "https://doi.org/10.1016/j.jechem.2026.11.100",
+      "orgs": [],
+      "pi_guess": "Bao-Hui Chen",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.nanoen.2026.112743",
+      "date": "2026-12",
+      "journal": "Nano Energy",
+      "title": "Synergistic Particle-Size Regulation and Electrolyte Engineering Enable Stable 4.6V LiCoO2 from -20 to 60 ℃",
+      "link": "https://doi.org/10.1016/j.nanoen.2026.112743",
+      "orgs": [],
+      "pi_guess": "Li-bao Chen",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
