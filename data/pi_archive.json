@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -2045,6 +2045,24 @@
       "flag": false
     },
     {
+      "key": "guoxing-li|shandong-provincial-key-laboratory-for-science-of-material-creation-and-energy-conversion-science-center-for-material-creation-and-energy-conversion-institute-of-frontier-chemistry-school-of-chemistry-and-chemical-engineering-shandong-university-qingdao-p-r-china",
+      "pi": "Guoxing Li",
+      "org": "Shandong Provincial Key Laboratory for Science of Material Creation and Energy Conversion Science Center for Material Creation and Energy Conversion Institute of Frontier Chemistry School of Chemistry and Chemical Engineering Shandong University  Qingdao P. R. China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/anie.9510340",
+          "date": "2026-12-24",
+          "journal": "Angewandte Chemie Int. Ed.",
+          "title": "Localized‐High‐Concentration Solid Polymer Electrolytes Enabled by an Amphoteric Ionic Ligand for Fast‐Charging Solid‐State Lithium Metal Batteries",
+          "link": "https://doi.org/10.1002/anie.9510340"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "guoxiu-wang|centre-for-clean-energy-technology-university-of-technology-sydney-sydney-new-south-wales-australia",
       "pi": "Guoxiu Wang",
       "org": "Centre For Clean Energy Technology University of Technology Sydney  Sydney New South Wales Australia",
@@ -2418,6 +2436,24 @@
           "journal": "Advanced Energy Materials",
           "title": "Wide‐Temperature Sulfone‐Based Crystallinity Gap Electrolytes for High‐Voltage Lithium Metal Batteries",
           "link": "https://doi.org/10.1002/aenm.71921"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "hong-jin-fan|school-of-physical-and-mathematical-sciences-nanyang-technological-university-singapore-singapore",
+      "pi": "Hong Jin Fan",
+      "org": "School of Physical and Mathematical Sciences Nanyang Technological University  Singapore Singapore",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.76273",
+          "date": "2026-12-24",
+          "journal": "Advanced Materials",
+          "title": "Redox‐Activating Hydrogel for Four‐Electron Zinc‐Iodine Batteries",
+          "link": "https://doi.org/10.1002/adma.76273"
         }
       ],
       "flag": false
@@ -4488,6 +4524,24 @@
           "journal": "Energy & Environmental Science",
           "title": "Dynamic thermal asymmetry for rapid and homogeneous electrolyte infiltration in lithium-ion batteries",
           "link": "https://doi.org/10.1039/d6ee05704g"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "mingzhe-chen|school-of-energy-and-power-engineering-nanjing-university-of-science-and-technology-nanjing-p-r-china",
+      "pi": "Mingzhe Chen",
+      "org": "School of Energy and Power Engineering Nanjing University of Science and Technology  Nanjing P. R. China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/anie.3505402",
+          "date": "2026-12-24",
+          "journal": "Angewandte Chemie Int. Ed.",
+          "title": "Bicontinuous Crystalline–Amorphous Heterostructures via Defect Reorganization to Modulate Jahn–Teller Distortion for Highly Stable Sodium‐Ion Batteries",
+          "link": "https://doi.org/10.1002/anie.3505402"
         }
       ],
       "flag": false
@@ -11245,6 +11299,56 @@
       "link": "https://doi.org/10.1016/j.nanoen.2026.112743",
       "orgs": [],
       "pi_guess": "Li-bao Chen",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jechem.2026.12.020",
+      "date": "2026-12",
+      "journal": "Journal of Energy Chemistry",
+      "title": "Deciphering the thick electrode trilemma: A cross-scale synergistic design paradigm for next-generation batteries",
+      "link": "https://doi.org/10.1016/j.jechem.2026.12.020",
+      "orgs": [],
+      "pi_guess": "Liwei Dong",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jechem.2026.11.102",
+      "date": "2026-12",
+      "journal": "Journal of Energy Chemistry",
+      "title": "Molecular adsorption regulation promotes LiF-enriched CEI formation in Ni-rich cathodes",
+      "link": "https://doi.org/10.1016/j.jechem.2026.11.102",
+      "orgs": [],
+      "pi_guess": "Ziqiang Wang",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105762",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "From Materials Chemistry to Practical Sodium-Ion Batteries: Rational Design, Scalable Manufacturing, and Cell-Level Engineering of Na4Fe3(PO4)2P2O7 Cathodes",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105762",
+      "orgs": [],
+      "pi_guess": "Baohua Li",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.electacta.2026.150676",
+      "date": "2026-12",
+      "journal": "Electrochimica Acta",
+      "title": "Molecular Engineering of Halogenated Naphthoquinone‑Functionalized Separators toward High‑Rate and Dendrite‑Free Li-S Batteries",
+      "link": "https://doi.org/10.1016/j.electacta.2026.150676",
+      "orgs": [],
+      "pi_guess": "Quanhui Zheng",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.nanoen.2026.112746",
+      "date": "2026-12",
+      "journal": "Nano Energy",
+      "title": "Spatial Regulation of Zinc Deposition through Coordination Chemistry in Anode-Free Aqueous Batteries",
+      "link": "https://doi.org/10.1016/j.nanoen.2026.112746",
+      "orgs": [],
+      "pi_guess": "Hsing-Yu Tuan",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
