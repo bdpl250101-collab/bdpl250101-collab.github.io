@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -3917,6 +3917,24 @@
       "flag": false
     },
     {
+      "key": "keyu-xie|state-key-laboratory-of-solidification-processing-center-for-nano-energy-materials-school-of-materials-science-and-engineering-northwestern-polytechnical-university-and-shaanxi-joint-laboratory-of-graphene-npu-xi-an-china",
+      "pi": "Keyu Xie",
+      "org": "State Key Laboratory of Solidification Processing Center For Nano Energy Materials School of Materials Science and Engineering Northwestern Polytechnical University and Shaanxi Joint Laboratory of Graphene (NPU)  Xi'an China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/smll.77441",
+          "date": "2026-12-26",
+          "journal": "Small",
+          "title": "Intrinsic Low‐Strain Engineering of O3‐Type Layered Oxides via a High‐Entropy Strategy",
+          "link": "https://doi.org/10.1002/smll.77441"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "klaus-lips|helmholtz-zentrum-berlin-fu-r-materialien-und-energie-gmbh",
       "pi": "Klaus Lips",
       "org": "Helmholtz-Zentrum Berlin für Materialien und Energie GmbH , , ,",
@@ -5483,6 +5501,24 @@
       "flag": false
     },
     {
+      "key": "sang-min-lee|department-of-battery-engineering-graduate-institute-of-ferrous-and-eco-materials-technology-gift-pohang-university-of-science-and-technology-pohang-republic-of-korea",
+      "pi": "Sang‐Min Lee",
+      "org": "Department of Battery Engineering Graduate Institute of Ferrous and Eco Materials Technology (GIFT) Pohang University of Science and Technology  Pohang Republic of Korea",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/smll.77464",
+          "date": "2026-12-26",
+          "journal": "Small",
+          "title": "Reconstructing Ion Transport Topology in Thick Graphite Electrodes via Ionic Percolation Bridging",
+          "link": "https://doi.org/10.1002/smll.77464"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "sang-uck-lee|school-of-chemical-engineering-sungkyunkwan-university-suwon-republic-of-korea",
       "pi": "Sang Uck Lee",
       "org": "School of Chemical Engineering Sungkyunkwan University  Suwon Republic of Korea",
@@ -6833,6 +6869,24 @@
       "flag": false
     },
     {
+      "key": "xiaoping-ouyang|northwest-institute-of-nuclear-technology",
+      "pi": "Xiaoping Ouyang",
+      "org": "Northwest Institute of Nuclear Technology , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/jacs.6c20046",
+          "date": "2026-12-26",
+          "journal": "JACS",
+          "title": "Oxygen Stacking-Dependent Thermal Stability in High-Energy-Density Layered Cathodes",
+          "link": "https://doi.org/10.1021/jacs.6c20046"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "xiaosong-liu|national-synchrotron-radiation-laboratory-university-of-science-and-technology-of-china-hefei-china",
       "pi": "Xiaosong Liu",
       "org": "National Synchrotron Radiation Laboratory University of Science and Technology of China  Hefei China",
@@ -8088,6 +8142,24 @@
           "journal": "Batteries & Supercaps",
           "title": "Research Progress of Prussian Blue Analogues and Analysis of Their Commercialization Limitations",
           "link": "https://doi.org/10.1002/batt.70457"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "yun-song|college-of-smart-materials-and-future-energy-fudan-university-shanghai-people-s-republic-of-china",
+      "pi": "Yun Song",
+      "org": "College of Smart Materials and Future Energy Fudan University  Shanghai People's Republic of China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.202508165",
+          "date": "2026-12-25",
+          "journal": "Advanced Materials",
+          "title": "Renaissance of Metal Hydrides in Lithium Batteries: Perspectives, Challenges, and Opportunities",
+          "link": "https://doi.org/10.1002/adma.202508165"
         }
       ],
       "flag": false
@@ -11349,6 +11421,26 @@
       "link": "https://doi.org/10.1016/j.nanoen.2026.112746",
       "orgs": [],
       "pi_guess": "Hsing-Yu Tuan",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.electacta.2026.150696",
+      "date": "2026-12",
+      "journal": "Electrochimica Acta",
+      "title": "Interfacial Electronic Pathway Engineering Enables Efficient Direct-Contact Prelithiation of Dry-Processed Si/C Anodes",
+      "link": "https://doi.org/10.1016/j.electacta.2026.150696",
+      "orgs": [],
+      "pi_guess": "Liming Jin",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.nanoen.2026.112751",
+      "date": "2026-12",
+      "journal": "Nano Energy",
+      "title": "Design-for-Circularity of Electric Vehicle Batteries: From Disassembly to Second-Life Value Retention and Recycling",
+      "link": "https://doi.org/10.1016/j.nanoen.2026.112751",
+      "orgs": [],
+      "pi_guess": "A. La Rocca",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]

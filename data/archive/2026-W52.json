@@ -2,20 +2,80 @@
   "week": "2026-W52",
   "iso_year": 2026,
   "iso_week": 52,
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "note": {
     "ko": "주차별 스냅샷입니다. 페이지는 최근 7일 롤링 창이라, 이 파일은 그 주의 마지막 실행 시점 상태를 담습니다. 일별 기록은 data/archive/daily/ 에 있습니다.",
     "en": "A per-week snapshot. The page is a rolling 7-day window, so this file holds the state at the week's last run. Per-day records live in data/archive/daily/."
   },
   "counts": {
-    "research": 56,
-    "industry": 14,
-    "science": 12,
+    "research": 62,
+    "industry": 15,
+    "science": 14,
     "jobs": 4,
     "postdoc": 11,
     "grants": 1
   },
   "research": [
+    {
+      "cat": "전극",
+      "sub": "후막 전극",
+      "title": "Reconstructing Ion Transport Topology in Thick Graphite Electrodes via Ionic Percolation Bridging",
+      "org": "Kim et al. (POSTECH)",
+      "journal": "Small",
+      "date": "2026-12-26",
+      "added": "2026-12-27",
+      "link": "https://doi.org/10.1002/smll.77464"
+    },
+    {
+      "cat": "소재",
+      "sub": "층상 양극 열안정성",
+      "title": "Oxygen Stacking-Dependent Thermal Stability in High-Energy-Density Layered Cathodes",
+      "org": "Wang et al. (Xi’an Jiaotong Univ.)",
+      "journal": "JACS",
+      "date": "2026-12-26",
+      "added": "2026-12-27",
+      "link": "https://doi.org/10.1021/jacs.6c20046"
+    },
+    {
+      "cat": "저널",
+      "sub": "리뷰",
+      "title": "Renaissance of Metal Hydrides in Lithium Batteries: Perspectives, Challenges, and Opportunities",
+      "org": "Li et al. (Fudan Univ.)",
+      "journal": "Advanced Materials",
+      "date": "2026-12-25",
+      "added": "2026-12-27",
+      "link": "https://doi.org/10.1002/adma.202508165"
+    },
+    {
+      "cat": "소재",
+      "sub": "나트륨 층상 양극",
+      "title": "Intrinsic Low‐Strain Engineering of O3‐Type Layered Oxides via a High‐Entropy Strategy",
+      "org": "Xu et al. (Northwestern Polytechnical Univ.)",
+      "journal": "Small",
+      "date": "2026-12-26",
+      "added": "2026-12-27",
+      "link": "https://doi.org/10.1002/smll.77441"
+    },
+    {
+      "cat": "전극",
+      "sub": "프리리튬화",
+      "title": "Interfacial Electronic Pathway Engineering Enables Efficient Direct-Contact Prelithiation of Dry-Processed Si/C Anodes",
+      "org": "Shen et al.",
+      "journal": "Electrochimica Acta",
+      "date": "2026-12",
+      "added": "2026-12-27",
+      "link": "https://doi.org/10.1016/j.electacta.2026.150696"
+    },
+    {
+      "cat": "공정",
+      "sub": "재활용",
+      "title": "Design-for-Circularity of Electric Vehicle Batteries: From Disassembly to Second-Life Value Retention and Recycling",
+      "org": "Pacino et al.",
+      "journal": "Nano Energy",
+      "date": "2026-12",
+      "added": "2026-12-27",
+      "link": "https://doi.org/10.1016/j.nanoen.2026.112751"
+    },
     {
       "cat": "소재",
       "sub": "고분자 전해질",
@@ -579,6 +639,14 @@
   ],
   "industry": [
     {
+      "region": "해외",
+      "type": "전망",
+      "company": "WeLion",
+      "date": "2026-12-26",
+      "added": "2026-12-27",
+      "link": "https://cnevpost.com/2026/12/26/welion-completes-pre-ipo-financing/"
+    },
+    {
       "region": "국내",
       "type": "소재사",
       "company": "LG에너지솔루션",
@@ -692,6 +760,22 @@
     }
   ],
   "science": [
+    {
+      "field": "우주",
+      "title": "James Webb spots a monster black hole from the dawn of time",
+      "source": "ScienceDaily / MPIA",
+      "date": "2026-12-26",
+      "added": "2026-12-27",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm"
+    },
+    {
+      "field": "생명",
+      "title": "Arctic sea ice is hiding far more life than scientists expected",
+      "source": "ScienceDaily / AWI",
+      "date": "2026-12-26",
+      "added": "2026-12-27",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm"
+    },
     {
       "field": "우주",
       "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
