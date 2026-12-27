@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -870,6 +870,24 @@
           "journal": "Advanced Materials",
           "title": "Delineating the Two‐Way Crossover Phenomenon in Sodium‐Ion Full Cells With Hard Carbon Anode and NFM111 Cathode",
           "link": "https://doi.org/10.1002/adma.76129"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "aruuhan-bayaguud|school-of-materials-science-and-engineering-inner-mongolia-university-of-technology-hohhot-china",
+      "pi": "Aruuhan Bayaguud",
+      "org": "School of Materials Science and Engineering Inner Mongolia University of Technology  Hohhot China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/smll.77435",
+          "date": "2026-12-27",
+          "journal": "Small",
+          "title": "Manipulating THF Solvation Competition Through Molecularly Engineered Co‐Solvents Toward Stable Interphases for High‐Performance Silicon Anodes",
+          "link": "https://doi.org/10.1002/smll.77435"
         }
       ],
       "flag": false
@@ -2346,6 +2364,24 @@
           "journal": "Angewandte Chemie Int. Ed.",
           "title": "Beyond Lithium Solvation: Tuning Cation‐Solvent‐Anion Interactions for Stable Lithium‐Metal Batteries",
           "link": "https://doi.org/10.1002/anie.7753082"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "hengpeng-zhou|yichun-jiangli-lithium-electric-new-energy-industry-research-institute-jiangxi-university-of-science-and-technology-yichun-china",
+      "pi": "Hengpeng Zhou",
+      "org": "Yichun Jiangli Lithium‐Electric New Energy Industry Research Institute Jiangxi University of Science and Technology  Yichun China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/smll.77432",
+          "date": "2026-12-27",
+          "journal": "Small",
+          "title": "Bulk‐to‐Interface Synergy of Intrinsic Cs‐Amino Zeolite/PVDF Electrolytes Upcycled From Lithium Slag for Dendrite‐Free Lithium Metal Batteries",
+          "link": "https://doi.org/10.1002/smll.77432"
         }
       ],
       "flag": false
@@ -6846,6 +6882,42 @@
           "journal": "Advanced Materials",
           "title": "Tuning σ-Type Ni–O Orbital Hybridization for Stable Ultrahigh-Ni Cathodes",
           "link": "https://doi.org/10.1002/adma.75790"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "xiaofei-hu|school-of-chemistry-national-innovation-platform-center-for-industry-education-integration-of-energy-storage-technology-national-key-laboratory-for-high-energy-pulsed-power-xi-an-jiaotong-university-xi-an-shaanxi-p-r-china",
+      "pi": "Xiaofei Hu",
+      "org": "School of Chemistry National Innovation Platform (Center) for Industry‐Education Integration of Energy Storage Technology National Key Laboratory for High Energy Pulsed Power Xi'an Jiaotong University Xi'an Shaanxi P. R. China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/anie-26-24366",
+          "date": "2026-12-26",
+          "journal": "Angewandte Chemie Int. Ed.",
+          "title": "Whole‐Cell Sodium‐Inventory Management Enables Long‐Life Anode‐Free Sodium Metal Batteries Operating Over a Wide Temperature Range",
+          "link": "https://doi.org/10.1002/anie-26-24366"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "xiaokong-liu|state-key-laboratory-of-supramolecular-structure-and-materials-college-of-chemistry-jilin-university-changchun-p-r-china",
+      "pi": "Xiaokong Liu",
+      "org": "State Key Laboratory of Supramolecular Structure and Materials College of Chemistry Jilin University  Changchun P. R. China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/anie.3143794",
+          "date": "2026-12-26",
+          "journal": "Angewandte Chemie Int. Ed.",
+          "title": "Near‐Ideal Elastic Polymer Electrolyte Enables Li₂O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries",
+          "link": "https://doi.org/10.1002/anie.3143794"
         }
       ],
       "flag": false
@@ -11441,6 +11513,16 @@
       "link": "https://doi.org/10.1016/j.nanoen.2026.112751",
       "orgs": [],
       "pi_guess": "A. La Rocca",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242353",
+      "date": "2027-03",
+      "journal": "Journal of Power Sources",
+      "title": "From purification burden to functional component: An impurity-tolerant strategy for scalable zirconium-based halide solid-state electrolytes",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242353",
+      "orgs": [],
+      "pi_guess": "Kai Wang",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
