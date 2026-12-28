@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -391,6 +391,32 @@
       ],
       "flag": true,
       "flagged_since": "2026-10-26"
+    },
+    {
+      "key": "yan-yu|university-of-science-and-technology-of-china",
+      "pi": "Yan Yu",
+      "org": "University of Science and Technology of China , , , ,",
+      "count": 2,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsnano.6c16732",
+          "date": "2026-12-14",
+          "journal": "ACS Nano",
+          "title": "Z-Phase Transition in P2-Type Layered Oxides Enabled by Restricted Interlayer Sliding for Sodium-Ion Batteries",
+          "link": "https://doi.org/10.1021/acsnano.6c16732"
+        },
+        {
+          "doi": "10.1021/jacs.6c19542",
+          "date": "2026-12-28",
+          "journal": "JACS",
+          "title": "Lithium Stoichiometry-Driven Atomic-Scale Structural Evolution Tailors Anionic Redox Reversibility and Li-Ion Transport Kinetics in Cobalt-Free Li-Rich Layered Oxides",
+          "link": "https://doi.org/10.1021/jacs.6c19542"
+        }
+      ],
+      "flag": true,
+      "flagged_since": "2026-12-28"
     },
     {
       "key": "yi-cui|stanford-university",
@@ -911,6 +937,24 @@
       "flag": false
     },
     {
+      "key": "baohua-li|tsinghua-university",
+      "pi": "Baohua Li",
+      "org": "Tsinghua University , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/jacs.6c17847",
+          "date": "2026-12-28",
+          "journal": "JACS",
+          "title": "Topological Interfacial Confinement Stabilizing Ultrahigh-Ni Cathodes",
+          "link": "https://doi.org/10.1021/jacs.6c17847"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "betar-m-gallant|massachusetts-institute-of-technology-77-massachusetts-avenue",
       "pi": "Betar M. Gallant",
       "org": "Massachusetts Institute of Technology , , 77 Massachusetts Avenue , , ,",
@@ -978,6 +1022,24 @@
           "journal": "Small",
           "title": "Super-Electron-Donor Polymers: From Monomer Design to Redox Functionality",
           "link": "https://doi.org/10.1002/smll.75375"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "bo-wang|hebei-key-laboratory-of-flexible-functionals-materials-school-of-materials-science-and-engineering-hebei-university-of-science-and-technology-shijiazhuang-china",
+      "pi": "Bo Wang",
+      "org": "Hebei Key Laboratory of Flexible Functionals Materials School of Materials Science and Engineering Hebei University of Science and Technology  Shijiazhuang China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/aenm.72006",
+          "date": "2026-12-28",
+          "journal": "Advanced Energy Materials",
+          "title": "Layered Oxide Cathodes for Sodium‐Ion Batteries: Intertwined Bulk and Surface Degradation Mechanisms and Multi‐Scale Stabilization Strategies",
+          "link": "https://doi.org/10.1002/aenm.72006"
         }
       ],
       "flag": false
@@ -3089,6 +3151,24 @@
       "flag": false
     },
     {
+      "key": "jia-qi-huang|beijing-institute-of-technology",
+      "pi": "Jia-Qi Huang",
+      "org": "Beijing Institute of Technology , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsenergylett.6c03671",
+          "date": "2026-12-28",
+          "journal": "ACS Energy Letters",
+          "title": "A Dynamic Polysulfide Modulator for Long-Cycling Lithium−Sulfur Batteries",
+          "link": "https://doi.org/10.1021/acsenergylett.6c03671"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "jia-qi-huang|school-of-materials-science-and-engineering-beijing-institute-of-technology-beijing-p-r-china",
       "pi": "Jia‐Qi Huang",
       "org": "School of Materials Science and Engineering Beijing Institute of Technology  Beijing P. R. China",
@@ -3480,6 +3560,24 @@
           "journal": "J. Electrochemical Society",
           "title": "Electrochemical and Thermal Design of Large-Format Prismatic Lithium-Ion Cells",
           "link": "https://doi.org/10.1149/1945-7111/aec8b5"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "jiujun-zhang|college-of-materials-science-and-engineering-fuzhou-university-fuzhou-china",
+      "pi": "Jiujun Zhang",
+      "org": "College of Materials Science and Engineering Fuzhou University  Fuzhou China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/anie.2034927",
+          "date": "2026-12-28",
+          "journal": "Angewandte Chemie Int. Ed.",
+          "title": "Self‐Limiting Interfacial Chemistry Balances Anion Decomposition and Parasitic Reactions Enabling Ultrathin Inorganic‐Rich SEI for High‐Rate Hard Carbon Anodes",
+          "link": "https://doi.org/10.1002/anie.2034927"
         }
       ],
       "flag": false
@@ -4817,6 +4915,24 @@
       "flag": false
     },
     {
+      "key": "peng-ge|school-of-minerals-processing-and-bioengineering-central-south-university-changsha-people-s-republic-of-china",
+      "pi": "Peng Ge",
+      "org": "School of Minerals Processing and Bioengineering Central South University  Changsha People's Republic of China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/aenm.71940",
+          "date": "2026-12-28",
+          "journal": "Advanced Energy Materials",
+          "title": "Defect‐Derived In Situ Interfacial Reconstruction Enables High‐Voltage Stable Regeneration of Spent Oxide‐Based Cathodes",
+          "link": "https://doi.org/10.1002/aenm.71940"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "peng-li|state-key-laboratory-of-flexible-electronics-lofe-amp-institute-of-flexible-electronics-ife-shaanxi-key-laboratory-of-flexible-electronics-miit-key-laboratory-of-flexible-electronics-klofe-xi-an-institute-of-biomedical-materials-and-engineering-northwestern-polytechnical-university-xi-an-shaanxi-china",
       "pi": "Peng Li",
       "org": "State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Flexible Electronics (IFE) Shaanxi Key Laboratory of Flexible Electronics MIIT Key Laboratory of Flexible Electronics (KLOFE) Xi’an Institute of Biomedical Materials and Engineering Northwestern Polytechnical University Xi’an Shaanxi China",
@@ -5964,6 +6080,24 @@
           "journal": "Batteries & Supercaps",
           "title": "Revisiting Accelerated Degradation Mechanisms in Na–NiCl2 Cells",
           "link": "https://doi.org/10.1002/batt.70557"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "simon-lux|institute-of-business-chemistry-university-muenster-muenster-germany",
+      "pi": "Simon Lux",
+      "org": "Institute of Business Chemistry University Muenster  Muenster Germany",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/batt.70579",
+          "date": "2026-12-28",
+          "journal": "Batteries & Supercaps",
+          "title": "Disentangling Mechanical and Atmospheric Contributions to Ionic Conductivity Loss During Dry Processing of LPSCL Solid Electrolyte Films",
+          "link": "https://doi.org/10.1002/batt.70579"
         }
       ],
       "flag": false
@@ -7391,24 +7525,6 @@
       "flag": false
     },
     {
-      "key": "yan-yu|university-of-science-and-technology-of-china",
-      "pi": "Yan Yu",
-      "org": "University of Science and Technology of China , , , ,",
-      "count": 1,
-      "corresponding_confirmed": false,
-      "resolved_by": "crossref-last-author",
-      "papers": [
-        {
-          "doi": "10.1021/acsnano.6c16732",
-          "date": "2026-12-14",
-          "journal": "ACS Nano",
-          "title": "Z-Phase Transition in P2-Type Layered Oxides Enabled by Restricted Interlayer Sliding for Sodium-Ion Batteries",
-          "link": "https://doi.org/10.1021/acsnano.6c16732"
-        }
-      ],
-      "flag": false
-    },
-    {
       "key": "yang-jiang|hefei-university-of-technology",
       "pi": "Yang Jiang",
       "org": "Hefei University of Technology , , ,",
@@ -8718,6 +8834,24 @@
           "journal": "JACS",
           "title": "Dual-Anchoring Solvation Programming in Polymer Electrolytes for Stable Lithium–Metal Batteries",
           "link": "https://doi.org/10.1021/jacs.6c19766"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "zhouguang-lu|southern-university-of-science-and-technology",
+      "pi": "Zhouguang Lu",
+      "org": "Southern University of Science and Technology , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsenergylett.6c02497",
+          "date": "2026-12-28",
+          "journal": "ACS Energy Letters",
+          "title": "High Ionic Conductivity at Low Stack Pressure in Aluminum Oxychloride Electrolytes for All-Solid-State Batteries",
+          "link": "https://doi.org/10.1021/acsenergylett.6c02497"
         }
       ],
       "flag": false
@@ -11523,6 +11657,16 @@
       "link": "https://doi.org/10.1016/j.jpowsour.2026.242353",
       "orgs": [],
       "pi_guess": "Kai Wang",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1039/d6ee07775g",
+      "date": "2027",
+      "journal": "Energy & Environmental Science",
+      "title": "Coupling Zn2+ Coordination and Halogen-Bond-Assisted Polyiodide Recognition for Ah-Scale Aqueous Zinc-Iodine Batteries",
+      "link": "https://doi.org/10.1039/d6ee07775g",
+      "orgs": [],
+      "pi_guess": "Jin Cao",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]

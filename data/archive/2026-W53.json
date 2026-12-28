@@ -2,13 +2,13 @@
   "week": "2026-W53",
   "iso_year": 2026,
   "iso_week": 53,
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "note": {
     "ko": "주차별 스냅샷입니다. 페이지는 최근 7일 롤링 창이라, 이 파일은 그 주의 마지막 실행 시점 상태를 담습니다. 일별 기록은 data/archive/daily/ 에 있습니다.",
     "en": "A per-week snapshot. The page is a rolling 7-day window, so this file holds the state at the week's last run. Per-day records live in data/archive/daily/."
   },
   "counts": {
-    "research": 59,
+    "research": 58,
     "industry": 13,
     "science": 14,
     "jobs": 4,
@@ -16,6 +16,96 @@
     "grants": 1
   },
   "research": [
+    {
+      "cat": "공정",
+      "sub": "건식 전해질막",
+      "title": "Disentangling Mechanical and Atmospheric Contributions to Ionic Conductivity Loss During Dry Processing of LPSCL Solid Electrolyte Films",
+      "org": "Durst et al. (Univ. of Münster / BMW Group)",
+      "journal": "Batteries & Supercaps",
+      "date": "2026-12-28",
+      "added": "2026-12-29",
+      "link": "https://doi.org/10.1002/batt.70579"
+    },
+    {
+      "cat": "소재",
+      "sub": "할라이드 고체전해질",
+      "title": "High Ionic Conductivity at Low Stack Pressure in Aluminum Oxychloride Electrolytes for All-Solid-State Batteries",
+      "org": "Kong et al. (South China Normal Univ.)",
+      "journal": "ACS Energy Letters",
+      "date": "2026-12-28",
+      "added": "2026-12-29",
+      "link": "https://doi.org/10.1021/acsenergylett.6c02497"
+    },
+    {
+      "cat": "셀",
+      "sub": "Li-S 전지",
+      "title": "A Dynamic Polysulfide Modulator for Long-Cycling Lithium−Sulfur Batteries",
+      "org": "Chen et al. (Beijing Institute of Technology)",
+      "journal": "ACS Energy Letters",
+      "date": "2026-12-28",
+      "added": "2026-12-29",
+      "link": "https://doi.org/10.1021/acsenergylett.6c03671"
+    },
+    {
+      "cat": "소재",
+      "sub": "하이니켈 양극",
+      "title": "Topological Interfacial Confinement Stabilizing Ultrahigh-Ni Cathodes",
+      "org": "Liu et al. (Tsinghua Univ.)",
+      "journal": "JACS",
+      "date": "2026-12-28",
+      "added": "2026-12-29",
+      "link": "https://doi.org/10.1021/jacs.6c17847"
+    },
+    {
+      "cat": "소재",
+      "sub": "리튬과잉 양극",
+      "title": "Lithium Stoichiometry-Driven Atomic-Scale Structural Evolution Tailors Anionic Redox Reversibility and Li-Ion Transport Kinetics in Cobalt-Free Li-Rich Layered Oxides",
+      "org": "Shen et al. (USTC)",
+      "journal": "JACS",
+      "date": "2026-12-28",
+      "added": "2026-12-29",
+      "link": "https://doi.org/10.1021/jacs.6c19542"
+    },
+    {
+      "cat": "공정",
+      "sub": "양극 직접 재생",
+      "title": "Defect‐Derived In Situ Interfacial Reconstruction Enables High‐Voltage Stable Regeneration of Spent Oxide‐Based Cathodes",
+      "org": "Chen et al. (Central South Univ.)",
+      "journal": "Advanced Energy Materials",
+      "date": "2026-12-28",
+      "added": "2026-12-29",
+      "link": "https://doi.org/10.1002/aenm.71940"
+    },
+    {
+      "cat": "저널",
+      "sub": "Na이온 층상 양극",
+      "title": "Layered Oxide Cathodes for Sodium‐Ion Batteries: Intertwined Bulk and Surface Degradation Mechanisms and Multi‐Scale Stabilization Strategies",
+      "org": "Cui et al. (Hebei Univ. of Science & Technology)",
+      "journal": "Advanced Energy Materials",
+      "date": "2026-12-28",
+      "added": "2026-12-29",
+      "link": "https://doi.org/10.1002/aenm.72006"
+    },
+    {
+      "cat": "소재",
+      "sub": "하드카본 SEI",
+      "title": "Self‐Limiting Interfacial Chemistry Balances Anion Decomposition and Parasitic Reactions Enabling Ultrathin Inorganic‐Rich SEI for High‐Rate Hard Carbon Anodes",
+      "org": "Luo et al. (Fuzhou Univ.)",
+      "journal": "Angewandte Chemie Int. Ed.",
+      "date": "2026-12-28",
+      "added": "2026-12-29",
+      "link": "https://doi.org/10.1002/anie.2034927"
+    },
+    {
+      "cat": "셀",
+      "sub": "Zn–요오드 전지",
+      "title": "Coupling Zn2+ Coordination and Halogen-Bond-Assisted Polyiodide Recognition for Ah-Scale Aqueous Zinc-Iodine Batteries",
+      "org": "Liu et al.",
+      "journal": "Energy & Environmental Science",
+      "date": "2027",
+      "added": "2026-12-29",
+      "link": "https://doi.org/10.1039/d6ee07775g"
+    },
     {
       "cat": "셀",
       "sub": "무음극 나트륨전지",
@@ -505,109 +595,25 @@
       "date": "2026-12-22",
       "added": "2026-12-23",
       "link": "https://doi.org/10.1021/acsnano.6c21075"
-    },
-    {
-      "cat": "소재",
-      "sub": "불화흑연 양극",
-      "title": "Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries",
-      "org": "Wang et al.",
-      "journal": "Nature Materials",
-      "date": "2026-12-21",
-      "added": "2026-12-22",
-      "link": "https://doi.org/10.1038/s41563-026-02814-0"
-    },
-    {
-      "cat": "소재",
-      "sub": "할라이드 고체전해질",
-      "title": "Lithium-Deficient Amorphous ZrCl₄–xLi₂O Solid Electrolytes Enabling All-Solid-State Batteries Beyond 4.5 V",
-      "org": "Li et al. (Inst. of Chemistry, CAS)",
-      "journal": "Advanced Materials",
-      "date": "2026-12-20",
-      "added": "2026-12-22",
-      "link": "https://doi.org/10.1002/adma.76177"
-    },
-    {
-      "cat": "소재",
-      "sub": "Li리치 양극",
-      "title": "Superlattice Disordering and Spin-State Regulation Enables Mitigation of Transition Metal Migration for Voltage-Stable Layered Lithium-Rich Oxide Cathodes",
-      "org": "Zhu et al. (Beijing Inst. Tech.)",
-      "journal": "JACS",
-      "date": "2026-12-21",
-      "added": "2026-12-22",
-      "link": "https://doi.org/10.1021/jacs.6c20135"
-    },
-    {
-      "cat": "셀",
-      "sub": "리튬 석출",
-      "title": "What Anode Potential Does Not Tell Us: Operando Three-Electrode 7Li NMR Reveals Lithium Plating in Batteries",
-      "org": "Sadighi et al. (McMaster Univ.)",
-      "journal": "ACS Energy Letters",
-      "date": "2026-12-21",
-      "added": "2026-12-22",
-      "link": "https://doi.org/10.1021/acsenergylett.6c02977"
-    },
-    {
-      "cat": "셀",
-      "sub": "전고체 계면 공극",
-      "title": "Using Lithium–Silver Alloys to Suppress Contact Loss at the Lithium Metal–Solid Electrolyte Interface in Solid State Batteries",
-      "org": "Haq et al. (Oak Ridge National Lab.)",
-      "journal": "ACS Energy Letters",
-      "date": "2026-12-21",
-      "added": "2026-12-22",
-      "link": "https://doi.org/10.1021/acsenergylett.6c01820"
-    },
-    {
-      "cat": "셀",
-      "sub": "무음극 셀",
-      "title": "Lean Graphite Outperforms Anode-Free Design in High-Energy NMC90 18650 Batteries",
-      "org": "Joraleechanchai et al.",
-      "journal": "Energy Storage Materials",
-      "date": "2026-12",
-      "added": "2026-12-22",
-      "link": "https://doi.org/10.1016/j.ensm.2026.105745"
-    },
-    {
-      "cat": "셀",
-      "sub": "황화물 전고체 Li금속",
-      "title": "A dual-functional Si-graphene interfacial architecture enabling stable Li metal interfaces in sulfide-based all-solid-state batteries",
-      "org": "Kim et al.",
-      "journal": "Energy Storage Materials",
-      "date": "2026-12",
-      "added": "2026-12-22",
-      "link": "https://doi.org/10.1016/j.ensm.2026.105747"
-    },
-    {
-      "cat": "저널",
-      "sub": "리뷰",
-      "title": "Past insights, present trends and future strategies in battery cell technology",
-      "org": "Chakraborty et al.",
-      "journal": "Journal of Power Sources",
-      "date": "2027-02",
-      "added": "2026-12-22",
-      "link": "https://doi.org/10.1016/j.jpowsour.2026.242280"
-    },
-    {
-      "cat": "공정",
-      "sub": "고체전해질 합성",
-      "title": "Design Guidelines for Oxide Precursor Selection for the Mechanochemical Synthesis of Oxychloride Solid Electrolytes",
-      "org": "Lason et al. (UT Austin)",
-      "journal": "Chemistry of Materials",
-      "date": "2026-12-21",
-      "added": "2026-12-22",
-      "link": "https://doi.org/10.1021/acs.chemmater.6c02572"
-    },
-    {
-      "cat": "공정",
-      "sub": "재활용",
-      "title": "Biotechnology-assisted recovery of critical metals from spent batteries",
-      "org": "Subramani et al.",
-      "journal": "Nano Energy",
-      "date": "2026-12",
-      "added": "2026-12-22",
-      "link": "https://doi.org/10.1016/j.nanoen.2026.112731"
     }
   ],
   "industry": [
+    {
+      "region": "국내",
+      "type": "소재사",
+      "company": "도레이BSF한국",
+      "date": "2026-12-28",
+      "added": "2026-12-29",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67432"
+    },
+    {
+      "region": "해외",
+      "type": "판매",
+      "company": "CATL",
+      "date": "2026-12-28",
+      "added": "2026-12-29",
+      "link": "https://cnevpost.com/2026/12/28/catl-partners-with-france-entech-sodium-ion-energy-storage/"
+    },
     {
       "region": "해외",
       "type": "전망",
@@ -695,25 +701,25 @@
       "date": "2026-12-22",
       "added": "2026-12-23",
       "link": "https://www.electrive.com/2026/12/22/im-waiting-for-my-batteries-renault-boss-loses-patience-with-verkor/"
-    },
-    {
-      "region": "국내",
-      "type": "판매",
-      "company": "LG에너지솔루션",
-      "date": "2026-12-21",
-      "added": "2026-12-22",
-      "link": "https://www.thelec.kr/news/articleView.html?idxno=67047"
-    },
-    {
-      "region": "국내",
-      "type": "공장/공정",
-      "company": "엠플러스",
-      "date": "2026-12-21",
-      "added": "2026-12-22",
-      "link": "https://www.thelec.kr/news/articleView.html?idxno=67124"
     }
   ],
   "science": [
+    {
+      "field": "물리",
+      "title": "CERN Physicists See Possible Sign of Long-Sought Quantum Leap",
+      "source": "Sci.News / ATLAS, CERN",
+      "date": "2026-12-28",
+      "added": "2026-12-29",
+      "link": "https://www.sci.news/physics/instantons-15293.html"
+    },
+    {
+      "field": "생명",
+      "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+      "source": "ScienceDaily / Chinese Academy of Sciences",
+      "date": "2026-12-28",
+      "added": "2026-12-29",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm"
+    },
     {
       "field": "생명",
       "title": "Blocking just one protein supercharges the immune system against cancer",
@@ -809,22 +815,6 @@
       "date": "2026-12-21",
       "added": "2026-12-23",
       "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm"
-    },
-    {
-      "field": "지구",
-      "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
-      "source": "ScienceDaily / ESA",
-      "date": "2026-12-21",
-      "added": "2026-12-22",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm"
-    },
-    {
-      "field": "우주",
-      "title": "Iron-Free Star in Milky Way’s Halo May Preserve Chemistry of Universe’s First Stars",
-      "source": "Sci.News",
-      "date": "2026-12-21",
-      "added": "2026-12-22",
-      "link": "https://www.sci.news/astronomy/iron-free-star-milky-ways-halo-15280.html"
     }
   ],
   "student": {
