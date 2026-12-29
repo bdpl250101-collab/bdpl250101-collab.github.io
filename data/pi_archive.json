@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -79,6 +79,39 @@
       ],
       "flag": true,
       "flagged_since": "2026-10-22"
+    },
+    {
+      "key": "yong-yang|xiamen-university",
+      "pi": "Yong Yang",
+      "org": "Xiamen University , , , ,",
+      "count": 3,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/jacs.6c19998",
+          "date": "2026-12-07",
+          "journal": "JACS",
+          "title": "Electrochemo-Mechanical Coupling for Reversible Lithiation in Carbon-Confined Nanosilicon",
+          "link": "https://doi.org/10.1021/jacs.6c19998"
+        },
+        {
+          "doi": "10.1021/jacs.6c17232",
+          "date": "2026-12-10",
+          "journal": "JACS",
+          "title": "Interfacial Chemo-Mechanical Decoupling Stabilizes High-Voltage LiCoO2 Cathode",
+          "link": "https://doi.org/10.1021/jacs.6c17232"
+        },
+        {
+          "doi": "10.1021/acsenergylett.6c02889",
+          "date": "2026-12-28",
+          "journal": "ACS Energy Letters",
+          "title": "Kinetic-Mismatch-Driven Sodium Plating in Commercial Sodium-Ion Batteries: Operando Probing and Mitigation Strategies",
+          "link": "https://doi.org/10.1021/acsenergylett.6c02889"
+        }
+      ],
+      "flag": true,
+      "flagged_since": "2026-12-10"
     },
     {
       "key": "baohua-li|tsinghua-shenzhen-international-graduate-school-tsinghua-university-shenzhen-china",
@@ -469,32 +502,6 @@
       ],
       "flag": true,
       "flagged_since": "2026-12-07"
-    },
-    {
-      "key": "yong-yang|xiamen-university",
-      "pi": "Yong Yang",
-      "org": "Xiamen University , , , ,",
-      "count": 2,
-      "corresponding_confirmed": false,
-      "resolved_by": "crossref-last-author",
-      "papers": [
-        {
-          "doi": "10.1021/jacs.6c19998",
-          "date": "2026-12-07",
-          "journal": "JACS",
-          "title": "Electrochemo-Mechanical Coupling for Reversible Lithiation in Carbon-Confined Nanosilicon",
-          "link": "https://doi.org/10.1021/jacs.6c19998"
-        },
-        {
-          "doi": "10.1021/jacs.6c17232",
-          "date": "2026-12-10",
-          "journal": "JACS",
-          "title": "Interfacial Chemo-Mechanical Decoupling Stabilizes High-Voltage LiCoO2 Cathode",
-          "link": "https://doi.org/10.1021/jacs.6c17232"
-        }
-      ],
-      "flag": true,
-      "flagged_since": "2026-12-10"
     },
     {
       "key": "yongyao-xia|fudan-university",
@@ -4051,6 +4058,24 @@
       "flag": false
     },
     {
+      "key": "kazuhiko-matsumoto|graduate-school-of-energy-science-kyoto-university-yoshida-honmachi-sakyo-ku-kyoto-japan-606-8501",
+      "pi": "Kazuhiko Matsumoto",
+      "org": "Graduate School of Energy Science, Kyoto University, Yoshida-honmachi, Sakyo-ku, Kyoto, Japan, 606-8501",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.26434/chemrxiv.15015124/v1",
+          "date": "2026-12-29",
+          "journal": "ChemRxiv",
+          "title": "Electrolyte Density as a Key Parameter Governing the Energy Density of Anode-Free Na Batteries",
+          "link": "https://doi.org/10.26434/chemrxiv.15015124/v1"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "keyu-xie|state-key-laboratory-of-solidification-processing-center-for-nano-energy-materials-school-of-materials-science-and-engineering-northwestern-polytechnical-university-and-shaanxi-joint-laboratory-of-graphene-npu-xi-an-china",
       "pi": "Keyu Xie",
       "org": "State Key Laboratory of Solidification Processing Center For Nano Energy Materials School of Materials Science and Engineering Northwestern Polytechnical University and Shaanxi Joint Laboratory of Graphene (NPU)  Xi'an China",
@@ -4627,6 +4652,24 @@
       "flag": false
     },
     {
+      "key": "min-jae-ko|department-of-chemical-engineering-hanyang-university-seoul-republic-of-korea",
+      "pi": "Min Jae Ko",
+      "org": "Department of Chemical Engineering Hanyang University  Seoul Republic of Korea",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/aenm.72014",
+          "date": "2026-12-28",
+          "journal": "Advanced Energy Materials",
+          "title": "An Ultrathin Self‐Assembled Silver Interlayer for Inorganic‐Rich Interphase in Anode‐Free Lithium Metal Batteries",
+          "link": "https://doi.org/10.1002/aenm.72014"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "minah-lee|pohang-university-of-science-and-technology-postech",
       "pi": "Minah Lee",
       "org": "Pohang University of Science and Technology (POSTECH) , , ,",
@@ -4838,6 +4881,24 @@
           "journal": "Advanced Materials",
           "title": "Pressure-Resilient Electron-Ion Networks via Multifunctional Carbon Conductive Agents for High-Rate Solid-State Batteries",
           "link": "https://doi.org/10.1002/adma.74736"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "panpan-xu|state-key-laboratory-of-bioinspired-interfacial-materials-science-institute-of-functional-nano-amp-soft-materials-funsom-college-of-energy-soochow-university-suzhou-jiangsu-p-r-china",
+      "pi": "Panpan Xu",
+      "org": "State Key Laboratory of Bioinspired Interfacial Materials Science Institute of Functional Nano &amp; Soft Materials (FUNSOM) College of Energy Soochow University  Suzhou Jiangsu P. R. China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/aenm.72013",
+          "date": "2026-12-28",
+          "journal": "Advanced Energy Materials",
+          "title": "Thermodynamic Impurity Regulation Enables High‐Fidelity Regeneration of Layered Cathodes",
+          "link": "https://doi.org/10.1002/aenm.72013"
         }
       ],
       "flag": false
@@ -5563,6 +5624,24 @@
       "flag": false
     },
     {
+      "key": "ruiping-liu|school-of-new-energy-china-university-of-mining-amp-technology-beijing-beijing-p-r-china",
+      "pi": "Ruiping Liu",
+      "org": "School of New Energy China University of Mining &amp; Technology (Beijing) Beijing P. R. China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/smll.77274",
+          "date": "2026-12-29",
+          "journal": "Small",
+          "title": "Unraveling the Failure Mechanism of LTO Batteries Under Pulse Discharge",
+          "link": "https://doi.org/10.1002/smll.77274"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "ruoqian-lin|department-of-mechanical-engineering-university-of-california-riverside-california-usa",
       "pi": "Ruoqian Lin",
       "org": "Department of Mechanical Engineering University of California  Riverside California USA",
@@ -6080,6 +6159,24 @@
           "journal": "Batteries & Supercaps",
           "title": "Revisiting Accelerated Degradation Mechanisms in Na–NiCl2 Cells",
           "link": "https://doi.org/10.1002/batt.70557"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "simon-clark|battery-technology",
+      "pi": "Simon Clark",
+      "org": "Battery Technology",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.26434/chemrxiv.15015144/v1",
+          "date": "2026-12-29",
+          "journal": "ChemRxiv",
+          "title": "Characterizing the Open-Circuit Potential Profiles of Lithium-Ion Battery Materials",
+          "link": "https://doi.org/10.26434/chemrxiv.15015144/v1"
         }
       ],
       "flag": false
@@ -8114,6 +8211,24 @@
           "journal": "Angewandte Chemie Int. Ed.",
           "title": "Spinel-Based Solid-State Reactions: From Spinel Oxides to Lithium or Sodium Layered Oxides",
           "link": "https://doi.org/10.1002/anie.9169593"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "yoon-seok-jung|yonsei-university",
+      "pi": "Yoon Seok Jung",
+      "org": "Yonsei University , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsenergylett.6c03103",
+          "date": "2026-12-29",
+          "journal": "ACS Energy Letters",
+          "title": "Interfacial Flame-Retardant Design for Thermal Stability in Sulfide-Based All-Solid-State Batteries",
+          "link": "https://doi.org/10.1021/acsenergylett.6c03103"
         }
       ],
       "flag": false
@@ -11667,6 +11782,36 @@
       "link": "https://doi.org/10.1039/d6ee07775g",
       "orgs": [],
       "pi_guess": "Jin Cao",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1039/d6ee06712c",
+      "date": "2027",
+      "journal": "Energy & Environmental Science",
+      "title": "High-temperature direct solid-state synthesis of large single-crystal Ni-rich layered oxides enabled by hyperbaric oxygen",
+      "link": "https://doi.org/10.1039/d6ee06712c",
+      "orgs": [],
+      "pi_guess": "Jinhyuk Lee",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1039/d6ee06054d",
+      "date": "2027",
+      "journal": "Energy & Environmental Science",
+      "title": "Enabling High Voltage Disordered Rock-Salt Cathodes in All-Solid-State Batteries with an Earth-Abundant Oxychloride Solid Electrolyte",
+      "link": "https://doi.org/10.1039/d6ee06054d",
+      "orgs": [],
+      "pi_guess": "Linda Nazar",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105766",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "A functionally stratified binder architecture stabilizes micro-silicon anodes in sulfide all-solid-state batteries",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105766",
+      "orgs": [],
+      "pi_guess": "Wei Sun",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
