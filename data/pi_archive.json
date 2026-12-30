@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -346,6 +346,32 @@
       ],
       "flag": true,
       "flagged_since": "2026-10-21"
+    },
+    {
+      "key": "qiang-zhang|tsinghua-university",
+      "pi": "Qiang Zhang",
+      "org": "Tsinghua University , , ,",
+      "count": 2,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/jacs.6c20913",
+          "date": "2026-12-11",
+          "journal": "JACS",
+          "title": "Dual-Descriptor Solvent Screening Enables Rapid Presodiation of Hard Carbon Anodes",
+          "link": "https://doi.org/10.1021/jacs.6c20913"
+        },
+        {
+          "doi": "10.1021/jacs.6c21309",
+          "date": "2026-12-30",
+          "journal": "JACS",
+          "title": "Intercalation-Site Homogenization to Mitigate Graphite Interphasial Degradation Driven by Mn2+-Catalyzed Ethylene Carbonate Decomposition",
+          "link": "https://doi.org/10.1021/jacs.6c21309"
+        }
+      ],
+      "flag": true,
+      "flagged_since": "2026-12-30"
     },
     {
       "key": "quanquan-pang|peking-university",
@@ -1803,6 +1829,24 @@
           "journal": "JACS",
           "title": "Fluorine-Mediated Molten-Salt Crystallization Regulates Phase Evolution and Structural Stability in Sodium Layered Oxides",
           "link": "https://doi.org/10.1021/jacs.6c10977"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "fenghua-zheng|guangxi-key-laboratory-of-low-carbon-energy-materials-guangxi-new-energy-ship-battery-engineering-technology-research-center-guangxi-scientific-and-technological-achievements-transformation-pilot-research-base-of-electrochemical-energy-materials-and-devices-school-of-chemistry-and-pharmaceutical-sciences-guangxi-normal-university-guilin-people-s-republic-of-china",
+      "pi": "Fenghua Zheng",
+      "org": "Guangxi Key Laboratory of Low Carbon Energy Materials Guangxi New Energy Ship Battery Engineering Technology Research Center Guangxi Scientific and Technological Achievements Transformation Pilot Research Base of Electrochemical Energy Materials and Devices School of Chemistry and Pharmaceutical Sciences Guangxi Normal University  Guilin People's Republic of China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/aenm.72023",
+          "date": "2026-12-30",
+          "journal": "Advanced Energy Materials",
+          "title": "Interfacial Oxygen‐Reduction Strategy by Spinel‐Structured Li/O‐Deficient Cobalt‐Based Oxide Coating to Suppress Lattice Oxygen Evolution in Ni‐Rich Cathodes",
+          "link": "https://doi.org/10.1002/aenm.72023"
         }
       ],
       "flag": false
@@ -3914,6 +3958,24 @@
       "flag": false
     },
     {
+      "key": "junwu-zhu|key-laboratory-for-soft-chemistry-and-functional-materials-of-ministry-of-education-school-of-chemistry-and-chemical-engineering-nanjing-university-of-science-and-technology-nanjing-china",
+      "pi": "Junwu Zhu",
+      "org": "Key Laboratory for Soft Chemistry and Functional Materials of Ministry of Education School of Chemistry and Chemical Engineering Nanjing University of Science and Technology  Nanjing China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.76308",
+          "date": "2026-12-29",
+          "journal": "Advanced Materials",
+          "title": "Anion Regulation Sustains Superlattice Ordering in High‐Voltage Layered Oxide Cathodes",
+          "link": "https://doi.org/10.1002/adma.76308"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "k-j-kim|sungkyunkwan-university",
       "pi": "K. J. Kim",
       "org": "Sungkyunkwan University",
@@ -4400,6 +4462,42 @@
       "flag": false
     },
     {
+      "key": "maja-w-kandula|institute-of-joining-and-welding-technical-university-braunschweig-braunschweig-germany",
+      "pi": "Maja W. Kandula",
+      "org": "Institute of Joining and Welding Technical University Braunschweig  Braunschweig Germany",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/batt.70577",
+          "date": "2026-12-29",
+          "journal": "Batteries & Supercaps",
+          "title": "Interfacial Stability of Thermally Evaporated Ultrathin Lithium Metal Anodes",
+          "link": "https://doi.org/10.1002/batt.70577"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "maksym-v-kovalenko|empa-swiss-federal-laboratories-for-materials-science-and-technology-berlandstrasse-129",
+      "pi": "Maksym V. Kovalenko",
+      "org": "Empa, Swiss Federal Laboratories for Materials Science and Technology , , Überlandstrasse 129 , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsenergylett.6c03096",
+          "date": "2026-12-30",
+          "journal": "ACS Energy Letters",
+          "title": "Lessons Learned from Processing LLZO Solid-State Electrolytes",
+          "link": "https://doi.org/10.1021/acsenergylett.6c03096"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "maria-c-morant-mi-ana|centre-for-cooperative-research-on-alternative-energies-cic-energigune-basque-research-and-technology-alliance-brta-alava-technology-park-vitoria-gasteiz-spain",
       "pi": "Maria C. Morant‐Miñana",
       "org": "Centre for Cooperative Research on Alternative Energies (CIC energiGUNE) Basque Research and Technology Alliance (BRTA) Alava Technology Park  Vitoria‐Gasteiz Spain",
@@ -4719,6 +4817,24 @@
           "journal": "Energy & Environmental Science",
           "title": "Dynamic thermal asymmetry for rapid and homogeneous electrolyte infiltration in lithium-ion batteries",
           "link": "https://doi.org/10.1039/d6ee05704g"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "mingzhe-chen|nanjing-university-of-science-and-technology",
+      "pi": "Mingzhe Chen",
+      "org": "Nanjing University of Science and Technology , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsenergylett.6c02903",
+          "date": "2026-12-30",
+          "journal": "ACS Energy Letters",
+          "title": "Rebalancing Noncovalent Interactions via Supramolecular Binder Engineering for Aqueous Processing of Thick Sodium-Ion Battery Cathodes",
+          "link": "https://doi.org/10.1021/acsenergylett.6c02903"
         }
       ],
       "flag": false
@@ -5187,24 +5303,6 @@
           "journal": "Science Advances",
           "title": "Dipole-dipole interaction facilitates anion-rich solvation structures in polymer electrolytes for solid-state lithium metal batteries",
           "link": "https://doi.org/10.1126/sciadv.aej0175"
-        }
-      ],
-      "flag": false
-    },
-    {
-      "key": "qiang-zhang|tsinghua-university",
-      "pi": "Qiang Zhang",
-      "org": "Tsinghua University , , ,",
-      "count": 1,
-      "corresponding_confirmed": false,
-      "resolved_by": "crossref-last-author",
-      "papers": [
-        {
-          "doi": "10.1021/jacs.6c20913",
-          "date": "2026-12-11",
-          "journal": "JACS",
-          "title": "Dual-Descriptor Solvent Screening Enables Rapid Presodiation of Hard Carbon Anodes",
-          "link": "https://doi.org/10.1021/jacs.6c20913"
         }
       ],
       "flag": false
@@ -6092,6 +6190,24 @@
       "flag": false
     },
     {
+      "key": "shiro-seki|kogakuin-university",
+      "pi": "Shiro Seki",
+      "org": "Kogakuin University , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acs.chemmater.6c03372",
+          "date": "2026-12-30",
+          "journal": "Chemistry of Materials",
+          "title": "Double Conductivity Maxima in Polymer Electrolytes Complexed with Supercooled Salts: Distinct Transport and Electrochemical Properties",
+          "link": "https://doi.org/10.1021/acs.chemmater.6c03372"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "shuaifeng-lou|school-of-chemistry-and-chemical-engineering-harbin-institute-of-technology",
       "pi": "Shuaifeng Lou",
       "org": "School of Chemistry and Chemical Engineering, Harbin Institute of Technology , , ,",
@@ -6627,6 +6743,24 @@
           "journal": "Batteries & Supercaps",
           "title": "TTE‐Based Localized High‐Concentration Electrolytes in Li Metal Cells: Effects on Li Reactivity and Solid Electrolyte Interphase Formation",
           "link": "https://doi.org/10.1002/batt.70515"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "wei-han|college-of-physics-state-key-laboratory-of-inorganic-synthesis-and-preparative-chemistry-international-center-of-future-science-jilin-university-changchun-p-r-china",
+      "pi": "Wei Han",
+      "org": "College of Physics State Key Laboratory of Inorganic Synthesis and Preparative Chemistry International Center of Future Science Jilin University  Changchun P.R. China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/adma.76294",
+          "date": "2026-12-29",
+          "journal": "Advanced Materials",
+          "title": "Biomass‐Assisted Fabrication of Fungi‐Derived 1D Ion Conductors Toward Highly Stable Solid‐State Lithium Batteries",
+          "link": "https://doi.org/10.1002/adma.76294"
         }
       ],
       "flag": false
@@ -11812,6 +11946,46 @@
       "link": "https://doi.org/10.1016/j.ensm.2026.105766",
       "orgs": [],
       "pi_guess": "Wei Sun",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242310",
+      "date": "2027-03",
+      "journal": "Journal of Power Sources",
+      "title": "Towards PFAS-free lithium-ion cells with water-based Ni-rich positive electrodes produced with a continuous slurry mixing process",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242310",
+      "orgs": [],
+      "pi_guess": "Margret Wohlfahrt-Mehrens",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242342",
+      "date": "2027-03",
+      "journal": "Journal of Power Sources",
+      "title": "Safety assessment of sulfide all-solid-state batteries based on real-time hydrogen sulfide monitoring by quartz-enhanced photoacoustic spectroscopy",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242342",
+      "orgs": [],
+      "pi_guess": "Huadan Zheng",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105770",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "Sulfide-Polymer Composite Electrolytes for Solid-State Lithium Batteries: Manufacturing Strategies, Interfacial Optimization, and Industrialization Perspectives",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105770",
+      "orgs": [],
+      "pi_guess": "Ying Bai",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.nanoen.2026.112770",
+      "date": "2026-12",
+      "journal": "Nano Energy",
+      "title": "Unlocking Air-Stable O3-Type Cathodes via Oxygen Vacancy Engineering",
+      "link": "https://doi.org/10.1016/j.nanoen.2026.112770",
+      "orgs": [],
+      "pi_guess": "Kun Luo",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
