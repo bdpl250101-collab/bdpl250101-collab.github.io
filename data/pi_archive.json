@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -3148,6 +3148,24 @@
       "flag": false
     },
     {
+      "key": "jennifer-b-dunn|department-of-chemical-and-biological-engineering",
+      "pi": "Jennifer B. Dunn",
+      "org": "Department of Chemical and Biological Engineering",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.26434/chemrxiv.15015306/v1",
+          "date": "2026-12-31",
+          "journal": "ChemRxiv",
+          "title": "Is research to develop improved direct recycling pathways for spent LiFePO4 cathodes merited?",
+          "link": "https://doi.org/10.26434/chemrxiv.15015306/v1"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "jennifer-l-m-rupp|department-of-chemistry-tum-school-of-natural-sciences-technical-university-of-munich-garching-germany",
       "pi": "Jennifer L. M. Rupp",
       "org": "Department of Chemistry TUM School of Natural Sciences Technical University of Munich  Garching Germany",
@@ -3742,6 +3760,24 @@
       "flag": false
     },
     {
+      "key": "juchen-guo|department-of-chemical-and-environmental-engineering-university-of-california-riverside-california-usa",
+      "pi": "Juchen Guo",
+      "org": "Department of Chemical and Environmental Engineering University of California  Riverside California USA",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/anie.2301823",
+          "date": "2026-12-31",
+          "journal": "Angewandte Chemie Int. Ed.",
+          "title": "Aluminometallurgy: Chloroaluminum‐Mediated Chemical Delithiation and Deconstruction of Lithium‐Ion Battery Cathodes",
+          "link": "https://doi.org/10.1002/anie.2301823"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "jun-cheng|xiamen-university",
       "pi": "Jun Cheng",
       "org": "Xiamen University , , ,",
@@ -3940,6 +3976,24 @@
       "flag": false
     },
     {
+      "key": "junmin-nan|school-of-chemistry-south-china-normal-university-guangzhou-china",
+      "pi": "Junmin Nan",
+      "org": "School of Chemistry South China Normal University  Guangzhou China",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1002/smll.77483",
+          "date": "2026-12-31",
+          "journal": "Small",
+          "title": "Trace Fluorinated Imidazole Engineering of Dual Interphases for Wide‐Temperature High‐Nickel Pouch Batteries",
+          "link": "https://doi.org/10.1002/smll.77483"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "junpeng-li|sino-platinum-metals-co-ltd-kunming-yunnan-china",
       "pi": "Junpeng Li",
       "org": "Sino‐Platinum Metals Co., Ltd  Kunming Yunnan China",
@@ -4133,6 +4187,24 @@
           "journal": "ChemRxiv",
           "title": "Electrolyte Density as a Key Parameter Governing the Energy Density of Anode-Free Na Batteries",
           "link": "https://doi.org/10.26434/chemrxiv.15015124/v1"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "keyu-xie|northwestern-polytechnical-university",
+      "pi": "Keyu Xie",
+      "org": "Northwestern Polytechnical University , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsnano.6c18219",
+          "date": "2026-12-31",
+          "journal": "ACS Nano",
+          "title": "Molten-Salt Force Fields Rewrite Grain Growth: Surface-Diffusion-Driven Synthesis of Low-Defect Single-Crystal High-Nickel Positive Electrodes",
+          "link": "https://doi.org/10.1021/acsnano.6c18219"
         }
       ],
       "flag": false
@@ -7972,6 +8044,24 @@
       "flag": false
     },
     {
+      "key": "ying-ian-chen|deakin-university-waurn-ponds",
+      "pi": "Ying Ian Chen",
+      "org": "Deakin University , , Waurn Ponds , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/acsnano.6c15818",
+          "date": "2026-12-31",
+          "journal": "ACS Nano",
+          "title": "Molten Sulfur Consolidates Electrolyte Networks for High-Loading All-Solid-State Lithium–Sulfur Batteries",
+          "link": "https://doi.org/10.1021/acsnano.6c15818"
+        }
+      ],
+      "flag": false
+    },
+    {
       "key": "ying-shirley-meng|university-of-chicago",
       "pi": "Ying Shirley Meng",
       "org": "University of Chicago , , , ,",
@@ -8759,6 +8849,24 @@
           "journal": "Angewandte Chemie Int. Ed.",
           "title": "Site-Selective Anion-Cation Regulation of Sulfide Electrolyte Enables Low-Pressure Dendrite-Suppressed All-Solid-State Lithium Metal Batteries",
           "link": "https://doi.org/10.1002/anie.3893843"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "zeeshan-ahmad|mechanical-and-aerospace-engineering-texas-tech-university-2500-broadway-lubbock-texas-united-states-79409",
+      "pi": "Zeeshan Ahmad",
+      "org": "Mechanical and Aerospace Engineering, Texas Tech University, 2500 Broadway, Lubbock, Texas, United States, 79409",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.26434/chemrxiv.15015285/v1",
+          "date": "2026-12-30",
+          "journal": "ChemRxiv",
+          "title": "Modeling Pressure-and Contact-Dependent Impedance in Solid-State Batteries",
+          "link": "https://doi.org/10.26434/chemrxiv.15015285/v1"
         }
       ],
       "flag": false
@@ -11986,6 +12094,36 @@
       "link": "https://doi.org/10.1016/j.nanoen.2026.112770",
       "orgs": [],
       "pi_guess": "Kun Luo",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242360",
+      "date": "2027-03",
+      "journal": "Journal of Power Sources",
+      "title": "Aliovalent Co-substitution in Li2ZrCl6 for enhanced ionic transport and cathode compatibility in all-solid-state lithium batteries",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242360",
+      "orgs": [],
+      "pi_guess": "Yao Zhang",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242341",
+      "date": "2027-03",
+      "journal": "Journal of Power Sources",
+      "title": "Y2O3-mediated structural stabilization and enhanced Li+ transport in high-silicon-content anodes for lithium-ion batteries",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242341",
+      "orgs": [],
+      "pi_guess": "Xiaomin Wang",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.ensm.2026.105773",
+      "date": "2026-12",
+      "journal": "Energy Storage Materials",
+      "title": "Reaction-Transport Kinetic Matching for Extreme Fast-Charging Lithium-Ion Batteries: From Materials Chemistry to Practical Cells",
+      "link": "https://doi.org/10.1016/j.ensm.2026.105773",
+      "orgs": [],
+      "pi_guess": "Minghua Chen",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
