@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "purpose": {
     "ko": "주간 연구 리포트에 등장한 논문의 교신저자/PI를 정규화해 누적 집계합니다. count가 threshold 이상이 되면 포닥 섹션에서 ‘반복 등장 교수’로 표시할 기반입니다.",
     "en": "Accumulates a normalised count of the corresponding authors / PIs behind the papers in each weekly research report. Once count reaches threshold, the entry can be surfaced in the postdoc section as a repeatedly appearing PI."
@@ -4349,6 +4349,24 @@
           "journal": "Angewandte Chemie Int. Ed.",
           "title": "Spatial Redistribution of Intrinsic Cation Disorder Toward Ultra‐Stable Regeneration of LiNi0.5Co0.2Mn0.3O2 Cathode",
           "link": "https://doi.org/10.1002/anie.5827213"
+        }
+      ],
+      "flag": false
+    },
+    {
+      "key": "li-song|university-of-science-and-technology-of-china",
+      "pi": "Li Song",
+      "org": "University of Science and Technology of China , , , ,",
+      "count": 1,
+      "corresponding_confirmed": false,
+      "resolved_by": "crossref-last-author",
+      "papers": [
+        {
+          "doi": "10.1021/jacs.6c22416",
+          "date": "2027-01-01",
+          "journal": "JACS",
+          "title": "Liquid-Jet APXPS Probing Anionic Synergistic–Competitive Interactions in Zn2+ Solvation Shells of Aqueous Zn-Ion Batteries",
+          "link": "https://doi.org/10.1021/jacs.6c22416"
         }
       ],
       "flag": false
@@ -12124,6 +12142,36 @@
       "link": "https://doi.org/10.1016/j.ensm.2026.105773",
       "orgs": [],
       "pi_guess": "Minghua Chen",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1039/d6ee08249a",
+      "date": "2027",
+      "journal": "Energy & Environmental Science",
+      "title": "Overcoming Catholyte Instability to Enable Operation of All-Solid-State Sodium-Sulfur Batteries Under Practical Conditions",
+      "link": "https://doi.org/10.1039/d6ee08249a",
+      "orgs": [],
+      "pi_guess": "Arumugam Manthiram",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242335",
+      "date": "2027-03",
+      "journal": "Journal of Power Sources",
+      "title": "Operando ultrasound imaging of inhomogeneous radial expansion in cylindrical lithium-ion cells",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242335",
+      "orgs": [],
+      "pi_guess": "Dirk Uwe Sauer",
+      "reason": "no affiliation on the last author in Crossref"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2026.242380",
+      "date": "2027-03",
+      "journal": "Journal of Power Sources",
+      "title": "Failure mechanisms and performance optimization strategies in O3-type layered oxide cathodes for sodium-ion batteries",
+      "link": "https://doi.org/10.1016/j.jpowsour.2026.242380",
+      "orgs": [],
+      "pi_guess": "Zhouliang Tan",
       "reason": "no affiliation on the last author in Crossref"
     }
   ]
